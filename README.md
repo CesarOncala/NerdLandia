@@ -1,23 +1,24 @@
-# TÍTULO DO PROJETO
+# NerdLândia
 
-`CURSO`
+`SISTEMAS DE INFORMAÇÃO`
 
-`DISCIPLINA`
+`TECNOLOGIAS WEB`
 
-`SEMESTRE`
+`2º Semestre`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+Trata-se de uma aplicação cujo objetivo é rankear e listar conteudos relacionados a filmes, jogos, animes, séries e afins.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* César Henrique Alves Oncala
+* Gabriel Jorge Soalheiro Só
+* Leonardo Aleixo Lopes
+* Lucas Fernando Romero
+* Samuel Santos Moreira 
 
 ## Orientador
 
-* Nome completo do professor 1
+* Kleber Jacques Ferreira de Souza
 
 ## Instruções de utilização
 
