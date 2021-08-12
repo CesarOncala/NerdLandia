@@ -7,7 +7,7 @@ Atualmente temos alguns derivados como por exemplo o metacritic e o myanimelist,
 
 ## Problema
 
-O problema central do nerland consiste em não entendermos qual o filme legal, qual a melhor serie ou algo do tipo, e ficarmos em dúvida em escolher oque assistir ou jogar no tempo de lazer, além de muitas vezes nos perder em q
+O problema central que a aplicação  NerLand pretende resolver,  consiste no fato de não entendermos qual o filme, serie, jogo, anime é bacana e ficarmos muito tempo procurando oque fazer, sem poder avaliar ou mesmo saber oque nossos amigos estão assistindo ou mesmo jogando, e muitas vezes ficarmos em dúvida ao  escolher oque assistir ou jogar no tempo de lazer.
 
 ## Objetivos
 
