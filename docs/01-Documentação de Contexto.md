@@ -20,23 +20,12 @@ Objetivo:
 
 - Gerar facilidade na navegação para atingir a satisfação do usuário.
 
--
+- 
 
 ## Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
-
-O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
-
-> **Links Úteis**:
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+A motivação de escolher essa aplicação foi para ajudar a comunidade nerd em geral poder avaliar séries, animes e etc, e assim ajuda as pessoas escolher sempre o melhor pra assistir.
 
 ## Público-Alvo
 
 Essa aplicação é destinada ao público que busca nos momentos de lazer, jogar ou assistir algum tipo de conteúdo, e que passam a ter uma comunidade que possua informações diversas sobre esses contéudos, em que na maioria das pessoas que tende a consumir são mais jovens, mas é um sistema disponível para todas as idades e que vai auxiliar no gerenciamento de cada pessoa em relação ao conteudo que consome no dia-a-dia.
-
-> **Links Úteis**:
-> - [Público-alvo](https://blog.hotmart.com/pt-br/publico-alvo/)
-> - [Como definir o público alvo](https://exame.com/pme/5-dicas-essenciais-para-definir-o-publico-alvo-do-seu-negocio/)
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
