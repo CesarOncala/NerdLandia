@@ -1,27 +1,26 @@
 # Introdução
 
+Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
+
+A ideia do projeto é voltada para a comunidade "geek"  e consiste na possibilidade de os usuários poderem compartilhar suas séries favoritas, jogos, filmes dentre outros com amigos, além de gerênciar melhor os seus lazeres "nerds".
+Atualmente temos alguns derivados como por exemplo o metacritic e o myanimelist, no entanto são ferramentas limitadas no aspecto de conteudo como no caso do myanimelist que trata-se apenas de animes, e o metacritic que é um agregador de notas de varios jornalistas, queremos um não apenas mais opções no que se refere aos conteudos disponiveis, mas também uma comunidade interativa onde se pode compartilhar e recomendar conteudos com amigos! Dessarte, como publico alvo temos pessoas apaixonadas e queremos que estas compartilhem seus favoritos para ajudar no tédio da pandêmia e conhecer novas pessoas.
 
 
 ## Problema
-Nesse momento você deve apresentar o problema que a sua aplicação deve  resolver. No entanto, não é a hora de comentar sobre a aplicação.
 
-Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de  fato existir, pois ainda não é a hora de apresentar requisitos  detalhados ou projetos.
-
-Nesse momento, o grupo pode optar por fazer uso  de ferramentas como Design Thinking, que permite um olhar de ponta a ponta para o problema.
-
-> **Links Úteis**:
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+O problema central do nerland consiste em não entendermos qual o filme legal, qual a melhor serie ou algo do tipo, e ficarmos em dúvida em escolher oque assistir ou jogar no tempo de lazer, além de muitas vezes nos perder em q
 
 ## Objetivos
 
-Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. 
+Objetivo:
 
-Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
- 
-> **Links Úteis**:
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+É de suma importância relatar que o nosso objetivo é gerar uma grande variedade de informações para uma comunidade que se interessa por filmes, seriados, animes e afins, possibilitando um grande compartilhamento de informações entre os usuários. Buscamos desenvolver um website de qualidade e excelência com ótimas ferramentas de navegação, possibilitando ao usuário encontrar os filmes mais assistidos, bem avaliados e diversas outras informações para dar a ele uma melhor experiência gerando facilidade e buscar atingir a satisfação do mesmo.
+
+- Objetivos específicos: buscamos primeiramente criar um website com uma grande variedade de informações para uma comunidade que adora filmes, séries, animes, entre outros, no qual poderão verificar informações de seu agrado.
+
+- Gerar facilidade na navegação para atingir a satisfação do usuário.
+
+-
 
 ## Justificativa
 
