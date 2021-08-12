@@ -34,10 +34,7 @@ O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estat�
 
 ## Público-Alvo
 
-Descreva quem serão as pessoas que usarão a sua aplicação indicando os diferentes perfis. O objetivo aqui não é definir quem serão os clientes ou quais serão os papéis dos usuários na aplicação. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações
-hierárquicas, etc.
-
-Adicione informações sobre o público-alvo por meio de uma descrição textual, diagramas de personas e mapa de stakeholders.
+Essa aplicação é destinada ao público que busca nos momentos de lazer, jogar ou assistir algum tipo de conteúdo, e que passam a ter uma comunidade que possua informações diversas sobre esses contéudos, em que na maioria das pessoas que tende a consumir são mais jovens, mas é um sistema disponível para todas as idades e que vai auxiliar no gerenciamento de cada pessoa em relação ao conteudo que consome no dia-a-dia.
 
 > **Links Úteis**:
 > - [Público-alvo](https://blog.hotmart.com/pt-br/publico-alvo/)
