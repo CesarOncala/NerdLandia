@@ -1,6 +1,5 @@
 # Introdução
 
-Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
 
 A ideia do projeto é voltada para a comunidade "geek"  e consiste na possibilidade de os usuários poderem compartilhar suas séries favoritas, jogos, filmes dentre outros com amigos, além de gerênciar melhor os seus lazeres "nerds".
 Atualmente temos alguns derivados como por exemplo o metacritic e o myanimelist, no entanto são ferramentas limitadas no aspecto de conteudo como no caso do myanimelist que trata-se apenas de animes, e o metacritic que é um agregador de notas de varios jornalistas, queremos um não apenas mais opções no que se refere aos conteudos disponiveis, mas também uma comunidade interativa onde se pode compartilhar e recomendar conteudos com amigos! Dessarte, como publico alvo temos pessoas apaixonadas e queremos que estas compartilhem seus favoritos para ajudar no tédio da pandêmia e conhecer novas pessoas.
@@ -20,11 +19,13 @@ Objetivo:
 
 - Gerar facilidade na navegação para atingir a satisfação do usuário.
 
-- 
+- Agrupar nossos conteudos favoritos de maneira que possamos avaliar e  compartilhar com nossos amigos os conteudos que cossumimos no horário de lazer
 
 ## Justificativa
 
-A motivação de escolher essa aplicação foi para ajudar a comunidade nerd em geral poder avaliar séries, animes e etc, e assim ajuda as pessoas escolher sempre o melhor pra assistir.
+A motivação de escolher essa aplicação foi para ajudar a comunidade nerd em geral poder avaliar séries, animes e etc, e assim ajuda as pessoas escolher sempre o melhor pra assistir e ajudar a passar o tédio na pandêmia.
+
+A razão da qual definimos nossos objetivos especificos, consiste no fato de fazermos parte também do publico alvo da aplicação.
 
 ## Público-Alvo
 
