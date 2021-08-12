@@ -7,7 +7,7 @@ Atualmente temos alguns derivados como por exemplo o metacritic e o myanimelist,
 
 ## Problema
 
-O problema central que a aplicação  NerLand pretende resolver,  consiste no fato de não entendermos qual o filme, serie, jogo, anime é bacana e ficarmos muito tempo procurando oque fazer, sem poder avaliar ou mesmo saber oque nossos amigos estão assistindo ou mesmo jogando, e muitas vezes ficarmos em dúvida ao  escolher oque assistir ou jogar no tempo de lazer.
+O problema central que a aplicação  NerLand pretende resolver,  consiste no fato de não entendermos qual o filme, serie, jogo, anime é bacana e ficarmos muito tempo procurando oque fazer, sem poder avaliar ou mesmo saber oque nossos amigos estão assistindo ou mesmo jogando, e muitas vezes ficarmos em dúvida ao  escolher oque assistir ou jogar no tempo de lazer dado que embora existam obras de excelente qualidade, existem também produções que não merecem o nosso tempo.
 
 ## Objetivos
 
@@ -15,17 +15,19 @@ Objetivo:
 
 É de suma importância relatar que o nosso objetivo é gerar uma grande variedade de informações para uma comunidade que se interessa por filmes, seriados, animes e afins, possibilitando um grande compartilhamento de informações entre os usuários. Buscamos desenvolver um website de qualidade e excelência com ótimas ferramentas de navegação, possibilitando ao usuário encontrar os filmes mais assistidos, bem avaliados e diversas outras informações para dar a ele uma melhor experiência gerando facilidade e buscar atingir a satisfação do mesmo.
 
-- Objetivos específicos: buscamos primeiramente criar um website com uma grande variedade de informações para uma comunidade que adora filmes, séries, animes, entre outros, no qual poderão verificar informações de seu agrado.
+Objetivos específicos:
+
+-  Buscamos primeiramente criar um website com uma grande variedade de informações para uma comunidade que adora filmes, séries, animes, entre outros, no qual poderão verificar informações de seu agrado.
 
 - Gerar facilidade na navegação para atingir a satisfação do usuário.
 
-- Agrupar nossos conteudos favoritos de maneira que possamos avaliar e  compartilhar com nossos amigos os conteudos que cossumimos no horário de lazer
+- Agrupar nossos conteúdos favoritos de maneira que possamos avaliar e  compartilhar com nossos amigos o que cossumimos no horário de lazer.
 
 ## Justificativa
 
-A motivação de escolher essa aplicação foi para ajudar a comunidade nerd em geral poder avaliar séries, animes e etc, e assim ajuda as pessoas escolher sempre o melhor pra assistir e ajudar a passar o tédio na pandêmia.
+A motivação de escolher essa aplicação foi para ajudar a comunidade nerd em geral poder avaliar séries, animes e etc, e assim ajudar as pessoas a escolher sempre o melhor pra assistir e ajudar a passar o tédio na pandêmia.
 
-A razão da qual definimos nossos objetivos especificos, consiste no fato de fazermos parte também do publico alvo da aplicação.
+A razão da qual definimos nossos objetivos especificos, consiste no fato de fazermos parte também do publico alvo da aplicação e termos a necessidade de organizar melhor os nossos jogos, filmes e  series.
 
 ## Público-Alvo
 
