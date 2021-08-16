@@ -31,4 +31,4 @@ A razão da qual definimos nossos objetivos especificos, consiste no fato de faz
 
 ## Público-Alvo
 
-Essa aplicação é destinada ao público que busca nos momentos de lazer, jogar ou assistir algum tipo de conteúdo, e que passam a ter uma comunidade que possua informações diversas sobre esses contéudos, em que na maioria das pessoas que tende a consumir são mais jovens, mas é um sistema disponível para todas as idades e que vai auxiliar no gerenciamento de cada pessoa em relação ao conteudo que consome no dia-a-dia.
+Essa aplicação é destinada ao público que busca nos momentos de lazer, jogar ou assistir algum tipo de conteúdo, e que passam a ter uma comunidade que possua informações diversas sobre esses contéudos. Em relação a área dos jogos, o público predominante é adulto, havendo um equilibrio no gênero, já nas outras áreas como animes, séries e filmes, o público é de todas as idades e generos, sendo então uma aplicação que vai servir as pessoas com acesso a internet, que gostem de filmes, animes, séries ou jogos e que tem interesse em participar de uma comunidade geek, fornecendo um auxilio no gerenciamento do conteúdo que cada pessoa consome no dia-a-dia.
