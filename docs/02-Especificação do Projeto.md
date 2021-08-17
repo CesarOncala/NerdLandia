@@ -7,7 +7,8 @@ Definição do problema e ideia de solução a partir da perspectiva do usuário
 Apresente uma visão geral do que será abordado nesta parte do documento, enumerando as técnicas e/ou ferramentas utilizadas para realizar a especificações do projeto
 
 ## Personas
-![image](https://user-images.githubusercontent.com/52250904/129808067-9d1aff62-cf9f-4858-8d3e-cbcba27db1bb.png)
+![image](https://user-images.githubusercontent.com/52250904/129810235-04fef004-eece-48c1-94b8-e5efff0c7042.png)
+![image](https://user-images.githubusercontent.com/52250904/129811404-7076d5f3-5318-41aa-a9bd-9eabbc2d55de.png)
 
 
 ## Histórias de Usuários
