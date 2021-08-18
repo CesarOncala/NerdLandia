@@ -66,9 +66,9 @@ Abaixo, apresentamos as restrições, estas sendo obrigatórias para atingir a c
 |ID| Restrição                                             |
 |--|-------------------------------------------------------|
 |01| Projeto Nerdland deverá ser entregue conforme as datas e horários estabelecidos, não podendo conter atrasos. |
-|02| Comprometimento da equipe para um bom desenvolvimento do projeto.    |
+|02| Não será permitido irresponsabilidade, sendo fundamental o comprometimento da equipe para um bom desenvolvimento do projeto.    |
 |03| Imprescindível ter conhecimento avançado em tecnologias Web para efetuar um website mais profissional e qualificado, descarta-se o conhecimento básico em tecnologias Web. |
-|04| A equipe responsável para o desenvolvimento do projeto terá somente até 6 participantes. |
+|04| A equipe responsável para o desenvolvimento do projeto deverá ter somente até 6 participantes. |
 
 Datas e horários estabelecidos:
 
