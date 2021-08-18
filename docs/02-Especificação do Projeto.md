@@ -1,10 +1,6 @@
 # Especificações do Projeto
 
-<span style="color:red">Pré-requisitos: <a href="1-Documentação de Contexto.md"> Documentação de Contexto</a></span>
-
-Definição do problema e ideia de solução a partir da perspectiva do usuário. É composta pela definição do  diagrama de personas, histórias de usuários, requisitos funcionais e não funcionais além das restrições do projeto.
-
-Apresente uma visão geral do que será abordado nesta parte do documento, enumerando as técnicas e/ou ferramentas utilizadas para realizar a especificações do projeto
+Nerdland, um website de qualidade e excelência especializado na cultura Geek, no qual apresenta diversos recursos, gerando uma quantidade interessante de informações ao usuário, possibilitando o mesmo a adquirir conhecimento sobre o assunto que o interessa como também compartilhar suas ideias e gostos sobre determinado filme, série, anime e afins. Nerdland apresenta um sistema de avaliação para o usuário avaliar os conteúdos, no qual esta avaliação estará visível a outros usuários, também irá conter rankings, barras de pesquisas, trailers e uma enorme variedade de informações. Apresenta-se um website de fácil navegação e interação entre usuários, buscando atingir a satisfação dos mesmos.
 
 ## Personas
 ![image](https://user-images.githubusercontent.com/52250904/129810235-04fef004-eece-48c1-94b8-e5efff0c7042.png)
