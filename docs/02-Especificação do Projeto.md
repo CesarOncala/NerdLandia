@@ -9,21 +9,15 @@ Nerdland, um website de qualidade e excelência especializado na cultura Geek, n
 
 ## Histórias de Usuários
 
-Com base na análise das personas forma identificadas as seguintes histórias de usuários:
+Com base na análise das personas foram identificadas as seguintes histórias de usuários:
 
-|EU COMO... `PERSONA`| QUERO/PRECISO ... `FUNCIONALIDADE` |PARA ... `MOTIVO/VALOR`                 |
-|--------------------|------------------------------------|----------------------------------------|
-|Usuário do sistema  | Registrar minhas tarefas           | Não esquecer de fazê-las               |
-|Administrador       | Alterar permissões                 | Permitir que possam administrar contas |
-
-Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão e elicitação dos requisitos funcionais e não funcionais da sua aplicação. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
-
-> **Links Úteis**:
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
-> - [User Stories: requisitos que humanos entendem](https://www.luiztools.com.br/post/user-stories-descricao-de-requisitos-que-humanos-entendem/)
-> - [Histórias de Usuários: mais exemplos](https://www.reqview.com/doc/user-stories-example.html)
-> - [9 Common User Story Mistakes](https://airfocus.com/blog/user-story-mistakes/)
+|EU COMO...     | QUERO/PRECISO ...                                   |PARA ...                                     |
+|---------------|-----------------------------------------------------|---------------------------------------------|
+|Sheldon Cooper | Marcar o último episódio de cada série que assistiu | Não esquecer de onde parou                  |
+|Sheldon Cooper | Avaliar série e interagir com outros usuários       | Recomendar suas séries favoritas aos amigos |
+|Sheldon Cooper | Encontrar seus jogos, séries e filmes favoritos     | Ver informações sobre eles                  |
+|Scott Pilgrim  | Avaliar o conteúdo assistido                        | Recomendar o conteúdo a outros usuários     |
+|Scott Pilgrim  | Interagir com outros usuários                       | Discutir sua opinião com seus amigos        |
 
 ## Requisitos
 
