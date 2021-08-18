@@ -66,11 +66,12 @@ Abaixo, apresentamos as restrições, estas sendo obrigatórias para atingir a c
 
 Datas e horários estabelecidos:
 
-![image](https://user-images.githubusercontent.com/58040003/129920916-baffecc1-f15b-4320-a105-86bb5b471290.png)
-
-
-
-
-> **Links Úteis**:
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+|DATA                           | DETALHES                        |
+|-------------------------------|---------------------------------|
+|22 de agosto de 2021 - 23:59   | Sprint 0 - Especificação        |
+|12 de setembro de 2021 - 23:59 | Sprint 1 - Planejamento         |
+|26 de setembro de 2021 - 23:59 | Sprint 2 - Template do Site     |
+|07 de novembro de 2021 - 23:59 | Sprint 3 - Desenvolvimento      |
+|14 de novembro de 2021 - 23:59 | Sprint 4 - Testes               |
+|28 de novembro de 2021 - 23:59 | Sprint 5 - Teste de Usabilidade |
+|30 de novembro de 2021 - 23:59 | Sprint 6 - Apresentação         |
