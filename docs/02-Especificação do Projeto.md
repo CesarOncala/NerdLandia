@@ -61,15 +61,21 @@ todos os aspectos capturados nas Histórias de Usuário foram cobertos.
 
 ## Restrições
 
-O projeto está restrito pelos itens apresentados na tabela a seguir.
+Abaixo, apresentamos as restrições, estas sendo obrigatórias para atingir a conclusão do projeto com eficiência.
 
 |ID| Restrição                                             |
 |--|-------------------------------------------------------|
-|01| O projeto deverá ser entregue até o final do semestre |
-|02| Não pode ser desenvolvido um módulo de backend        |
+|01| Projeto Nerdland deverá ser entregue conforme as datas e horários estabelecidos, não podendo conter atrasos. |
+|02| Comprometimento da equipe para um bom desenvolvimento do projeto.    |
+|03| Imprescindível ter conhecimento avançado em tecnologias Web para efetuar um website mais profissional e qualificado, descarta-se o conhecimento básico em tecnologias Web. |
+|04| A equipe responsável para o desenvolvimento do projeto terá somente até 6 participantes. |
+
+Datas e horários estabelecidos:
+
+![image](https://user-images.githubusercontent.com/58040003/129920916-baffecc1-f15b-4320-a105-86bb5b471290.png)
 
 
-Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
+
 
 > **Links Úteis**:
 > - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
