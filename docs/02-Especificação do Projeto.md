@@ -23,20 +23,33 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 
 As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto.
 
-### Requisitos Funcionais
+Requsitos  funcionais
+ID | Descrição | Principal 
+-- | -- | --
+RF - 01 | o site deve apresentar uma tela principal para os usuários ver qual series, animes e filmes que estão mais bem ranqueados | (alta) 
+RF - 02 | o site deve permitir ao usuário uma opção de filtro/pesquisa para permitir o usuário localizar um gênero ou um filme, serie e anime especifica | (média)
+RF - 03 | o site deve permitir ao usuário visualizar o filme, serie e anime que ele deseja com sinopse e trailer | (alta)
+RF - 04 | o site permiti que usuário avalia o filme, serie e anime podendo assim dar a nota até 5 estrelas | (alta)
+RF - 05 | o site deve permitir que usuário tenha a lista de favoritos onde ele coloca suas series, animes e filmes | (médio)
+RF - 06 | o site deve permitir que o usuário cadastre no site, para assim pode navegar usando todas as funcionalidades | (alto)
+RF - 07 | o site deve permitir adicionar amigos da comunidade, para acompanha suas avaliações e até se comunicar pelo chat | (baixa) 
+RF - 08 | o site deve ter uma página contendo os lançamentos e notícias do mês | (média)
+RF - 09 | O site tem a parte de login para os usuários cadastrados poderem logar | (Alta)
 
-|ID    | Descrição do Requisito  | Prioridade |
-|------|-----------------------------------------|----|
-|RF-001| Permitir que o usuário cadastre tarefas | ALTA | 
-|RF-002| Emitir um relatório de tarefas no mês   | MÉDIA |
 
 
-### Requisitos não Funcionais
 
-|ID     | Descrição do Requisito  |Prioridade |
-|-------|-------------------------|----|
-|RNF-001| O sistema deve ser responsivo para rodar em um dispositivos móvel | MÉDIA | 
-|RNF-002| Deve processar requisições do usuário em no máximo 3s |  BAIXA | 
+Requisitos não Funcionais 
+ID | Descrição | Principal
+-- | -- | --
+RNF - 01 | O site deve ser publicado em um ambiente acessível publicamente na Internet; | (Média)
+RNF - 02 | O site deverá possibilitar uma boa visualização tanto pelo computador quanto pelo celular, transmitindo o projeto de forma adequada ao público | (alta)
+RNF - 03 | O site deve apresenta uma bom contraste entre os elementos da tela, permitindo uma melhor visualização | (média)
+RNF - 04 | O site deve ser compatível com os principais navegadores do mercado (Google Chrome, Firefox, Microsoft Edge) | (Alta)
+RNF - 05 | O site deve oferecer um bom desempenho | (alta)
+RNF - 06 | O site deve oferecer uma boa usabilidade | (alta)  
+RNF - 07 | O site deve gerar facilidade na navegação | (média)
+ 
 
 Com base nas Histórias de Usuário, enumere os requisitos da sua solução. Classifique esses requisitos em dois grupos:
 
