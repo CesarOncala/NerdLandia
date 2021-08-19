@@ -21,7 +21,7 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 |Sheldon Cooper | Encontrar seus jogos, séries e filmes favoritos     | Ver informações sobre eles                  |
 |Scott Pilgrim  | Avaliar o conteúdo assistido                        | Recomendar o conteúdo a outros usuários     |
 |Scott Pilgrim  | Interagir com outros usuários                       | Discutir sua opinião com seus amigos        |
-
+|Ned Leeds      | Analisar as avaliações dos filmes antes de assistir | Gastar seu tempo com um filme bom           |
 
 
 
