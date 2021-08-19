@@ -19,6 +19,8 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 |Scott Pilgrim  | Avaliar o conteúdo assistido                        | Recomendar o conteúdo a outros usuários     |
 |Scott Pilgrim  | Interagir com outros usuários                       | Discutir sua opinião com seus amigos        |
 
+Com base nos personas e no publico alvo, o objetivo central da aplicação NerdLândia trata-se de oferecer a possibilidade de adicionar filmes, jogos e animes em sua lista pessoal, onde todos estes items seguirão o mesmo modelo padrão, e nesta lista, o usuário poderá acessa-la e avaliar os items que foram adicionados.
+
 ## Requisitos
 
 As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto.
@@ -35,7 +37,7 @@ RF - 06 | o site deve permitir que o usuário cadastre no site, para assim pode 
 RF - 07 | o site deve permitir adicionar amigos da comunidade, para acompanha suas avaliações e até se comunicar pelo chat | (baixa) 
 RF - 08 | o site deve ter uma página contendo os lançamentos e notícias do mês | (média)
 RF - 09 | O site tem a parte de login para os usuários cadastrados poderem logar | (Alta)
-
+RF - 08 | o site deve ter uma página contendo os lançamentos e notícias do mês | (baixa)
 
 
 
@@ -49,6 +51,7 @@ RNF - 04 | O site deve ser compatível com os principais navegadores do mercado 
 RNF - 05 | O site deve oferecer um bom desempenho | (alta)
 RNF - 06 | O site deve oferecer uma boa usabilidade | (alta)  
 RNF - 07 | O site deve gerar facilidade na navegação | (média)
+RNF - 08 | O sistema deve atualizar o conteudo das páginas sem que para isso, seja necessário recarregar a página aberta | (alta)
  
 ## Restrições
 
