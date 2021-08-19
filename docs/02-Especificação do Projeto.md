@@ -5,6 +5,8 @@ Nerdland, um website de qualidade e excelência especializado na cultura Geek, n
 ## Personas
 ![image](https://user-images.githubusercontent.com/52250904/129810235-04fef004-eece-48c1-94b8-e5efff0c7042.png)
 ![image](https://user-images.githubusercontent.com/52250904/129811404-7076d5f3-5318-41aa-a9bd-9eabbc2d55de.png)
+![Ned](https://user-images.githubusercontent.com/58040003/130147684-2f562f67-c2b0-466d-bc64-543a184643d3.PNG)
+
 
 
 ## Histórias de Usuários
