@@ -4,9 +4,12 @@ Nerdland, um website de qualidade e excelência especializado na cultura Geek, n
 
 ## Personas
 ![image](https://user-images.githubusercontent.com/52250904/129810235-04fef004-eece-48c1-94b8-e5efff0c7042.png)
+![image](https://user-images.githubusercontent.com/52250904/130329219-49f89083-d50a-475e-a7a6-f8dec94743e9.png)
 ![image](https://user-images.githubusercontent.com/52250904/129811404-7076d5f3-5318-41aa-a9bd-9eabbc2d55de.png)
 ![Netcompleto](https://user-images.githubusercontent.com/58040003/130147874-0619db8d-6a93-4946-8b46-1507d50cf0e3.PNG)
 ![image](https://user-images.githubusercontent.com/84421863/130325919-b3cd02a8-de53-4442-82ee-c582c23273f3.png)
+
+
 
 
 
@@ -26,7 +29,7 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 |Scott Pilgrim  | De uma maneira de interagir com os meus amigos | Compartilhar minha opinião sobre os filmes que assisto com os meus amigos |
 |Ned Leeds      | Analisar as avaliações de filmes que eu gostaria de assistir | Não perder tempo com um filme que não tenha uma boa avaliação |
 |Charlie Bradbury | Compartilhar meus filmes e séries preferidos | Discutir com meus amigos no nosso clube nerd |
-
+|Howard Wolowitz | Organizar meus filmes, jogos e series  | Criar uma lista em que eu possa escolher um conteudo para relembra-lo em dias nostálgicos  e compartilha-los com pessoas que tenham gostos em comum | 
 
 
 ## Requisitos
