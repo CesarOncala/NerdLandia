@@ -15,6 +15,7 @@ Trata-se de uma aplicação cujo objetivo é rankear e listar conteudos relacion
 * Leonardo Aleixo Lopes
 * Lucas Fernando Romero
 * Samuel Santos Moreira 
+* Samara Sathler de Sousa
 
 ## Orientador
 
