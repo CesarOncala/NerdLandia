@@ -16,12 +16,12 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 
 |EU COMO...     | QUERO/PRECISO ...                                   |PARA ...                                     |
 |---------------|-----------------------------------------------------|---------------------------------------------|
-|Sheldon Cooper |Marcar o último episódio da série que está assistindo | Não esquecer em qual episodeo parou                 |
-|Sheldon Cooper | Avaliar série e interagir com outros usuários       | Recomendar suas séries favoritas aos amigos |
-|Sheldon Cooper | Encontrar seus jogos, séries e filmes favoritos     | Ver informações sobre eles                  |
-|Scott Pilgrim  | Avaliar o conteúdo assistido                        | Recomendar o conteúdo a outros usuários     |
-|Scott Pilgrim  | Interagir com outros usuários                       | Discutir sua opinião com seus amigos        |
-|Ned Leeds      | Analisar as avaliações dos filmes antes de assistir | Gastar seu tempo com um filme bom           |
+|Sheldon Cooper | Marcar qual foi o ultimo episódio que assisti das séries Mandalorian e Star Trek | Que eu possa continuar assistindo-as sabendo de onde eu parei |
+|Sheldon Cooper | Avaliar as séries que eu assisto no dia a dia | Que eu possa recomendar as minhas séries favoritas aos meus amigos e outros usuários |
+|Sheldon Cooper | Encontrar páginas sobre meus jogos, filmes e séries favoritas | Ter acesso a informações desses tipos de conteúdo quando eu tiver curiosidade |
+|Scott Pilgrim  | Avaliar os filmes que eu assisti durante as férias | Recomendar e discutir sobre os filmes com meus amigos e outros usuários |
+|Scott Pilgrim  | De uma maneira de interagir com os meus amigos | Compartilhar minha opinião sobre os filmes que assisto com os meus amigos |
+|Ned Leeds      | Analisar as avaliações de filmes que eu gostaria de assistir | Não perder tempo com um filme que não tenha uma boa avaliação |
 
 
 
