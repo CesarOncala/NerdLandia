@@ -62,3 +62,4 @@ Coloque  informações sobre detalhes da implementação do Scrum seguido pelo g
 |------------------|------------------- |----------------------------------------------|
 | Editor de Código | Visual Studio Code | Foi escolhido pois possui integração com o Github; depuração do código, é um programa leve, que não influencia muito no desempenho da máquina, possui suporte para html, css e javascript, e além disso existe varias extensões para facilitar o desenvolvimento do código. |
 | Ferramentas de Comunicação | Google Meet e Microsoft Teams | O google meet foi escolhido pois já era usado entre os integrantes do grupo em outros projetos e o Microsoft Teams foi escolhido devido as funcionalidades como armazenar arquivos, organizar chamadas, dentre outros |
+|Ferramentas de desenho de tela (wireframing) | Marvel App | Marvel App foi escolhido pois é gratuito, completo, fácilidade em desenvolver e escrever ideias para o layout da tela |
