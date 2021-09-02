@@ -58,20 +58,6 @@ Coloque  informações sobre detalhes da implementação do Scrum seguido pelo g
 
 ### Ferramentas
 
-As ferramentas empregadas no projeto são:
-
-- Editor de código.
-- Ferramentas de comunicação
-- Ferramentas de desenho de tela (_wireframing_)
-
-O editor de código foi escolhido porque ele possui uma integração com o
-sistema de versão. As ferramentas de comunicação utilizadas possuem
-integração semelhante e por isso foram selecionadas. Por fim, para criar
-diagramas utilizamos essa ferramenta por melhor captar as
-necessidades da nossa solução.
-
-Liste quais ferramentas foram empregadas no desenvolvimento do projeto, justificando a escolha delas, sempre que possível.
- 
-> **Possíveis Ferramentas que auxiliarão no gerenciamento**: 
-> - [Slack](https://slack.com/)
-> - [Github](https://github.com/)
+|Ferramentas       | Nome               | Justificativa                                |
+|------------------|------------------- |----------------------------------------------|
+| Editor de Código | Visual Studio Code | Foi escolhido pois possui integração com o Github; depuração do código, é um programa leve, que não influencia muito no desempenho da máquina, possui suporte para html, css e javascript, e além disso existe varias extensões para facilitar o desenvolvimento do código. |
