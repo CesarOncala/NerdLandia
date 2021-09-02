@@ -43,7 +43,9 @@ Product Owner: Samuel Santos Moreira
 Dev Team: Gabriel Jorge Soalheiro Só; Leonardo Aleixo Lopes, Lucas Fernando Romero Santos; Samara Sathler de Sousa
 
 César terá um dos papeis mais importantes do projeto, pois ele que é o responsável por gerenciar os processos, orientar o restante da equipe, e também irá ajudar em outras partes do projeto
+
 Samuel terá o papel de construir o projeto da melhor forma possível, apresentando os riscos e benefícios, irá auxiliar no que pode ser feito, no que é possível fazer, e também a necessidade do cliente.
+
 Gabriel, Leonardo, Lucas e Samara serão direcionados pelo Scrum Master, cumprindo com o desenvolvimento do projeto para a entrega do produto.
 
 ### Processo
