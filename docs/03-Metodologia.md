@@ -1,9 +1,10 @@
 
 # Metodologia
 
-<span style="color:red">Pré-requisitos: <a href="2-Especificação do Projeto.md"> Documentação de Especificação</a></span>
+Utilizaremos a metodológia ágil Scrum, que consiste na execução do projeto separando por sprints, com o intuito de gerênciar o andamento do projeto de forma eficiente. O ambiente de trabalho será em home office e os encontros serão realizados  semanalmente pelo Microsoft Teams ou Google Meet, onde as tarefas serão gerenciadas pelo Kanban do GitHub, separadas por tags de acordo com o tipo de tarefa. 
 
-Descreva aqui a metodologia de trabalho do grupo para atacar o problema. Definições sobre os ambiente de trabalho utilizados pela  equipe para desenvolver o projeto. Abrange a relação de ambientes utilizados, a estrutura para gestão do código fonte, além da definição do processo e ferramenta através dos quais a equipe se organiza (Gestão de Times).
+Mais detalhes serão apresentados nos tópicos a seguir.
+
 
 ## Controle de Versão
 
@@ -41,7 +42,7 @@ Apresente a divisão de papéis entre os membros do grupo.
 
 ### Processo
 
-Para o gerenciamento de backlog do sistema, estamos utilizando o GitHub no modelo  Kanban, onde as issues são divididas em ToDo, Progress e Complete e separadas entre os papéis em cada etapa do projeto. Temos reuniões semanais online pela plataforma Teams todas as quarta-feiras, onde definimos o escopo da semana com a as atividades a serem realizadas, repassamos eventuais impedimentos  e revisamos o progresso das atividades.
+Para o gerenciamento de backlog do sistema, estamos utilizando o GitHub no modelo  Kanban, onde as issues são divididas em ToDo, Progress e Complete e separadas entre os papéis em cada etapa do projeto. Temos reuniões semanais online pela plataforma Microsfot Teams ou Google Meet, sendo todas estas as quarta-feiras, onde definimos o escopo da semana com a as atividades a serem realizadas, repassamos eventuais impedimentos  e revisamos o progresso das atividades.
 
 Exemplo:
 ![image](https://user-images.githubusercontent.com/52250904/131763254-c7490636-a7ee-4b74-858e-c65c4824f2cc.png)
