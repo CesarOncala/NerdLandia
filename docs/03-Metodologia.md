@@ -42,6 +42,10 @@ Product Owner: Samuel Santos Moreira
 
 Dev Team: Gabriel Jorge Soalheiro Só; Leonardo Aleixo Lopes, Lucas Fernando Romero Santos; Samara Sathler de Sousa
 
+César terá um dos papeis mais importantes do projeto, pois ele que é o responsável por gerenciar os processos, orientar o restante da equipe, e também irá ajudar em outras partes do projeto
+Samuel terá o papel de construir o projeto da melhor forma possível, apresentando os riscos e benefícios, irá auxiliar no que pode ser feito, no que é possível fazer, e também a necessidade do cliente.
+Gabriel, Leonardo, Lucas e Samara serão direcionados pelo Scrum Master, cumprindo com o desenvolvimento do projeto para a entrega do produto.
+
 ### Processo
 
 Para o gerenciamento de backlog do sistema, estamos utilizando o GitHub no modelo  Kanban, onde as issues são divididas em ToDo, Progress e Complete e separadas entre os papéis em cada etapa do projeto. Temos reuniões semanais online pela plataforma Microsfot Teams ou Google Meet, sendo todas estas as quarta-feiras, onde definimos o escopo da semana com a as atividades a serem realizadas, repassamos eventuais impedimentos  e revisamos o progresso das atividades.
