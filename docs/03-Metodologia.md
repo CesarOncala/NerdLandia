@@ -11,12 +11,10 @@ A ferramenta de controle de versão adotada no projeto foi o
 [Git](https://git-scm.com/), sendo que o [Github](https://github.com)
 foi utilizado para hospedagem do repositório.
 
-O projeto segue a seguinte convenção para o nome de branches:
+O projeto segue a seguinte convenção para o nome de branchs:
 
-- `main`: versão estável já testada do software
-- `unstable`: versão já testada do software, porém instável
-- `testing`: versão em testes do software
-- `dev`: versão de desenvolvimento do software
+- `master`: versão estável já testada do software
+- `dev`: versão de desenvolvimento do software para cada desenvolvedor
 
 Quanto à gerência de issues, o projeto adota a seguinte convenção para
 etiquetas:
@@ -26,14 +24,9 @@ etiquetas:
 - `enhancement`: uma funcionalidade precisa ser melhorada
 - `feature`: uma nova funcionalidade precisa ser introduzida
 
-Discuta como a configuração do projeto foi feita na ferramenta de versionamento escolhida. Exponha como a gerência de tags, merges, commits e branchs é realizada. Discuta como a gerência de issues foi realizada.
+Para gerênciamento de controle de versão do projeto, teremos uma branch principal (master) onde todas as outras  branchs serão criadas a partir da master e utilizadas durante o desenvolvimento do projeto em que cada desenvolvedor terá sua própria branch (dev) e irá realizar commits nesta. No final de cada semana será feito o merge pela master, com as branchs de cada integrante da equipe. Os commits terão uma convenção em que serão classificados pelas tags supracitadas e uma descrição geral do que foi realizado no respectivo commit.
 
-> **Links Úteis**:
-> - [Tutorial GitHub](https://guides.github.com/activities/hello-world/)
-> - [Git e Github](https://www.youtube.com/playlist?list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA)
->  - [Comparando fluxos de trabalho](https://www.atlassian.com/br/git/tutorials/comparing-workflows)
-> - [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
-> - [The gitflow workflow - in less than 5 mins](https://www.youtube.com/watch?v=1SXpE08hvGs)
+
 
 ## Gerenciamento de Projeto
 
@@ -48,19 +41,28 @@ Apresente a divisão de papéis entre os membros do grupo.
 
 ### Processo
 
-Coloque  informações sobre detalhes da implementação do Scrum seguido pelo grupo. O grupo poderá fazer uso de ferramentas on-line para acompanhar o andamento do projeto, a execução das tarefas e o status de desenvolvimento da solução.
- 
-> **Links Úteis**:
-> - [Project management, made simple](https://github.com/features/project-management/)
-> - [Sobre quadros de projeto](https://docs.github.com/pt/github/managing-your-work-on-github/about-project-boards)
-> - [Como criar Backlogs no Github](https://www.youtube.com/watch?v=RXEy6CFu9Hk)
-> - [Tutorial Slack](https://slack.com/intl/en-br/)
+Para o gerenciamento de backlog do sistema, estamos utilizando o GitHub no modelo  Kanban, onde as issues são divididas em ToDo, Progress e Complete e separadas entre os papéis em cada etapa do projeto. Temos reuniões semanais online pela plataforma Teams todas as quarta-feiras, onde definimos o escopo da semana com a as atividades a serem realizadas, repassamos eventuais impedimentos  e revisamos o progresso das atividades.
+
+Exemplo:
+![image](https://user-images.githubusercontent.com/52250904/131763254-c7490636-a7ee-4b74-858e-c65c4824f2cc.png)
+
 
 ### Ferramentas
 
-|Ferramentas       | Nome               | Justificativa                                |
-|------------------|------------------- |----------------------------------------------|
-| Ferramenta de Gerenciamento | Github | Github foi escolhido pois ele permite gerenciar os projetos, com a contribuição de cada participante, organizando as tarefas entre a equipe.|
-| Editor de Código | Visual Studio Code | Foi escolhido pois possui integração com o Github; depuração do código, é um programa leve, que não influencia muito no desempenho da máquina, possui suporte para html, css e javascript, e além disso existe varias extensões para facilitar o desenvolvimento do código. |
-| Ferramentas de Comunicação | Google Meet e Microsoft Teams | O google meet foi escolhido pois já era usado entre os integrantes do grupo em outros projetos e o Microsoft Teams foi escolhido devido as funcionalidades como armazenar arquivos, organizar chamadas, dentre outros |
-|Ferramentas de desenho de tela (wireframing) | Marvel App | Marvel App foi escolhido pois é gratuito, completo, fácilidade em desenvolver e escrever ideias para o layout da tela |
+As ferramentas empregadas no projeto são:
+
+- Editor de código.
+- Ferramentas de comunicação
+- Ferramentas de desenho de tela (_wireframing_)
+
+O editor de código foi escolhido porque ele possui uma integração com o
+sistema de versão. As ferramentas de comunicação utilizadas possuem
+integração semelhante e por isso foram selecionadas. Por fim, para criar
+diagramas utilizamos essa ferramenta por melhor captar as
+necessidades da nossa solução.
+
+Liste quais ferramentas foram empregadas no desenvolvimento do projeto, justificando a escolha delas, sempre que possível.
+ 
+> **Possíveis Ferramentas que auxiliarão no gerenciamento**: 
+> - [Slack](https://slack.com/)
+> - [Github](https://github.com/)
