@@ -37,29 +37,29 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto.
 
 Requsitos  funcionais
-ID | Descrição | Principal 
--- | -- | --
-RF - 01 | o site deve apresentar uma dashboard para o usuário ver qual series, animes,jogos e filmes que estão mais bem ranqueados | (alta) 
-RF - 02 | o site deve permitir ao usuário uma opção de filtro/pesquisa para que o usuário possa localizar o conteudo desejado | (média)
-RF - 03 | o site deve permitir ao usuário visualizar o filme, jogo ou serie e anime que ele deseja com sinopse e trailer | (alta)
-RF - 04 | o site deve permitir que usuário avalie determinado conteudo em 1 até 5 estrelas | (alta)
-RF - 05 | o site deve permitir que usuário tenha a lista de favoritos onde ele podera adicionar os seus conteudos| (médio)
-RF - 06 | o site deve permitir que o usuário cadastre se uma conta no site, para  assim poder navegar usando todas as funcionalidades | (alto)
-RF - 07 | o site deve permitir adicionar amigos da comunidade, para que os amigos possam acompanhar suas atividades de avaliação na aplicão | (baixa) 
+|ID | Descrição | Principal |
+|-- | -- | -- |
+|RF - 01 | o site deve apresentar uma dashboard para o usuário ver qual series, animes,jogos e filmes que estão mais bem ranqueados | (alta) |
+|RF - 02 | o site deve permitir ao usuário uma opção de filtro/pesquisa para que o usuário possa localizar o conteudo desejado | (média)|
+|RF - 03 | o site deve permitir ao usuário visualizar o filme, jogo ou serie e anime que ele deseja com sinopse e trailer | (alta)|
+|RF - 04 | o site deve permitir que usuário avalie determinado conteudo em 1 até 5 estrelas | (alta)|
+|RF - 05 | o site deve permitir que usuário tenha a lista de favoritos onde ele podera adicionar os seus conteudos| (médio) |
+|RF - 06 | o site deve permitir que o usuário cadastre se uma conta no site, para  assim poder navegar usando todas as funcionalidades | (alto) |
+|RF - 07 | o site deve permitir adicionar amigos da comunidade, para que os amigos possam acompanhar suas atividades de avaliação na aplicão | (baixa) |
 
 
 
 Requisitos não Funcionais 
-ID | Descrição | Principal
--- | -- | --
-RNF - 01 | O site deve ser publicado em um ambiente acessível publicamente na Internet; | (Média)
-RNF - 02 | O site deverá possibilitar uma boa visualização tanto pelo computador quanto pelo celular, transmitindo o projeto de forma adequada ao público | (alta)
-RNF - 03 | O site deve apresentar um bom contraste entre os elementos da tela, permitindo uma melhor visualização | (média)
-RNF - 04 | O site deve ser compatível com os principais navegadores do mercado (Google Chrome, Firefox, Microsoft Edge) | (Alta)
-RNF - 05 | O site deve oferecer um bom desempenho | (alta)
-RNF - 06 | O site deve oferecer uma boa usabilidade | (alta)  
-RNF - 07 | O site deve ser  de facil navegação | (média)
-RNF - 08 | O sistema deve atualizar o conteudo das páginas sem que para isso, seja necessário recarregar a página aberta | (alta)
+|ID | Descrição | Principal|
+|-- | -- | --|
+|RNF - 01 | O site deve ser publicado em um ambiente acessível publicamente na Internet; | (Média)|
+|RNF - 02 | O site deverá possibilitar uma boa visualização tanto pelo computador quanto pelo celular, transmitindo o projeto de forma adequada ao público | (alta)|
+|RNF - 03 | O site deve apresentar um bom contraste entre os elementos da tela, permitindo uma melhor visualização | (média)|
+|RNF - 04 | O site deve ser compatível com os principais navegadores do mercado (Google Chrome, Firefox, Microsoft Edge) | (Alta)|
+|RNF - 05 | O site deve oferecer um bom desempenho | (alta)|
+|RNF - 06 | O site deve oferecer uma boa usabilidade | (alta)  |
+|RNF - 07 | O site deve ser  de facil navegação | (média)|
+|RNF - 08 | O sistema deve atualizar o conteudo das páginas sem que para isso, seja necessário recarregar a página aberta | (alta)|
  
 ## Restrições
 
