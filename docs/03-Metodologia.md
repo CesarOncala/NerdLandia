@@ -35,8 +35,11 @@ Para gerênciamento de controle de versão do projeto, teremos uma branch princi
 
 Para uma melhor estruturação do projeto, foi escolhido o Scrum, para que seja possível entregar o projeto com qualidade.
 Os papéis de cada um são: 
+
 Scrum Master: César Henrique Alves Oncala
+
 Product Owner: Samuel Santos Moreira
+
 Dev Team: Gabriel Jorge Soalheiro Só; Leonardo Aleixo Lopes, Lucas Fernando Romero Santos; Samara Sathler de Sousa
 
 ### Processo
