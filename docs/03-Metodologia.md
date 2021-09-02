@@ -49,20 +49,9 @@ Exemplo:
 
 ### Ferramentas
 
-As ferramentas empregadas no projeto são:
-
-- Editor de código.
-- Ferramentas de comunicação
-- Ferramentas de desenho de tela (_wireframing_)
-
-O editor de código foi escolhido porque ele possui uma integração com o
-sistema de versão. As ferramentas de comunicação utilizadas possuem
-integração semelhante e por isso foram selecionadas. Por fim, para criar
-diagramas utilizamos essa ferramenta por melhor captar as
-necessidades da nossa solução.
-
-Liste quais ferramentas foram empregadas no desenvolvimento do projeto, justificando a escolha delas, sempre que possível.
- 
-> **Possíveis Ferramentas que auxiliarão no gerenciamento**: 
-> - [Slack](https://slack.com/)
-> - [Github](https://github.com/)
+|Ferramentas       | Nome               | Justificativa                                |
+|------------------|------------------- |----------------------------------------------|
+| Ferramenta de Gerenciamento | Github | Github foi escolhido pois ele permite gerenciar os projetos, com a contribuição de cada participante, organizando as tarefas entre a equipe.|
+| Editor de Código | Visual Studio Code | Foi escolhido pois possui integração com o Github; depuração do código, é um programa leve, que não influencia muito no desempenho da máquina, possui suporte para html, css e javascript, e além disso existe varias extensões para facilitar o desenvolvimento do código. |
+| Ferramentas de Comunicação | Google Meet e Microsoft Teams | O google meet foi escolhido pois já era usado entre os integrantes do grupo em outros projetos e o Microsoft Teams foi escolhido devido as funcionalidades como armazenar arquivos, organizar chamadas, dentre outros |
+|Ferramentas de desenho de tela (wireframing) | Marvel App | Marvel App foi escolhido pois é gratuito, completo, fácilidade em desenvolver e escrever ideias para o layout da tela |
