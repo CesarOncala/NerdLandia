@@ -9,11 +9,17 @@ Portanto, é apresentado a visão geral do passo a passo das interações do usu
 ![WhatsApp Image 2021-09-02 at 15 26 36](https://user-images.githubusercontent.com/58047536/131897992-c573578a-094d-4cc2-8b80-580a2beeb66b.jpeg)
 
 ## Wireframes
+### DashBoard
 ![image](https://user-images.githubusercontent.com/52250904/132427207-5de987dd-0e20-47d2-8f25-19de4d7bc644.png)
-
+### Comunidade
 ![image](https://user-images.githubusercontent.com/58040003/132567628-7b7d8177-441d-4836-adf9-798e2fbb1ade.png)
+### Relatórios
+![image](https://user-images.githubusercontent.com/52250904/132591467-12c2418b-7280-4565-8d8e-fa181f435ff5.png)
+### Suporte
+![image](https://user-images.githubusercontent.com/52250904/132591270-ef51b72a-d1ff-411e-af11-36f55e77eaa7.png)
+### Lista
+![image](https://user-images.githubusercontent.com/52250904/132591312-d651a9b3-dfc2-4240-8985-2250669abf2a.png)
 
 
-São protótipos usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante do layout de elementos fundamentais na interface.
  
 
