@@ -1,6 +1,7 @@
 # Projeto de Interface
 
 A interface foi elaborada com o objetivo de satisfazer o público geek, trazendo diversas informações, com uma fácil navegação no website. Para isso, o site irá conter uma tela de cadastro, atendendo ao RF06. Posteriormente uma página inicial com as lista de favoritos, atendendo ao RF05, lista de amigos e suas recomendações, atendendo ao RF07, um menu, com acesso as listas dos conteúdos com a opção de avaliá-los, atendendo ao RF03 e RF04, dashboard, atendendo ao RF01, relatórios, comunidade e suporte, além da barra de pesquisa, que permite ao usuário pesquisar determinado conteúdo, atendendo ao RF02. Diante dessas opções e elementos na interface do website, a satisfação dos usuários serão alcançadas e todos os objetivos serão atingidos.
+
 Portanto, é apresentado a visão geral o passo a passo das interações do usuário no website (User Flow) e as telas, contendo os elementos fundamentais que irão fazer parte do website (wireframes).
 
 ## User Flow
