@@ -16,9 +16,9 @@ Portanto, é apresentado a visão geral do passo a passo das interações do usu
 ### Relatórios
 ![image](https://user-images.githubusercontent.com/52250904/132591467-12c2418b-7280-4565-8d8e-fa181f435ff5.png)
 ### Suporte
-![image](https://user-images.githubusercontent.com/52250904/132591270-ef51b72a-d1ff-411e-af11-36f55e77eaa7.png)
+![image](https://user-images.githubusercontent.com/84421863/132600448-fa16a48b-36ce-4275-b546-5b7c08c333fb.png)
 ### Lista
-![image](https://user-images.githubusercontent.com/52250904/132591312-d651a9b3-dfc2-4240-8985-2250669abf2a.png)
+![image](https://user-images.githubusercontent.com/84421863/132600493-6557ff23-bbe3-49d2-9704-015647f3bb98.png)
 
 
  
