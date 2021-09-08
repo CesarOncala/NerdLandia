@@ -11,6 +11,9 @@ Portanto, é apresentado a visão geral do passo a passo das interações do usu
 ## Wireframes
 ![image](https://user-images.githubusercontent.com/52250904/132427207-5de987dd-0e20-47d2-8f25-19de4d7bc644.png)
 
+![image](https://user-images.githubusercontent.com/58040003/132567369-c921e479-c31b-4830-bc5f-ddfaba44bad0.png)
+
+
 São protótipos usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante do layout de elementos fundamentais na interface.
  
 
