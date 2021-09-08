@@ -1,10 +1,6 @@
 # Projeto de Interface
 
-<span style="color:red">Pré-requisitos: <a href="2-Especificação do Projeto.md"> Documentação de Especificação</a></span>
-
-Visão geral da interação do usuário pelas telas do sistema e protótipo interativo das telas com as funcionalidades que fazem parte do sistema (wireframes).
-
- Apresente as principais interfaces da plataforma. Discuta como ela foi elaborada de forma a atender os requisitos funcionais, não funcionais e histórias de usuário abordados nas <a href="2-Especificação do Projeto.md"> Documentação de Especificação</a>.
+A interface foi elaborada com o objetivo de satisfazer o público geek, trazendo diversas informações, com uma fácil navegação no website. Para isso, o site irá conter uma tela de cadastro, atendendo ao RF06. Posteriormente uma página inicial com as lista de favoritos, atendendo ao RF05, lista de amigos e suas recomendações, atendendo ao RF07, um menu, com acesso as listas dos conteúdos com a opção de avaliá-los, atendendo ao RF03 e RF04, dashboard, atendendo ao RF01, relatórios, comunidade e suporte, além da barra de pesquisa, que permite ao usuário pesquisar determinado conteúdo, atendendo ao RF02. Diante dessas opções e elementos na interface do website, a satisfação dos usuários serão alcançadas e todos os objetivos serão atingidos.
 
 ## User Flow
 
