@@ -15,6 +15,7 @@ namespace NerdLand.Controllers
 
         public HomeController(ILogger<HomeController> logger)
         {
+            // Teste
             _logger = logger;
         }
 
