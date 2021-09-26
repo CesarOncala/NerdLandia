@@ -6,3 +6,8 @@ build_property.ProjectTypeGuids =
 build_property.PublishSingleFile = 
 build_property.IncludeAllContentForSelfExtract = 
 build_property._SupportedPlatformList = Android,iOS,Linux,macOS,Windows
+<<<<<<< HEAD
+=======
+build_property.RootNamespace = Enums
+build_property.ProjectDir = D:\Users\samara\Desktop\PUC\2021-2\TECWEB\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\
+>>>>>>> d1ad7b917f6be418f29b5c7112365512585c16bf

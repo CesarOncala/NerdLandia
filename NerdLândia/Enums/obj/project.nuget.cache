@@ -1,8 +1,14 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "zCxqMirJPDutFJMa+PI1MiEA2MGfYCUrHSIzlaOojLZHHOxr1l5IPEcDgU5w1N+1GHqQTY9SXv7sION7AtvTWw==",
   "success": true,
   "projectFilePath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+=======
+  "dgSpecHash": "Fvt1smJTDvgNgq7WoJjJ7lZf7/Xsti8Cqxil3MDthElGixScLnxd2p8qxHGlhfCA0rFM7u9jP6ZV10suFiLAMg==",
+  "success": true,
+  "projectFilePath": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+>>>>>>> d1ad7b917f6be418f29b5c7112365512585c16bf
   "expectedPackageFiles": [],
   "logs": []
 }

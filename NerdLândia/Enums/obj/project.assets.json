@@ -8,11 +8,16 @@
     "net5.0": []
   },
   "packageFolders": {
+<<<<<<< HEAD
     "C:\\Users\\rick\\.nuget\\packages\\": {}
+=======
+    "D:\\Users\\samara\\.nuget\\packages\\": {}
+>>>>>>> d1ad7b917f6be418f29b5c7112365512585c16bf
   },
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
       "projectName": "Enums",
       "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
@@ -21,6 +26,16 @@
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\rick\\AppData\\Roaming\\NuGet\\NuGet.Config"
+=======
+      "projectUniqueName": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+      "projectName": "Enums",
+      "projectPath": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+      "packagesPath": "D:\\Users\\samara\\.nuget\\packages\\",
+      "outputPath": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "D:\\Users\\samara\\AppData\\Roaming\\NuGet\\NuGet.Config"
+>>>>>>> d1ad7b917f6be418f29b5c7112365512585c16bf
       ],
       "originalTargetFrameworks": [
         "net5.0"
@@ -58,7 +73,11 @@
             "privateAssets": "all"
           }
         },
+<<<<<<< HEAD
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.301\\RuntimeIdentifierGraph.json"
+=======
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.401\\RuntimeIdentifierGraph.json"
+>>>>>>> d1ad7b917f6be418f29b5c7112365512585c16bf
       }
     }
   }
