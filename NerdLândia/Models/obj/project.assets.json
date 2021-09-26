@@ -8,19 +8,19 @@
     "net5.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Lucas\\.nuget\\packages\\": {}
+    "D:\\Users\\samara\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Lucas\\Desktop\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
+      "projectUniqueName": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
       "projectName": "Models",
-      "projectPath": "C:\\Users\\Lucas\\Desktop\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
-      "packagesPath": "C:\\Users\\Lucas\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Lucas\\Desktop\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\obj\\",
+      "projectPath": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
+      "packagesPath": "D:\\Users\\samara\\.nuget\\packages\\",
+      "outputPath": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Lucas\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "D:\\Users\\samara\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net5.0"
@@ -58,7 +58,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.400\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.401\\RuntimeIdentifierGraph.json"
       }
     }
   }
