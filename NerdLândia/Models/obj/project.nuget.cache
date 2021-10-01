@@ -1,15 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "TZGiG/aIwDDYkYPw+SKWGEkWGltZk4etg+A5jnExpPX2V4ujcm3IvsRAKu6KYDOaMyCZkv3rABKEOJn3yPNMIQ==",
+  "dgSpecHash": "PRo+DhTv9UZv4Z4xBL6sVBR2t1OYcWLCMExpE0SBy88njI9m5BETqJc6saFqH48wSzw4aaZISIO9ADIUJybX3A==",
   "success": true,
   "projectFilePath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
   "expectedPackageFiles": [],
-  "logs": [
-    {
-      "code": "Undefined",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Problema ao ler o arquivo de cache C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\obj\\project.nuget.cache: Invalid property identifier character: <. Path 'version', line 3, position 0."
-    }
-  ]
+  "logs": []
 }

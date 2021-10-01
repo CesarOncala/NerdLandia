@@ -5,9 +5,10 @@ using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
-using NerdLand.Models;
+using Models;
 
-namespace NerdLand.Controllers
+
+namespace Web.Controllers
 {
     public class HomeController : Controller
     {

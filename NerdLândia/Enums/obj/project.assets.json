@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+      "projectUniqueName": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
       "projectName": "Enums",
-      "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+      "projectPath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
       "packagesPath": "C:\\Users\\rick\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\obj\\",
+      "outputPath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\rick\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -61,13 +61,5 @@
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.301\\RuntimeIdentifierGraph.json"
       }
     }
-  },
-  "logs": [
-    {
-      "code": "Undefined",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Problema ao ler o arquivo de cache C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\obj\\project.nuget.cache: Invalid property identifier character: <. Path 'version', line 3, position 0."
-    }
-  ]
+  }
 }
