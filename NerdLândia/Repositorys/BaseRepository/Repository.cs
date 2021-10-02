@@ -4,10 +4,9 @@ using System;
 using Microsoft.EntityFrameworkCore;
 using System.Threading.Tasks;
 using Models;
-using Web.Context;
-using Web.BaseRepository;
+using DataAccess.Context;
 
-namespace Web.Repositorys
+namespace Repositorys.BaseRepository
 {
     public class Repository<T> : IRepository<T> where T : BaseModel
     {

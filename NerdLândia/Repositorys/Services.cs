@@ -1,0 +1,18 @@
+﻿using System;
+using DataAccess.Context;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace Repositorys
+{
+    public static class Services
+    {
+        public static void ConfigureServices(IServiceCollection services, IConfiguration Configuration)
+        {
+            services.AddDbContext<ApplicationDBContext>(o => o.UseMySql(
+             Configuration.GetConnectionString("Default"),
+            new MySqlServerVersion(new Version(8, 0, 11))));
+        }
+    }
+}

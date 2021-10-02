@@ -9,7 +9,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.EntityFrameworkCore;
-using Web.Context;
+using Repositorys;
 
 namespace Web
 {
@@ -25,11 +25,8 @@ namespace Web
         // This method gets called by the runtime. Use this method to add services to the container.
         public void ConfigureServices(IServiceCollection services)
         {
+            Services.ConfigureServices(services,Configuration);
             services.AddControllersWithViews();
-
-            services.AddDbContext<ApplicationDBContext>(o => o.UseMySql(
-           Configuration.GetConnectionString("Default"),
-           new MySqlServerVersion(new Version(8, 0, 11))));
         }
 
         // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
