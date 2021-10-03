@@ -9,8 +9,9 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build",
+//            "requireExactSource": false,
             // If you have changed target frameworks, make sure to update the program path.
-            "program": "${workspaceFolder}/Web/bin/Debug/net5.0/NerdLand.dll",
+            "program": "${workspaceFolder}/Web/bin/Debug/net5.0/Web.dll",
             "args": [],
             "cwd": "${workspaceFolder}/Web",
             "stopAtEntry": false,

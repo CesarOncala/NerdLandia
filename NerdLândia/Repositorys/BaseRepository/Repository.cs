@@ -5,6 +5,7 @@ using Microsoft.EntityFrameworkCore;
 using System.Threading.Tasks;
 using Models;
 using DataAccess.Context;
+using Repositorys;
 
 namespace Repositorys.BaseRepository
 {

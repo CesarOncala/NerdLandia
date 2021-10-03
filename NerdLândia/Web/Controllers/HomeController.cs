@@ -6,23 +6,24 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Models;
-
+using Repositorys;
 
 namespace Web.Controllers
 {
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
-
-        public HomeController(ILogger<HomeController> logger)
+        private readonly IIGDBService _igbd;
+        public HomeController(ILogger<HomeController> logger, IIGDBService s)
         {
+           _igbd = s;
             // Teste
             _logger = logger;
         }
 
         public IActionResult Index()
-        {
-            return View();
+        {               
+           return View();
         }
 
         public IActionResult Suporte()

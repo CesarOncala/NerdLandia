@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 
-namespace  Repositorys.BaseRepository
+namespace  Repositorys
 {
     public interface IRepository<T>
     {

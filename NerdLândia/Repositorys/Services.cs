@@ -3,6 +3,7 @@ using DataAccess.Context;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Repositorys;
 
 namespace Repositorys
 {
@@ -13,6 +14,8 @@ namespace Repositorys
             services.AddDbContext<ApplicationDBContext>(o => o.UseMySql(
              Configuration.GetConnectionString("Default"),
             new MySqlServerVersion(new Version(8, 0, 11))));
+
+            services.AddScoped<IIGDBService, IGDBRepository>();
         }
     }
 }
