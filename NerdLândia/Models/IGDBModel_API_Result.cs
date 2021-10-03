@@ -2,22 +2,26 @@ using System.Collections.Generic;
 
 namespace Models
 {
-
-
     public class IGDBModel_API_Result
     {
-        public int id { get; set; }
-        public int cover { get; set; }
-        public string name { get; set; }
-        public string summary { get; set; }
-        public string storyline { get; set; }
-        public List<int> websites { get; set; }
+          public int id { get; set; }
         public List<int> artworks { get; set; }
-        public List<int> genres { get; set; }
-        public List<int> screenshots { get; set; }
-        public List<int> videos { get; set; }
-        public List<int> platforms { get; set; }
 
+        public string storyline { get; set; }
+        public Cover cover { get; set; }
+        public List<IGDBModel_API_Result.Genres> genres { get; set; }
+        public List<int> involved_companies { get; set; }
+        public string name { get; set; }
+        public List<int> platforms { get; set; }
+        public List<IGDBModel_API_Result.ScreenShots> screenshots { get; set; }
+        public string summary { get; set; }
+        public List<IGDBModel_API_Result.Videos> videos { get; set; }
+        public List<int> websites { get; set; }
+
+        public class Cover {
+            public int id { get; set; }
+            public string url { get; set; }
+        }
 
         public class WebSites
         {

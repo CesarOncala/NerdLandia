@@ -7,7 +7,8 @@ namespace Repositorys
 {
     public interface IIGDBService 
     {
-        List<IGDBModelReady> Search(string search, int totalItems);
+        List<IGDBModelReady> GetItem(int id);
+        List<IGDBVisualization> VisualizationSearch(string search);
 
     }
 }

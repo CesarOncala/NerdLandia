@@ -13,17 +13,27 @@ namespace Web.Controllers
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
-        private readonly IIGDBService _igbd;
-        public HomeController(ILogger<HomeController> logger, IIGDBService s)
+        private readonly IIGDBService _igbdService;
+        private readonly ITMDBService _ITMDbService;
+        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService ,  IIGDBService IGDBService)
         {
-           _igbd = s;
             // Teste
+            _igbdService = IGDBService;
             _logger = logger;
+            _ITMDbService = ITMDbService;
         }
 
         public IActionResult Index()
-        {               
+        {       
            return View();
+        }
+
+        public IActionResult Search(string search){
+            
+          
+            ViewBag.IGBD =   _igbdService.VisualizationSearch(search);
+
+            return View("Suporte");
         }
 
         public IActionResult Suporte()

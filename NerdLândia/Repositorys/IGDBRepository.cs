@@ -18,7 +18,7 @@ namespace Repositorys
     {
         static HttpClient IGDBClient = new HttpClient { BaseAddress = new Uri("https://api.igdb.com/v4/") };
         static dynamic token;
-        public IGDBRepository() 
+        public IGDBRepository()
         {
 
             if (token == null)
@@ -26,13 +26,13 @@ namespace Repositorys
 
         }
 
-        public List<IGDBModelReady> Search(string search = "", int TotalItems = 15)
+        public List<IGDBModelReady> GetItem(int id)
         {
             UpdateToken();
 
             var result = IGDBClient.PostAsync("games",
-             new StringContent($@"fields genres, name, platforms, summary, cover, storyline, artworks, videos,
-             websites, involved_companies, screenshots, id ; search ""{search}""; limit {TotalItems};")).Result;
+             new StringContent($@"fields genres.name, name, platforms, summary, cover.url, storyline, artworks, videos.video_id,
+             websites, involved_companies, screenshots.image_id, id ; where id = {id}")).Result;
 
             var resultContent = result.Content.ReadAsStringAsync().Result;
             var itemList = JsonConvert.DeserializeObject<List<IGDBModel_API_Result>>(resultContent);
@@ -41,13 +41,26 @@ namespace Repositorys
         }
 
 
+        public List<IGDBVisualization> VisualizationSearch(string search)
+        {
+            UpdateToken();
+
+            var result = IGDBClient.PostAsync("games",
+             new StringContent($@"fields name, cover.url, id ; search ""{search}"";")).Result;
+         
+            var resultContent = result.Content.ReadAsStringAsync().Result;
+            var itemList = JsonConvert.DeserializeObject<List<IGDBVisualization>>(resultContent);
+            return itemList;
+        }
+
+
         List<IGDBModelReady> PrepareRawData(List<IGDBModel_API_Result> itemList)
         {
             return (from game in itemList
 
-                    let genreIds = game.genres != null ? (string.Join(",", game.genres)) : ""
-                    let videoIds = game.videos != null ? (string.Join(",", game.videos)) : ""
-                    let screenshots = game.screenshots != null ? (string.Join(",", game.screenshots)) : ""
+                        // let genreIds = game.genres != null ? (string.Join(",", game.genres)) : ""
+                        // let videoIds = game.videos != null ? (string.Join(",", game.videos)) : ""
+                        // let screenshots = game.screenshots != null ? (string.Join(",", game.screenshots)) : ""
                     let platforms = game.platforms != null ? (string.Join(",", game.platforms)) : ""
                     let artworks = game.artworks != null ? (string.Join(",", game.artworks)) : ""
                     let websites = game.websites != null ? (string.Join(",", game.websites)) : ""
@@ -59,27 +72,33 @@ namespace Repositorys
 
                         Name = game.name,
 
-                        Cover = game.cover,
+                        Cover = game.cover?.url,
 
                         Story = game.storyline,
 
                         Summary = game.summary,
 
 
-                        Generos = game.genres != null ?
-                                       JsonConvert.DeserializeObject<List<IGDBModel_API_Result.Genres>>(IGDBClient
-                                      .PostAsync("genres", new StringContent($"fields name; where id = ({genreIds});"))
-                                      .Result.Content.ReadAsStringAsync().Result) : null,
+                        Videos = game.videos,
 
-                        Videos = game.videos != null ?
-                                       JsonConvert.DeserializeObject<List<IGDBModel_API_Result.Videos>>(IGDBClient
-                                      .PostAsync("game_videos", new StringContent($"fields name, video_id; where id = ({videoIds});"))
-                                      .Result.Content.ReadAsStringAsync().Result) : null,
+                        Generos = game.genres,
 
-                        ScreenShots = game.screenshots != null ?
-                                        JsonConvert.DeserializeObject<List<IGDBModel_API_Result.ScreenShots>>(IGDBClient
-                                        .PostAsync("screenshots", new StringContent($"fields image_id, url; where id = ({screenshots});"))
-                                        .Result.Content.ReadAsStringAsync().Result) : null,
+                        ScreenShots = game.screenshots,
+
+                        // Generos = game.genres != null ?
+                        //                JsonConvert.DeserializeObject<List<IGDBModel_API_Result.Genres>>(IGDBClient
+                        //               .PostAsync("genres", new StringContent($"fields name; where id = ({genreIds});"))
+                        //               .Result.Content.ReadAsStringAsync().Result) : null,
+
+                        // Videos = game.videos != null ?
+                        //                JsonConvert.DeserializeObject<List<IGDBModel_API_Result.Videos>>(IGDBClient
+                        //               .PostAsync("game_videos", new StringContent($"fields name, video_id; where id = ({videoIds});"))
+                        //               .Result.Content.ReadAsStringAsync().Result) : null,
+
+                        // ScreenShots = game.screenshots != null ?
+                        //                 JsonConvert.DeserializeObject<List<IGDBModel_API_Result.ScreenShots>>(IGDBClient
+                        //                 .PostAsync("screenshots", new StringContent($"fields image_id, url; where id = ({screenshots});"))
+                        //                 .Result.Content.ReadAsStringAsync().Result) : null,
 
                         PlatForms = game.platforms != null ?
                                           JsonConvert.DeserializeObject<List<IGDBModel_API_Result.PlatForms>>(IGDBClient
