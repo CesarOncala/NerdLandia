@@ -1,24 +1,38 @@
 <!-- Content Wrapper. Contains page content -->
-@model Models.IGDBVisualization
+@model Models.TMDbData
 
 <div class="content-wrapper">
     <div class="content-header">
         <div class="container-fluid">
-        
-      
+
+
 
         </div>
     </div>
 
-    <div class="content">
-
-        @{
-            foreach(IGDBVisualization item in ViewBag.IGBD){
-                <h1>@item.name</h1>
-                <h5>@item.id</h5>
-                <img alt="Sem Capa" src='https://images.igdb.com/igdb/image/upload/t_cover_big@(item.cover?.url.Substring(item.cover?.url.LastIndexOf("/") ?? 0))' />
-            }
+    <div class="content" style=" overflow: scroll; max-height: 49rem;">
+        
+        <div class="row">
+        @foreach (var item in ViewBag.items)
+        {
+                if(!(item is TMDbData)){  
+                 <div class="col-lg-2" style="margin-bottom: 1.5rem;">
+                    @* <h5>@item.id</h5> *@
+                    <img alt="Sem Capa"
+                    src='https://images.igdb.com/igdb/image/upload/t_cover_big@(item.cover?.url.Substring(item.cover?.url.LastIndexOf("/") ?? 0))' />
+                    <h4>@item.name  <i class="fa fa-gamepad" aria-hidden="true"></i></h4>
+                 </div>
+                }
+                else{
+                    <div class="col-lg-2"  style="margin-bottom: 1.5rem;">
+                        @* <h5>@item.id</h5> *@
+                        <img width="270" height="376" src="https://image.tmdb.org/t/p/w500/@(item.poster_path)" />
+                        <h4>@item.title   <i class="fa fa-film" aria-hidden="true"></i></h4>
+                    </div>
+                }
         }
-
+        </div>
     </div>
+
+</div>
 </div>

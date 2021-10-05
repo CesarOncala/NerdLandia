@@ -16,6 +16,7 @@ namespace Repositorys
             new MySqlServerVersion(new Version(8, 0, 11))));
 
             services.AddScoped<IIGDBService, IGDBRepository>();
+            services.AddScoped<ITMDBService, TMDBRepository>();
         }
     }
 }

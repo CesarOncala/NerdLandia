@@ -1,14 +1,15 @@
 
 
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using Models;
 
 namespace Repositorys
 {
     public interface IIGDBService 
     {
-        List<IGDBModelReady> GetItem(int id);
-        List<IGDBVisualization> VisualizationSearch(string search);
+        Task<List<IGDBModelReady>> GetItem(int id);
+        Task<List<IGDBVisualization>> VisualizationSearch(string search);
 
     }
 }
