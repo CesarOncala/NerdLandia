@@ -1,6 +1,6 @@
 using System;
 
-namespace NerdLand.Models
+namespace Models
 {
     public class ErrorViewModel
     {

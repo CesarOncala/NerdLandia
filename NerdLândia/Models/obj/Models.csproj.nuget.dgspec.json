@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj": {}
+    "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj": {}
   },
   "projects": {
-    "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj": {
+    "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
-        "projectName": "Models",
-        "projectPath": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
-        "packagesPath": "D:\\Users\\samara\\.nuget\\packages\\",
-        "outputPath": "D:\\Users\\samara\\Desktop\\PUC\\2021-2\\TECWEB\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\obj\\",
+        "projectUniqueName": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+        "projectName": "Enums",
+        "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+        "packagesPath": "C:\\Users\\rick\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "D:\\Users\\samara\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\rick\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net5.0"
@@ -52,7 +52,63 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.301\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
+        "projectName": "Models",
+        "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
+        "packagesPath": "C:\\Users\\rick\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\rick\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net5.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net5.0": {
+            "targetAlias": "net5.0",
+            "projectReferences": {
+              "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj": {
+                "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.301\\RuntimeIdentifierGraph.json"
         }
       }
     }
