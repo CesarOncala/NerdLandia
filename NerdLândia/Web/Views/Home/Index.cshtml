@@ -1,67 +1,153 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
-}
+﻿@* @{
+  ViewData["Title"] = "Home Page";
+  }
 
- <!-- Content Wrapper. Contains page content -->
+  <!-- Content Wrapper. Contains page content -->
   <div class="content-wrapper">
-    <!-- Content Header (Page header) -->
-    <div class="content-header">
-      <div class="container-fluid">
-        <div class="row mb-2">
-          <div class="col-sm-6">
-            <h1 class="m-0">Top conteúdos da semana</h1>
-          </div><!-- /.col -->
-          <div class="col-sm-6">
-            
-          </div><!-- /.col -->
-        </div><!-- /.row -->
-      </div><!-- /.container-fluid -->
-    </div>
-    <!-- /.content-header -->
+  <!-- Content Header (Page header) -->
+  <div class="content-header">
+  <div class="container-fluid">
+  <div class="row mb-2">
+  <div class="col-sm-6">
+  <h1 class="m-0">Top conteúdos da semana</h1>
+  </div><!-- /.col -->
+  <div class="col-sm-6">
 
-    <!-- Main content -->
-    <div class="content">
-      <div class="container-fluid">
-        <div class="row">
-          <div class="col-lg-6">
-            <div class="card">
-              <div class="card-body">
-                <h5 class="card-title">Card title</h5>
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up the bulk of the card's
-                  content.
-                </p>
-              </div>
-            </div>
+  </div><!-- /.col -->
+  </div><!-- /.row -->
+  </div><!-- /.container-fluid -->
+  </div>
+  <!-- /.content-header -->
 
-            <div class="card card-primary card-outline">
-              <div class="card-body">
-                <h5 class="card-title">Card title</h5>
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up the bulk of the card's
-                  content.
-                </p>               
-              </div>
-            </div><!-- /.card -->
-          </div>
-          <!-- /.col-md-6 -->
-            
-          </div>
-          <!-- /.col-md-6 -->
-        </div>
-        <!-- /.row -->
-      </div><!-- /.container-fluid -->
-    </div>
-    <!-- /.content -->
+  <!-- Main content -->
+  <div class="content">
+  <div class="container-fluid">
+  <div class="row">
+  <div class="col-lg-6">
+  <div class="card">
+  <div class="card-body">
+  <h5 class="card-title">Card title</h5>
+  <p class="card-text">
+  Some quick example text to build on the card title and make up the bulk of the card's
+  content.
+  </p>
+  </div>
+  </div>
+
+  <div class="card card-primary card-outline">
+  <div class="card-body">
+  <h5 class="card-title">Card title</h5>
+  <p class="card-text">
+  Some quick example text to build on the card title and make up the bulk of the card's
+  content.
+  </p>
+  </div>
+  </div><!-- /.card -->
+  </div>
+  <!-- /.col-md-6 -->
+
+  </div>
+  <!-- /.col-md-6 -->
+  </div>
+  <!-- /.row -->
+  </div><!-- /.container-fluid -->
+  </div>
+  <!-- /.content -->
   </div>
   <!-- /.content-wrapper -->
 
   <!-- Control Sidebar -->
   <aside class="control-sidebar control-sidebar-dark">
-    <!-- Control sidebar content goes here -->
-    <div class="p-3">
-      <h5>Title</h5>
-      <p>Sidebar content</p>
-    </div>
+  <!-- Control sidebar content goes here -->
+  <div class="p-3">
+  <h5>Title</h5>
+  <p>Sidebar content</p>
+  </div>
   </aside>
-  <!-- /.control-sidebar -->
+  <!-- /.control-sidebar --> *@
+<div class="content-wrapper">
+  <div class="container">
+    <div class="content">
+
+
+      <div class="row">&nbsp;</div>
+      <div class="row">
+        <div class="col-lg-12"><textarea placeholder="digite e pressione enter" type="text" class="form-control"
+            id="messageInput"></textarea></div>
+      </div>
+      <div class="row">&nbsp;</div>
+
+      <div class="card" style="overflow-y: scroll;
+    max-height: 33rem;">
+        <div class="card-body">
+          <div class="row">
+            <div class="col-lg-12">
+              <hr />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-lg-6">
+              <ul id="messagesList"></ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="~/js/signalr/dist/browser/signalr.js"></script>
+
+<script>
+
+
+  var connection = new signalR.HubConnectionBuilder().withUrl("/chatHub").build();
+
+  //Disable send button until connection is established
+  document.getElementById("messageInput").disabled = true;
+
+  connection.on("ReceiveMessage", function (user, message) {
+    var li = document.createElement("li");
+    var userP = document.querySelector(".info a small").textContent.split(' ')[0] + " " + document.querySelector(".info a small").textContent.split(' ')[1] || ""
+      li.classList.add("list-group-item")
+    if (user == (userP)) {
+      li.classList.add("list-group-item-success")
+    }
+    else{
+            li.classList.add("list-group-item-primary")
+    }
+
+    li.classList.add("pull-right")
+    console.log(li)
+    document.getElementById("messagesList").appendChild(li);
+    // We can assign user-supplied strings to an element's textContent because it
+    // is not interpreted as markup. If you're assigning in any other way, you 
+    // should be aware of possible script injection concerns.
+    li.textContent = `${user}:   ${message}`;
+
+  });
+
+
+  connection.start().then(function () {
+    document.getElementById("messageInput").disabled = false;
+  }).catch(function (err) {
+    return console.error(err.toString());
+  });
+
+  document.getElementById("messageInput").addEventListener("keypress", function (event) {
+    if (event.keyCode == 13) {
+      var message = document.getElementById("messageInput").value;
+      var user = document.querySelector(".info a small").textContent.split(' ')[0] + " " + document.querySelector(".info a small").textContent.split(' ')[1]
+      connection.invoke("SendMessage", user, message)
+        .catch(function (err) {
+          return console.error(err.toString());
+        });
+      document.querySelector("#messageInput").value = ""
+    }
+
+
+
+  });
+</script>
