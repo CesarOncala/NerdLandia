@@ -1,6 +1,7 @@
 {
   "format": 1,
   "restore": {
+<<<<<<< HEAD
     "C:\\Users\\gabri\\Desktop\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj": {}
   },
   "projects": {
@@ -16,6 +17,22 @@
         "configFilePaths": [
           "C:\\Users\\gabri\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+=======
+    "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Enums\\Enums.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Enums\\Enums.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Enums\\Enums.csproj",
+        "projectName": "Enums",
+        "projectPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Enums\\Enums.csproj",
+        "packagesPath": "C:\\Users\\pri_c\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Enums\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\pri_c\\AppData\\Roaming\\NuGet\\NuGet.Config"
+>>>>>>> b1e95f636979a0a4173c6d713acbf815537d5b13
         ],
         "originalTargetFrameworks": [
           "net5.0"
@@ -54,7 +71,11 @@
               "privateAssets": "all"
             }
           },
+<<<<<<< HEAD
           "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.303\\RuntimeIdentifierGraph.json"
+=======
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.401\\RuntimeIdentifierGraph.json"
+>>>>>>> b1e95f636979a0a4173c6d713acbf815537d5b13
         }
       }
     }

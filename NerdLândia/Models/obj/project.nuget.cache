@@ -1,8 +1,14 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "M6mhyUtSqA1uhE4Iy4vo08NJEh6eKbq5qkvqHg10HCqxnx+rLjlXOBw9K3bOfkxPWVCtleH4n3u+/bXwtvXF6w==",
   "success": true,
   "projectFilePath": "C:\\Users\\gabri\\Desktop\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj",
+=======
+  "dgSpecHash": "xjuD7m6W1ibFAF84ftwdRxwQN0SJUSQ936AO9fOsdkQ9WYcNEGipUgNsNm8lms3zJRjm4Ei/9jfULhO9viY7Rg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Models\\Models.csproj",
+>>>>>>> b1e95f636979a0a4173c6d713acbf815537d5b13
   "expectedPackageFiles": [],
   "logs": []
 }

@@ -6,3 +6,5 @@ build_property.ProjectTypeGuids =
 build_property.PublishSingleFile = 
 build_property.IncludeAllContentForSelfExtract = 
 build_property._SupportedPlatformList = Android,iOS,Linux,macOS,Windows
+build_property.RootNamespace = Enums
+build_property.ProjectDir = C:\Users\pri_c\OneDrive\Área de Trabalho\pco-si-2021-2-tec-web-nerdland-2\NerdLândia\Enums\
