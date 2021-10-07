@@ -1,15 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "zCxqMirJPDutFJMa+PI1MiEA2MGfYCUrHSIzlaOojLZHHOxr1l5IPEcDgU5w1N+1GHqQTY9SXv7sION7AtvTWw==",
+  "dgSpecHash": "3mYZUkK1z0jphX9h36aprNXBmXPX9qTSW9CV6iBW/exNSf1PZSCYVk9sdTgSRxweiVZ8pyC6EL1DN7Ch6HYLoQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
+  "projectFilePath": "C:\\Users\\gabri\\Desktop\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj",
   "expectedPackageFiles": [],
-  "logs": [
-    {
-      "code": "Undefined",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Problema ao ler o arquivo de cache C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\obj\\project.nuget.cache: Invalid property identifier character: <. Path 'version', line 3, position 0."
-    }
-  ]
+  "logs": []
 }
