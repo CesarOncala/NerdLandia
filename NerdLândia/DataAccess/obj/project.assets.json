@@ -825,19 +825,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\pri_c\\.nuget\\packages\\": {}
+    "C:\\Users\\rick\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\DataAccess\\DataAccess.csproj",
+      "projectUniqueName": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\DataAccess\\DataAccess.csproj",
       "projectName": "DataAccess",
-      "projectPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\DataAccess\\DataAccess.csproj",
-      "packagesPath": "C:\\Users\\pri_c\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\DataAccess\\obj\\",
+      "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\DataAccess\\DataAccess.csproj",
+      "packagesPath": "C:\\Users\\rick\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\DataAccess\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\pri_c\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\rick\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net5.0"
@@ -849,8 +849,8 @@
         "net5.0": {
           "targetAlias": "net5.0",
           "projectReferences": {
-            "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Models\\Models.csproj": {
-              "projectPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Models\\Models.csproj"
+            "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj": {
+              "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj"
             }
           }
         }
@@ -893,7 +893,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.401\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.301\\RuntimeIdentifierGraph.json"
       }
     }
   }

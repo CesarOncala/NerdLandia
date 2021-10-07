@@ -25,7 +25,6 @@ D:\Users\samara\Desktop\PUC\2021-2\TECWEB\pco-si-2021-2-tec-web-nerdland\NerdLâ
 D:\Users\samara\Desktop\PUC\2021-2\TECWEB\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\obj\Debug\net5.0\ref\Enums.dll
 D:\Users\samara\Desktop\PUC\2021-2\TECWEB\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\obj\Debug\net5.0\Enums.pdb
 >>>>>>> d1ad7b917f6be418f29b5c7112365512585c16bf
-<<<<<<< HEAD
 C:\Users\gabri\Desktop\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\obj\Debug\net5.0\Enums.csproj.AssemblyReference.cache
 C:\Users\gabri\Desktop\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\obj\Debug\net5.0\Enums.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\gabri\Desktop\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\obj\Debug\net5.0\Enums.AssemblyInfoInputs.cache
@@ -38,7 +37,6 @@ C:\Users\gabri\Desktop\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\bin\Debu
 C:\Users\gabri\Desktop\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\bin\Debug\net5.0\Enums.dll
 C:\Users\gabri\Desktop\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\bin\Debug\net5.0\ref\Enums.dll
 C:\Users\gabri\Desktop\pco-si-2021-2-tec-web-nerdland\NerdLândia\Enums\bin\Debug\net5.0\Enums.pdb
-=======
 C:\Users\pri_c\OneDrive\Área de Trabalho\pco-si-2021-2-tec-web-nerdland-2\NerdLândia\Enums\bin\Debug\net5.0\Enums.deps.json
 C:\Users\pri_c\OneDrive\Área de Trabalho\pco-si-2021-2-tec-web-nerdland-2\NerdLândia\Enums\bin\Debug\net5.0\Enums.dll
 C:\Users\pri_c\OneDrive\Área de Trabalho\pco-si-2021-2-tec-web-nerdland-2\NerdLândia\Enums\bin\Debug\net5.0\ref\Enums.dll

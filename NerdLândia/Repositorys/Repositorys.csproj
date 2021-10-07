@@ -7,7 +7,6 @@
     <ProjectReference Include="..\DataAccess\DataAccess.csproj"/>
     <ProjectReference Include="..\Models\Models.csproj"/>
     <ProjectReference Include="..\Enums\Enums.csproj"/>
-    <ProjectReference Include="..\Services\Services.csproj"/>
   </ItemGroup>
   <PropertyGroup>
     <TargetFramework>net5.0</TargetFramework>

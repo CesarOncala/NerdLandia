@@ -885,19 +885,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\pri_c\\.nuget\\packages\\": {}
+    "C:\\Users\\rick\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Repositorys\\Repositorys.csproj",
+      "projectUniqueName": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Repositorys\\Repositorys.csproj",
       "projectName": "Repositorys",
-      "projectPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Repositorys\\Repositorys.csproj",
-      "packagesPath": "C:\\Users\\pri_c\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Repositorys\\obj\\",
+      "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Repositorys\\Repositorys.csproj",
+      "packagesPath": "C:\\Users\\rick\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Repositorys\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\pri_c\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\rick\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net5.0"
@@ -909,14 +909,14 @@
         "net5.0": {
           "targetAlias": "net5.0",
           "projectReferences": {
-            "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\DataAccess\\DataAccess.csproj": {
-              "projectPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\DataAccess\\DataAccess.csproj"
+            "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\DataAccess\\DataAccess.csproj": {
+              "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\DataAccess\\DataAccess.csproj"
             },
-            "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Enums\\Enums.csproj": {
-              "projectPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Enums\\Enums.csproj"
+            "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj": {
+              "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Enums\\Enums.csproj"
             },
-            "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Models\\Models.csproj": {
-              "projectPath": "C:\\Users\\pri_c\\OneDrive\\Área de Trabalho\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Models\\Models.csproj"
+            "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj": {
+              "projectPath": "C:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Models\\Models.csproj"
             }
           }
         }
@@ -963,7 +963,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.401\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.301\\RuntimeIdentifierGraph.json"
       }
     }
   }
