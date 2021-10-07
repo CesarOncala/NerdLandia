@@ -16,6 +16,7 @@ namespace Web.Controllers
         private readonly ILogger<HomeController> _logger;
         private readonly IIGDBService _igbdService;
         private readonly ITMDBService _ITMDbService;
+
         public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService ,IIGDBService IGDBService)
         {
             // Teste
