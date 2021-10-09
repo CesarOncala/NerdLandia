@@ -46,7 +46,7 @@ namespace Repositorys
             UpdateToken();
 
             var result = await IGDBClient.PostAsync("games",
-             new StringContent($@"fields name, cover.url, id ; search ""{search}"";"));
+             new StringContent($@"fields name, cover.url, id, summary; search ""{search}"";"));
          
             var resultContent = await result.Content.ReadAsStringAsync();
             var itemList = JsonConvert.DeserializeObject<List<IGDBVisualization>>(resultContent);

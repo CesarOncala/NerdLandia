@@ -1,15 +1,42 @@
+﻿<!--System.Web.Mvc this line only exists so that razorgenerator picks this up as an mvc project--> 
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
     <TargetFramework>net5.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.10"/>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.10"/>
-    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.1.0"/>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.10" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.1.0" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Models\Models.csproj"/>
-    <ProjectReference Include="..\Enums\Enums.csproj"/>
-    <ProjectReference Include="..\Repositorys\Repositorys.csproj"/>
+    <ProjectReference Include="..\Models\Models.csproj" />
+    <ProjectReference Include="..\Enums\Enums.csproj" />
+    <ProjectReference Include="..\Repositorys\Repositorys.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="Views\Home\Index.cshtml">
+      <Generator></Generator>
+    </Content>
+    <Content Update="Views\Home\Search.cshtml">
+      <Generator></Generator>
+    </Content>
+    <Content Update="Views\Home\Suporte.cshtml">
+      <Generator></Generator>
+    </Content>
+    <Content Update="Views\ListaUsuario\Index.cshtml">
+      <Generator></Generator>
+    </Content>
+    <Content Update="Views\Shared\_Footer.cshtml">
+      <Generator></Generator>
+    </Content>
+    <Content Update="Views\Shared\_Layout.cshtml">
+      <Generator></Generator>
+    </Content>
+    <Content Update="Views\Shared\_NavBar.cshtml">
+      <Generator></Generator>
+    </Content>
+    <Content Update="Views\Shared\_SideBar.cshtml">
+      <Generator></Generator>
+    </Content>
   </ItemGroup>
 </Project>

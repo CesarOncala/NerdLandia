@@ -1,0 +1,73 @@
+﻿@using Enums
+
+<div class="content-wrapper">
+    <div class="content">
+
+        <div class="container-fluid bg-dark p-4 my-2  border">
+            <h3 class="text-white">Filtros</h3>
+            <div class="row">
+                <div class="col-sm-4">
+                    <label for="FiltrarGenero">Genêro</label>
+                    @(Html.DropDownList("FiltrarGenero", Html.GetEnumSelectList<Enums.genero>(), new { @class= "form-control" }))
+                </div>
+                <div class="col-sm-4">
+                    <label for="mostrarpor">Mostrar Por</label>
+                    <select id="mostrarpor" class="form-control">
+                        <option value="All">Mostrar Todos</option>
+                        <option value="Games">Mostrar Somente Jogos</option>
+                        <option value="TV">Mostrar Somente Filmes/Séries/Animes</option>
+                    </select>
+                </div>
+                <div class="col-sm-4">
+                    <label for="status">Status</label>
+                    <select id="status" class="form-control">
+                        <option value="Jogando">Jogando</option>
+                        <option value="Assistindo">Assistindo</option>
+                        <option value="NaFila">Na Fila</option>
+                        <option value="Concluido">Concluido</option>
+                        <option value="Dropad">Dropado</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid p-5 my-5 border bg-dark">
+
+            <div class="table-responsive">
+                <table width="100%" class="table-striped table-bordered">
+                    <thead>
+                        <tr>
+                            <th> Capa </th>
+                            <th>Nome do Título</th>
+                            <th>Categoria </th>
+                            <th> Nota do Usuário </th>
+                            <th>Status</th>
+                            <th>Quantidade Assistida</th>
+                            <th>Review do Usuário</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section scripts{
+
+    <script src="~/scriptsviews/ListaUsuario/index.js"></script>
+
+}
+
+<style>
+
+
+    table {
+        text-align: center !important;
+    }
+    .checked {
+        color: orange;
+    }
+
+
+</style>

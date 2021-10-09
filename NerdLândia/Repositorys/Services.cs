@@ -17,6 +17,7 @@ namespace Repositorys
 
             services.AddScoped<IIGDBService, IGDBRepository>();
             services.AddScoped<ITMDBService, TMDBRepository>();
+            services.AddScoped<IListaUsuarioService, ListaUsuarioRepository>();
         }
     }
 }
