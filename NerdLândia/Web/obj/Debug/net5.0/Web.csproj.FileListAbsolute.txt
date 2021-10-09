@@ -1,8 +1,0 @@
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.csproj.AssemblyReference.cache
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.AssemblyInfoInputs.cache
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.AssemblyInfo.cs
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.csproj.CoreCompileInputs.cache
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.RazorAssemblyInfo.cache
-C:\Users\rick\Downloads\pco-si-2021-2-tec-web-nerdland\NerdLândia\Web\obj\Debug\net5.0\Web.RazorAssemblyInfo.cs
