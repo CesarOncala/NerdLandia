@@ -13,9 +13,22 @@ namespace Repositorys
     {
         public ListaUsuarioRepository(ApplicationDBContext context) : base(context) { }
 
-        public object Lista()
+        public object Lista(int? FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
-            var dadosFiltrados = this.GetByFilter(o => o.Id > 0).ToList();
+
+            Func<ListaUsuario, bool> filter = o =>
+             {
+                 return ((int)o.Categoria == FiltrarGenero) &&
+                   
+                   (MostrarPor == "All" ||
+                   (MostrarPor == "Games" && o.IsGame) ||
+                   (MostrarPor == "TV" && !o.IsGame))
+                   &&
+                   (Status == (int)o.Status || Status == 0);
+             };
+
+
+            var dadosFiltrados = this.GetByFilter(filter).ToList();
 
             var dadosFinais = dadosFiltrados.Select(o => new object[]
             {
@@ -32,9 +45,9 @@ namespace Repositorys
                 $"<p>{o.Review}</p>",
                string.Format(@"
                     <div>
-                            <button data-id='{0}' edit class='btn btn-lg btn-primary'>Editar</button> 
-                            <button data-id='{0}' view class='btn btn-lg btn-info'>Visualizar</button>
-                            <button data-id='{0}' delete class='btn btn-lg btn-danger'>Deletar</button> 
+                            <button data-id='{0}' edit class='btn btn-md btn-primary'>Editar</button> 
+                            <button data-id='{0}' view class='btn btn-md btn-info'>Visualizar</button>
+                            <button data-id='{0}' delete class='btn btn-md btn-danger'>Deletar</button> 
                    </div>    
           
                 ",o.Id)

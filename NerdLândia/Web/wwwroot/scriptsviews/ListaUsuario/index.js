@@ -1,7 +1,20 @@
-﻿
-DataTable("table", "Lista", null, null, [
+﻿const select2DefaultConfig = {
+    allowClear: true,
+    placeholder: "Selecione um valor"
+
+}
+
+DataTable("table", "Lista", null,
+    function (d) {
+            d.FiltrarGenero = document.querySelector("#FiltrarGenero").value,
+            d.MostrarPor = document.querySelector("#mostrarpor").value,
+            d.Status = document.querySelector("#status").value
+    }, [
     { targets: [5], width: 15 },
     { targets: [0], width: 15 },
+    { targets: [3], width: 100 },
+    { targets: [7], width: "20%" },
+
 ], (row, data) => {
 
     let item = [...row.children[3].children]
@@ -37,6 +50,7 @@ function LoadTableEvents() {
                     formData.append("id", btnid);
 
                     getModal("GetModals", "[editModal]", formData, "POST", () => {
+
                         document.querySelector("[saveEdit]").addEventListener('click', (e) => {
 
                             e.preventDefault();
@@ -94,3 +108,14 @@ function LoadTableEvents() {
         })
 
 }
+
+$(".filtros").select2(select2DefaultConfig);
+
+$(".filtros").on('change', () =>
+    $("table").DataTable().ajax.reload(null, false))
+
+document.querySelector("[clearFilters]")
+    .addEventListener('click', () => $(".filtros").val(null).trigger('change'))
+
+
+   

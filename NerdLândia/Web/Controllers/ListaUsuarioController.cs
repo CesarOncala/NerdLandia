@@ -22,11 +22,11 @@ namespace Web.Controllers
             return View();
         }
 
-        public IActionResult Lista(int? FiltrarGenero = null, string MostrarPor = "", string Status = "")
+        public IActionResult Lista(int? FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
             return Json(new
             {
-                aaData = this._ListaUsuarioService.Lista()
+                aaData = this._ListaUsuarioService.Lista(FiltrarGenero, MostrarPor, Status)
             });
         }
 

@@ -17,20 +17,23 @@
             <div class="row">
                 <div class="col-sm-4">
                     <label for="FiltrarGenero">Genêro</label>
-                    @(Html.DropDownList("FiltrarGenero", Html.GetEnumSelectList<Enums.genero>(), new { @class= "form-control" }))
+                    @(Html.DropDownList("FiltrarGenero", Html.GetEnumSelectList<Enums.genero>(), new { @class= "form-control filtros" }))
                 </div>
                 <div class="col-sm-4">
                     <label for="mostrarpor">Mostrar Por</label>
-                    <select id="mostrarpor" class="form-control">
+                    <select id="mostrarpor" class="form-control filtros">
                         <option value="All">Mostrar Todos</option>
-                        <option value="Games">Mostrar Somente Jogos</option>
-                        <option value="TV">Mostrar Somente Filmes/Séries/Animes</option>
+                        <option value="Games">Jogos</option>
+                        <option value="TV">Filmes/Séries/Animes</option>
                     </select>
                 </div>
                 <div class="col-sm-4">
                     <label for="status">Status</label>
-                    @(Html.DropDownList("status", Html.GetEnumSelectList<Enums.Status>(), new { @class= "form-control" }))
+                    @(Html.DropDownList("status", Html.GetEnumSelectList<Enums.Status>(), new { @class= "form-control filtros" }))
                 </div>
+            </div>
+            <div class="my-2" style="display: flex; justify-content: flex-end;">
+                <button clearFilters class="pull-right btn btn-warning">Limpar Filtros</button>
             </div>
         </div>
 
@@ -64,6 +67,17 @@
 
 <style>
 
+    .select2-selection__rendered {
+        line-height: 31px !important;
+    }
+
+    .select2-container .select2-selection--single {
+        height: 35px !important;
+    }
+
+    .select2-selection__arrow {
+        height: 34px !important;
+    }
 
     table {
         text-align: center !important;

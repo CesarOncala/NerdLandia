@@ -43,8 +43,8 @@ const DataTable = (selector, ActionName, completeFunc, data, columnsDef = null, 
             complete: completeFunc,
         },
         width: 100,
-        "bProcessing": true,
-        dom: 'Bfrtip',
+        "pageLength": 10,
+/*        dom: 'Bfrtip',*/
         buttons: [  
             {
               extend: 'collection',
