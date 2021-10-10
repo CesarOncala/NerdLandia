@@ -1,7 +1,16 @@
 ﻿@using Enums
 
+
 <div class="content-wrapper">
     <div class="content">
+        <section class="modals">
+            <div class="modal fade">
+                <div class="modal-dialog">
+                    <div class="modal-content" editModal>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <div class="container-fluid bg-dark p-4 my-2  border">
             <h3 class="text-white">Filtros</h3>
@@ -20,13 +29,7 @@
                 </div>
                 <div class="col-sm-4">
                     <label for="status">Status</label>
-                    <select id="status" class="form-control">
-                        <option value="Jogando">Jogando</option>
-                        <option value="Assistindo">Assistindo</option>
-                        <option value="NaFila">Na Fila</option>
-                        <option value="Concluido">Concluido</option>
-                        <option value="Dropad">Dropado</option>
-                    </select>
+                    @(Html.DropDownList("status", Html.GetEnumSelectList<Enums.Status>(), new { @class= "form-control" }))
                 </div>
             </div>
         </div>
@@ -42,7 +45,7 @@
                             <th>Categoria </th>
                             <th> Nota do Usuário </th>
                             <th>Status</th>
-                            <th>Quantidade Assistida</th>
+                            <th>Qtd Assistidos / Achievements</th>
                             <th>Review do Usuário</th>
                             <th>Ações</th>
                         </tr>
@@ -54,7 +57,7 @@
 </div>
 
 @section scripts{
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.5.2/bootbox.min.js"></script>
     <script src="~/scriptsviews/ListaUsuario/index.js"></script>
 
 }
@@ -65,9 +68,8 @@
     table {
         text-align: center !important;
     }
+
     .checked {
         color: orange;
     }
-
-
 </style>

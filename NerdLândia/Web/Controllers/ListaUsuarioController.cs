@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Models;
 using Repositorys;
 using System;
 using System.Collections.Generic;
@@ -28,6 +29,30 @@ namespace Web.Controllers
                 aaData = this._ListaUsuarioService.Lista()
             });
         }
+
+        [HttpPost]
+        public async Task<IActionResult> GetModals(string ModalName = "", int? id = null)
+        {
+            switch (ModalName)
+            {
+                case "Edit":
+                    ViewBag.Details = false;
+                    return PartialView("_Edit", await this._ListaUsuarioService.GetById((int)id));
+                case "Details":
+                    ViewBag.Details = true;
+                    return PartialView("_Edit", await this._ListaUsuarioService.GetById((int)id));
+                default:
+                    return Json(new { result = "Not Found" });
+            }
+        }
+
+        [HttpPut]
+        public async Task<IActionResult> Editar(ListaUsuario item)
+            =>Json(new { result = await this._ListaUsuarioService.Save(item) });
+
+        [HttpDelete]
+        public async Task<IActionResult> Deletar(int id) =>
+            Json(new { result = await this._ListaUsuarioService.Delete(id) });
 
     }
 }

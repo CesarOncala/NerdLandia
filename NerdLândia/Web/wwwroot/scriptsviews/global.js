@@ -11,7 +11,7 @@ const getModal = (ActionName, contentSelector, formData, method, funcAfterLoad) 
 
             $(".modal").modal("show");
             var $form = $('form');
-            $.validator.unobtrusive.parse($form);
+            //$.validator.unobtrusive.parse($form);
         })
         .finally(result => (funcAfterLoad == null ? () => { } : funcAfterLoad()))
 
@@ -32,7 +32,7 @@ const SendFecthRequest = (ActionName, method, data, successFunc, errorFunc, comp
 }
 
 
-const DataTable = (selector, ActionName, completeFunc, data, columnsDef = null) => {
+const DataTable = (selector, ActionName, completeFunc, data, columnsDef = null, rowcallback = null, drawcallback = null) => {
     return $(selector).DataTable({
         ajax: {
             url: `${window.location.pathname}/${ActionName}`,
@@ -55,6 +55,8 @@ const DataTable = (selector, ActionName, completeFunc, data, columnsDef = null) 
               buttons: [ 'copy', 'csv', 'print', 'excel', 'pdf' ]
             }
         ],
+        rowCallback: rowcallback == null ? () => { } : rowcallback,
+        "drawCallback": drawcallback == null ? () => { } : drawcallback,
         columnDefs: columnsDef == null ? {} : columnsDef
         // language: {
         //     "decimal": "",

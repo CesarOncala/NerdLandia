@@ -30,30 +30,15 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Suporte.cshtml</DependentUpon>
     </Compile>
-    <Compile Update="Views\ListaUsuario\Index.generated.cs">
-      <DesignTime>True</DesignTime>
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Index.cshtml</DependentUpon>
-    </Compile>
     <Compile Update="Views\Shared\_Footer.generated.cs">
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>
       <DependentUpon>_Footer.cshtml</DependentUpon>
     </Compile>
-    <Compile Update="Views\Shared\_Layout.generated.cs">
-      <DesignTime>True</DesignTime>
-      <AutoGen>True</AutoGen>
-      <DependentUpon>_Layout.cshtml</DependentUpon>
-    </Compile>
     <Compile Update="Views\Shared\_NavBar.generated.cs">
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>
       <DependentUpon>_NavBar.cshtml</DependentUpon>
-    </Compile>
-    <Compile Update="Views\Shared\_SideBar.generated.cs">
-      <DesignTime>True</DesignTime>
-      <AutoGen>True</AutoGen>
-      <DependentUpon>_SideBar.cshtml</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
@@ -70,16 +55,15 @@
       <LastGenOutput>Suporte.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\ListaUsuario\Index.cshtml">
-      <Generator>RazorGenerator</Generator>
-      <LastGenOutput>Index.generated.cs</LastGenOutput>
+      <Generator></Generator>
     </Content>
     <Content Update="Views\Shared\_Footer.cshtml">
       <Generator>RazorGenerator</Generator>
       <LastGenOutput>_Footer.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\Shared\_Layout.cshtml">
-      <Generator>RazorGenerator</Generator>
-      <LastGenOutput>_Layout.generated.cs</LastGenOutput>
+      <Generator></Generator>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Content>
     <Content Update="Views\Shared\_NavBar.cshtml">
       <Generator>RazorGenerator</Generator>
@@ -87,8 +71,7 @@
       <LastGenOutput>_NavBar.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\Shared\_SideBar.cshtml">
-      <Generator>RazorGenerator</Generator>
-      <LastGenOutput>_SideBar.generated.cs</LastGenOutput>
+      <Generator></Generator>
     </Content>
   </ItemGroup>
 </Project>

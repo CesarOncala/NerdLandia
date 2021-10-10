@@ -23,4 +23,13 @@ namespace Enums
         Terror = 11,
     };
 
+    public enum Status
+    {
+       Jogando = 1,
+       Assistindo = 2, 
+       NaFila = 3,
+       Concluido = 4,
+       Dropado = 5
+    }
+
 }
