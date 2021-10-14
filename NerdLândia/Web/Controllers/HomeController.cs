@@ -17,11 +17,11 @@ namespace Web.Controllers
         private readonly IIGDBService _igbdService;
         private readonly ITMDBService _ITMDbService;
 
-        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService /*IIGDBService IGDBService*/)
+        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService, IIGDBService IGDBService)
         {
             // Teste
             _ITMDbService = ITMDbService;
-           // _igbdService = IGDBService;
+            _igbdService = IGDBService;
             _logger = logger;
         }
 
@@ -32,12 +32,12 @@ namespace Web.Controllers
 
         public async Task<IActionResult> Search(string search){
             
-          //  var games = await _ITMDbService.Search(search);
+            var games = await _ITMDbService.Search(search);
             var diversos =  await _igbdService.VisualizationSearch(search);
 
             ArrayList items = new ArrayList();
 
-           // items.AddRange(games.results);
+            items.AddRange(games.results);
             items.AddRange(diversos);
 
             ViewBag.items = items;

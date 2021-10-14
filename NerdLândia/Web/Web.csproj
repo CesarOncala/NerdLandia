@@ -20,11 +20,6 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Index.cshtml</DependentUpon>
     </Compile>
-    <Compile Update="Views\Home\Search.generated.cs">
-      <DesignTime>True</DesignTime>
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Search.cshtml</DependentUpon>
-    </Compile>
     <Compile Update="Views\Home\Suporte.generated.cs">
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>
@@ -47,8 +42,7 @@
       <LastGenOutput>Index.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\Home\Search.cshtml">
-      <Generator>RazorGenerator</Generator>
-      <LastGenOutput>Search.generated.cs</LastGenOutput>
+      <Generator></Generator>
     </Content>
     <Content Update="Views\Home\Suporte.cshtml">
       <Generator>RazorGenerator</Generator>

@@ -1,9 +1,4 @@
-﻿const select2DefaultConfig = {
-    allowClear: true,
-    placeholder: "Selecione um valor"
-
-}
-
+﻿
 DataTable("table", "Lista", null,
     function (d) {
             d.FiltrarGenero = document.querySelector("#FiltrarGenero").value,
@@ -108,8 +103,6 @@ function LoadTableEvents() {
         })
 
 }
-
-$(".filtros").select2(select2DefaultConfig);
 
 $(".filtros").on('change', () =>
     $("table").DataTable().ajax.reload(null, false))
