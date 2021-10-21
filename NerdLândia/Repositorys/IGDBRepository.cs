@@ -26,29 +26,29 @@ namespace Repositorys
 
         }
 
-        public List<IGDBModelReady> GetItem(int id)
+        public async Task<List<IGDBModelReady>> GetItem(int id)
         {
             UpdateToken();
 
-            var result = IGDBClient.PostAsync("games",
+            var result = await IGDBClient.PostAsync("games",
              new StringContent($@"fields genres.name, name, platforms, summary, cover.url, storyline, artworks, videos.video_id,
-             websites, involved_companies, screenshots.image_id, id ; where id = {id}")).Result;
+             websites, involved_companies, screenshots.image_id, id ; where id = {id}"));
 
-            var resultContent = result.Content.ReadAsStringAsync().Result;
+            var resultContent = await result.Content.ReadAsStringAsync();
             var itemList = JsonConvert.DeserializeObject<List<IGDBModel_API_Result>>(resultContent);
 
             return PrepareRawData(itemList);
         }
 
 
-        public List<IGDBVisualization> VisualizationSearch(string search)
+        public async Task<List<IGDBVisualization>> VisualizationSearch(string search)
         {
             UpdateToken();
 
-            var result = IGDBClient.PostAsync("games",
-             new StringContent($@"fields name, cover.url, id ; search ""{search}"";")).Result;
+            var result = await IGDBClient.PostAsync("games",
+             new StringContent($@"fields name, cover.url, id, summary; search ""{search}"";"));
          
-            var resultContent = result.Content.ReadAsStringAsync().Result;
+            var resultContent = await result.Content.ReadAsStringAsync();
             var itemList = JsonConvert.DeserializeObject<List<IGDBVisualization>>(resultContent);
             return itemList;
         }

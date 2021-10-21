@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
@@ -15,12 +16,13 @@ namespace Web.Controllers
         private readonly ILogger<HomeController> _logger;
         private readonly IIGDBService _igbdService;
         private readonly ITMDBService _ITMDbService;
-        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService ,  IIGDBService IGDBService)
+
+        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService, IIGDBService IGDBService)
         {
             // Teste
+            _ITMDbService = ITMDbService;
             _igbdService = IGDBService;
             _logger = logger;
-            _ITMDbService = ITMDbService;
         }
 
         public IActionResult Index()
@@ -28,12 +30,19 @@ namespace Web.Controllers
            return View();
         }
 
-        public IActionResult Search(string search){
+        public async Task<IActionResult> Search(string search){
             
-          
-            ViewBag.IGBD =   _igbdService.VisualizationSearch(search);
+            var games = await _ITMDbService.Search(search);
+            var diversos =  await _igbdService.VisualizationSearch(search);
 
-            return View("Suporte");
+            ArrayList items = new ArrayList();
+
+            items.AddRange(games.results);
+            items.AddRange(diversos);
+
+            ViewBag.items = items;
+
+            return View();
         }
 
         public IActionResult Suporte()

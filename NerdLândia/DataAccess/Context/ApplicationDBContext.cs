@@ -7,5 +7,6 @@ namespace DataAccess.Context
     {
         public ApplicationDBContext(DbContextOptions<ApplicationDBContext> options) : base (options){}
 
+        public DbSet<ListaUsuario>  ListaUsuarios { get; set; }
     }
 }
