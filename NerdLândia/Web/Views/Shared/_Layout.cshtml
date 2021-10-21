@@ -1,5 +1,6 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,7 +8,8 @@
 
 
     <!-- Google Font: Source Sans Pro -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="~/adminlte3/plugins/fontawesome-free/css/all.min.css">
     <!-- Theme style -->
@@ -18,6 +20,7 @@
 
     @RenderSection("Styles", required: false)
 </head>
+
 <body>
 
     <div class="wrapper">
@@ -25,9 +28,11 @@
 
         <partial name="_NavBar" />
         <partial name="_SideBar" />
-
-        @RenderBody()
-
+        <div class="content-wrapper">
+            <div class="content">
+                @RenderBody()
+            </div>
+        </div>
         <partial name="_Footer" />
     </div>
 
@@ -49,4 +54,5 @@
     <script src="~/scriptsviews/global.js"></script>
     @RenderSection("Scripts", required: false)
 </body>
+
 </html>
