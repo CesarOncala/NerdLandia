@@ -4,7 +4,9 @@
     <div class="content">
         <div class="container my-3 p-2  bg-dark  border">
 
-            <form name="meu_form">
+            <form action="https://api.staticforms.xyz/submit" method="POST" name="meu_form">
+             <input type="hidden" name="accessKey" value="0a1ff28b-82a8-47ae-87e9-4194616d0d21">
+             <input type="hidden" name="redirectTo" value="https://localhost:5001/Home/Suporte">
                 <div style='text-align: center;
                                     justify-content: center;
                                     align-items: center;
@@ -17,33 +19,36 @@
 
                     <div class="col-md-6">
                         <label for="exampleFormControlInput1" class="form-label">Nome</label>
-                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Nome">
+                        <input  type="text" name="name" class="form-control" id="exampleFormControlInput1" placeholder="Nome">
 
                     </div>
 
                     <div class="col-md-6">
                         <label for="exampleFormControlInput1" class="form-label">Telefone</label>
-                        <input type="email" class="form-control" id="exampleFormControlInput1"
+                        <input type="text"  name="phone" class="form-control" id="exampleFormControlInput1"
                                placeholder="(xx)xxxx-xxxx">
 
                     </div>
 
                     <div class="col-md-6">
                         <label for="exampleFormControlInput1" class="form-label">Email</label>
-                        <input type="email" class="form-control" id="exampleFormControlInput1"
+                        <input type="email" name="email" class="form-control" id="exampleFormControlInput1"
                                placeholder="nome@exemplo.com">
                     </div>
 
                     <div class="col-md-6">
                         <label for="exampleFormControlTextarea1" class="form-label">Descreva seu problema</label>
-                        <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Exemplo..."
+                        <textarea name="message" class="form-control" id="exampleFormControlTextarea1" placeholder="Exemplo..."
                                   rows="3"></textarea>
                     </div>
 
+
                 </div>
+                <button  style="margin-top:0.7rem; padding: 1rem 2rem 1rem 2rem" class="btn btn-primary">Enviar</button>
+                
             </form>
 
-            <button type="button" style="margin-top:0.7rem; padding: 1rem 2rem 1rem 2rem" class="btn btn-primary">Enviar</button>
+            
         </div>
     </div>
 </div>
