@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Models;
 using Repositorys;
 using System;
@@ -8,6 +9,7 @@ using System.Threading.Tasks;
 
 namespace Web.Controllers
 {
+    [Authorize(Roles ="Administrador")]
     public class ListaUsuarioController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;
