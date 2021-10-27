@@ -18,26 +18,31 @@ namespace Repositorys
     {
         static HttpClient IGDBClient = new HttpClient { BaseAddress = new Uri("https://api.igdb.com/v4/") };
         static dynamic token;
-        public IGDBRepository()
+
+        private readonly IListaUsuarioService _listadeUsuarioService;
+        private readonly IGenerosService _generosService;
+        public IGDBRepository(IListaUsuarioService listaUsuario, IGenerosService generos)
         {
+            _listadeUsuarioService = listaUsuario;
+            _generosService = generos;
 
             if (token == null)
                 UpdateToken();
 
         }
 
-        public async Task<List<IGDBModelReady>> GetItem(int id)
+        public async Task<IGDBModelReady> GetItem(int id)
         {
             UpdateToken();
 
             var result = await IGDBClient.PostAsync("games",
              new StringContent($@"fields genres.name, name, platforms, summary, cover.url, storyline, artworks, videos.video_id,
-             websites, involved_companies, screenshots.image_id, id ; where id = {id}"));
+             websites, involved_companies, screenshots.url, screenshots.image_id, id ; where id = {id};"));
 
             var resultContent = await result.Content.ReadAsStringAsync();
             var itemList = JsonConvert.DeserializeObject<List<IGDBModel_API_Result>>(resultContent);
 
-            return PrepareRawData(itemList);
+            return PrepareRawData(itemList).First();
         }
 
 
@@ -47,7 +52,7 @@ namespace Repositorys
 
             var result = await IGDBClient.PostAsync("games",
              new StringContent($@"fields name, cover.url, id, summary; search ""{search}"";"));
-         
+
             var resultContent = await result.Content.ReadAsStringAsync();
             var itemList = JsonConvert.DeserializeObject<List<IGDBVisualization>>(resultContent);
             return itemList;
@@ -179,6 +184,42 @@ namespace Repositorys
                 return descerialized;
         }
 
+        public async Task<bool> Save(int id)
+        {
+
+            if (this._listadeUsuarioService.GetByFilter(o => o.itemId == id && o.IsGame).Any())
+                return false;
+
+
+            var elemnt = await this.GetItem(id);
+
+            List<Generos> novosGeneros = new List<Generos>();
+            List<Generos> existeNoBanco = (await this._generosService.GetAll()).ToList();
+
+            elemnt.Generos.ForEach(o =>
+            {
+                if (!existeNoBanco.Exists(g => g.Genero == o.name))
+                         novosGeneros.Add(new Generos { Genero = o.name });
+            });
+            
+            if(novosGeneros.Count>0)
+                await this._generosService.SaveRange(novosGeneros);
+
+            return await _listadeUsuarioService.Save(new ListaUsuario
+            {
+                NomeDoConteudo = elemnt.Name,
+                urlCapa = elemnt.Cover.Replace("t_thumb", "t_original"),
+                Categoria = string.Join(", ", elemnt.Generos?.Select(o => o.name)) ?? "",
+                AvaliacaoUsuario = 0,
+                Status = Enums.Status.Recente,
+                QtdAssistida = 0,
+                Review = "",
+                UsuarioId = -1,
+                IsGame = true,
+                itemId = id
+            });
+
+        }
     }
 
 }

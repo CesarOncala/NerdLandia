@@ -39,11 +39,11 @@
                         @Html.LabelFor(o => o.Categoria)
                         @if (ViewBag.Details)
                         {
-                            @Html.DropDownListFor(o => o.Categoria, Html.GetEnumSelectList<genero>(), htmlAttributes: new { @class = "form-control", @disabled = true })
+                            @Html.TextBoxFor(o => o.Categoria, htmlAttributes: new { @class = "form-control", @disabled = true })
                         }
                         else
                         {
-                            @Html.DropDownListFor(o => o.Categoria, Html.GetEnumSelectList<genero>(), htmlAttributes: new { @class = "form-control" })
+                            @Html.TextBoxFor(o => o.Categoria, htmlAttributes: new { @class = "form-control" })
                         }
                     </div>
                 </div>

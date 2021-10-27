@@ -1,0 +1,211 @@
+@model TMDbFinalDetails
+
+<div>
+    <div class="container-fluid-sm bannerContainer border bg-dark text-white my-3">
+                @(Html.HiddenFor(o=> o.Id))
+        <div id="demo" class="carousel banner slide" data-ride="carousel">
+            <!-- Indicators -->
+            <ul class="carousel-indicators">
+                @if(!string.IsNullOrWhiteSpace(Model.Infos.belongs_to_collection?.backdrop_path)){
+                <li data-target="#demo" class='active' data-slide-to="0"></li>}
+                @if(!string.IsNullOrWhiteSpace(Model.Infos.backdrop_path)){
+                <li data-target="#demo" class='active' data-slide-to="1"></li>}
+            </ul>
+
+            <!-- The slideshow -->
+            <div style="height: 36rem;text-align:center" class="carousel-inner">
+
+@if(!string.IsNullOrWhiteSpace(Model.Infos.belongs_to_collection?.backdrop_path)){
+
+                <div class='carousel-item '>
+                    <img class="artwork" style="width: 100%;" src='https://image.tmdb.org/t/p/original/@(Model.Infos.belongs_to_collection?.backdrop_path)' alt="@(Model.Infos.original_title)">
+                </div>
+}
+
+@if(!string.IsNullOrWhiteSpace(Model.Infos.backdrop_path)){
+                <div class='carousel-item active '>
+                    <img class="artwork" style="width: 100%;" src='https://image.tmdb.org/t/p/original/@(Model.Infos.backdrop_path)' alt="@(Model.Infos.original_title)">
+                </div>
+}
+            </div>
+
+            <!-- Left and right controls -->
+            <a class="carousel-control-prev" href="#demo" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a class="carousel-control-next" href="#demo" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+    </div>
+
+
+
+    <div style="display:flex">
+        <div class="content-info">
+
+            <div class="card cover" style="width:320px;">
+                <img class="card-img-top" width="320px" height="380px" src='https://image.tmdb.org/t/p/original/@(Model.Infos.poster_path)'>
+                <div class="card-body">
+                    <h4 class="card-title">@(Model.Infos.original_title)</h4>
+                </div>
+                <div class="card-footer" style="display: flex; justify-content: flex-end;">
+                    <button type="button" add class="btn btn-success">Adicionar a Lista <i class="fa fa-plus"
+                            aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="infos">
+
+            <p style="display: flex;
+    flex-direction: column;">
+                <span><strong>Status: </strong> @(Model.Infos.status)</span>
+                <span><strong>Data de Lançamento:</strong> @(Model.Infos.release_date)</span>
+                <span> <strong>Genêro:</strong> @(string.Join(", ",Model.Infos.genres.Select(g=>g.name)))</span>
+                <span><strong>Idiomas:</strong> @(string.Join(", ",Model.Infos.spoken_languages.Select(g=>g.name)))</span>
+                
+                <span><strong>Site: </strong> <a target="_blank" href="@(Model.Infos.homepage)">@(
+                    
+    
+                        Model.Infos.homepage
+                    
+                )</a>
+                </span>
+                  <div class="companys">
+               
+               <span><strong>Produtoras: </strong>
+                @(Html.Raw(string.Join(" ",Model.Infos.production_companies
+                .Where(o=> !string.IsNullOrWhiteSpace(o.logo_path))
+                .Select(o=> $"<img class='company' src=https://image.tmdb.org/t/p/w500/{o.logo_path} />"))))
+                </div>
+               </span>
+            </p>
+
+
+            @if (Model.Infos.overview != null)
+            {
+                <strong>
+                    <h3>Sinopse</h3>
+                </strong>
+                
+            @if (Model.Infos.tagline != null)
+            {
+
+                <p style="max-height: 25rem;overflow-y: scroll;" class="description">
+                    @(Model.Infos.tagline)
+                </p>
+
+            }
+
+                <p style="max-height: 25rem;overflow-y: scroll;" class="description">
+                    @(Model.Infos.overview)
+                </p>
+
+            }
+
+        </div>
+
+    </div>
+
+
+    <div class="container-fluid-sm videoScreenShots text-white bg-dark">
+        <div id="video" data-interval="false" class="carousel" data-ride="carousel">
+
+            <!-- Indicators -->
+            <ul class="carousel-indicators videoIndicator">
+                @for (int i = 0; i < Model.Wallpapers.backdrops?.Count + Model.videos.results?.Count; i++)
+                {
+                    <li data-target="#video" @(i==0? "class='active'" : "") data-slide-to="@(i.ToString())"></li>
+                }
+
+            </ul>
+            <!-- The slideshow -->
+            <div style="height: 575px;text-align:center" class="carousel-inner videoSlide">
+
+                @for (int i = 0; i < Model.videos.results?.Count; i++)
+                {
+
+                    <div class='carousel-item @(i==0? "active" : "")'>
+                        <iframe src='@($"https://www.youtube.com/embed/{Model.videos.results[i].key}")' frameborder="0"
+                        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                        </iframe>
+                    </div>
+                }
+
+                @for (int i = 0; i < Model.Wallpapers.backdrops?.Count; i++)
+                {
+                    <div class='carousel-item'>
+                        <img class="img-fluid artwork" src='https://image.tmdb.org/t/p/original/@(Model.Wallpapers.backdrops[i].file_path)'
+                        alt="ScreenShot">
+                    </div>
+                }
+
+
+            </div>
+
+            <!-- Left and right controls -->
+
+            <span style="margin-top: 18rem;margin-left: 2rem;" class="carousel-control-prev carousel-control-prev-icon"
+                href="#video" data-slide="prev"></span>
+
+
+            <span style="margin-top: 18rem;margin-right:2rem" href="#video" data-slide="next"
+                class="carousel-control-next carousel-control-next-icon"></span>
+
+
+        </div>
+    </div>
+</div>
+
+
+<style>
+    .description {
+        text-align: justify;
+        text-justify: inter-word;
+    }
+
+    .content-info {
+        position: relative;
+        bottom: 15rem;
+        margin-left: 1.4rem;
+    }
+.companys{
+    display: flex;
+        align-items: center;
+}
+    iframe {
+        width: 100%;
+        height: 575px;
+    }
+
+    .artwork {
+        position: relative;
+        top: 12%;
+        transform: translateY(-12%);
+    }
+
+    .company{
+        width: 8rem;
+        padding-left: 1.4rem;
+    }
+
+    .infos {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        margin-left: 1.2rem
+    }
+</style>
+
+
+
+@section scripts{
+
+  <script>
+         var type = "@(ViewBag.type)"
+    </script>
+    <script src="~/scriptsviews/Detalhes/index.js"></script>
+}

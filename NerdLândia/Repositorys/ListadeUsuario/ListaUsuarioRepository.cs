@@ -1,4 +1,5 @@
 ﻿using DataAccess.Context;
+using Enums;
 using Models;
 using Repositorys.BaseRepository;
 using System;
@@ -13,13 +14,17 @@ namespace Repositorys
     {
         public ListaUsuarioRepository(ApplicationDBContext context) : base(context) { }
 
-        public object Lista(int? FiltrarGenero = null, string MostrarPor = "", int Status = 0)
+        public object Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
-
             Func<ListaUsuario, bool> filter = o =>
              {
-                 return ((int)o.Categoria == FiltrarGenero) &&
-                   
+                 return
+                 ((FiltrarGenero != null && o.Categoria
+                 .ToUpper()
+                 .Split(',')
+                 .Any(t=> FiltrarGenero.ToUpper().Trim().Contains(t.ToUpper().Trim()))
+                 ) || FiltrarGenero == "All") &&
+                 
                    (MostrarPor == "All" ||
                    (MostrarPor == "Games" && o.IsGame) ||
                    (MostrarPor == "TV" && !o.IsGame))
@@ -34,15 +39,15 @@ namespace Repositorys
             {
                 $"<img heigth='150' width='150' src='{(o.urlCapa ?? "#")}' />",
                 o.NomeDoConteudo,
-                o.Categoria.ToString(),
+                o.Categoria?.ToString(),
                 $@"          <span preenchido='{o.AvaliacaoUsuario}' class='fa fa-star'></span>
                             <span class='fa fa-star'></span>
                             <span class='fa fa-star'></span>
                             <span class='fa fa-star'></span>
                             <span class='fa fa-star'></span>",
                 o.Status.ToString(),
-                !o.IsGame? $"{o.QtdAssistida}/{938}" : $"{o.QtdAssistida}",
-                $"<p>{o.Review}</p>",
+                $"{o.QtdAssistida}",
+                $"<p>{(o.Review?.Length>55? o.Review.Remove(56) + "..." : o.Review)}</p>",
                string.Format(@"
                     <div>
                             <button data-id='{0}' edit class='btn btn-md btn-primary'>Editar</button> 
