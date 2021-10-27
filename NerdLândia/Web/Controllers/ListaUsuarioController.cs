@@ -1,5 +1,9 @@
+<<<<<<< HEAD
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
+=======
+﻿using Microsoft.AspNetCore.Authorization;
+>>>>>>> origin/Leonardo
 using Models;
 using Repositorys;
 using System;
@@ -9,6 +13,7 @@ using System.Threading.Tasks;
 
 namespace Web.Controllers
 {
+    [Authorize(Roles ="Administrador")]
     public class ListaUsuarioController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;

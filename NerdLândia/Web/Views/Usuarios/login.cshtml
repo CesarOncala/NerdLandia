@@ -9,27 +9,27 @@
         <div class='card'>
 
             <h1>Entrar</h1>
-
+            <form asp-action="Login">
                 <div class='label-float'>
-                    <input type='text' id='usuario' paceholder='' required>
-                    <label for='usuario'>Usuário</label>
+                    <input name='Email' type='text' id='usuario' paceholder='' required>
+                    <label for='usuario'>Email</label>
                 </div>
 
                 <div class='label-float'>
-                    <input type='password' id='senha' paceholder='' required>
+                    <input name='Senha' type='password' id='senha' paceholder='' required>
                     <label for='senha'>Senha</label>
                 </div>
 
                 <div class='centralizar'>   
-                    <button>Entrar</button>
+                    <button class='btn btn-primary'>Entrar</button>
                 </div>
-
+            </form>
                 <div class='centralizar'>   
                     <hr>
                 </div>
 
                 <p>Novo no site?
-                    <a href="NerdLândia\Web\Views\Login\cadastro.html">Registre-se</a>
+                    <a asp-controller='Usuarios' asp-action='Create'>Registre-se</a>
                 </p>
         </div>
 
