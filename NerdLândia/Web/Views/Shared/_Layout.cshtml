@@ -17,13 +17,9 @@
     <link href="~/css/select2.min.css" rel="stylesheet" />
     <link href="~/css/toastr.css" rel="stylesheet" />
     <link rel="stylesheet" type="text/css" href="~/lib/DataTables/datatables.min.css" />
-<<<<<<< HEAD
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-=======
-    <link href="~/css/cadastro.css" rel="stylesheet" />
-    <link href="~/css/login.css" rel="stylesheet" />
-
->>>>>>> origin/Leonardo
+    @* <link href="~/css/cadastro.css" rel="stylesheet" />
+    <link href="~/css/login.css" rel="stylesheet" /> *@
     @RenderSection("Styles", required: false)
 </head>
 
@@ -50,16 +46,19 @@
     <script src="~/adminlte3/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
     <!-- AdminLTE App -->
     <script src="~/adminlte3/dist/js/adminlte.min.js"></script>
-
+    <script src="~/scriptsviews/global.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
     <script src="~/js/signalr/dist/browser/signalr.min.js"></script>
     <script src="~/js/site.js"></script>
     <script src="~/lib/Toastr/toastr.js"></script>
     <script type="text/javascript" src="~/lib/DataTables/datatables.min.js"></script>
     <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.5.2/bootbox.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.5.2/bootbox.min.js"></script>
     <script src="~/lib/select2/select2.min.js"></script>
-    <script src="~/scriptsviews/global.js"></script>
-    @RenderSection("Scripts", required: false)
+
+   @await RenderSectionAsync("Scripts", required: false)
+    @* @RenderSection("Scripts", required: false) *@
 </body>
 
 </html>

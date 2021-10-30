@@ -1,0 +1,63 @@
+
+@model Models.Usuario
+
+<div class="container">
+
+    <div class="modal-header">
+        <h4 class="modal-title">Usuário</h4>
+        <button type="button" btnClose class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+
+    <form id="formEdit" action="Usuarios/Create" method="POST">
+        <div class="modal-body">
+            <div style="flex-direction: column; display:flex; align-items:center">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="form-group">
+                            @(Html.LabelFor(o=> o.Nome, htmlAttributes: new { @class="control-label"}))
+                            @(Html.TextBoxFor(o=> o.Nome, htmlAttributes: new { @class="form-control"}))
+                            @(Html.ValidationMessageFor(o=> o.Nome, "", new { @class = "text-danger" }))
+                        </div>
+                    </div>
+                    <div class="col-sm-12">
+                        <div class="form-group">
+                            <label asp-for="Email" class="control-label"></label>
+                            <input placeholder="exemplo@gmail.com" asp-for="Email" class="form-control" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-sm-12">
+                        <div class="form-group">
+                            <label asp-for="Senha" class="control-label"></label>
+                            <input asp-for="Senha" class="form-control" />
+                            <span asp-validation-for="Senha" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="col-sm-8">
+                        <div class="form-group">
+                            <label asp-for="Perfil" class="control-label"></label>
+                            <select asp-for="Perfil" class="form-control"
+                                asp-items="Html.GetEnumSelectList<Perfil>()"></select>
+                            <span asp-validation-for="Perfil" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label for="foto">Adicionar Foto</label>
+                                <input id="foto" type="File" />
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="modal-footer">
+            <button type="submit" class="btn btn-success">Salvar</button>
+            <button data-dismiss="modal" type="button" class="btn btn-danger"> Voltar</button>
+        </div>
+    </form>
+</div>

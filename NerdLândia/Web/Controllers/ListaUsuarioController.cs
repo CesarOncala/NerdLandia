@@ -1,27 +1,26 @@
-<<<<<<< HEAD
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
-=======
-﻿using Microsoft.AspNetCore.Authorization;
->>>>>>> origin/Leonardo
+using Microsoft.AspNetCore.Authorization;
 using Models;
 using Repositorys;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using System.Security.Claims;
 
 namespace Web.Controllers
 {
-    [Authorize(Roles ="Administrador")]
+    [Authorize(Roles = "Admin,User")]
     public class ListaUsuarioController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;
-
         readonly IGenerosService _generosService;
+
         public ListaUsuarioController(IListaUsuarioService listaUsuarioService, IGenerosService generos)
         {
             _ListaUsuarioService = listaUsuarioService;
+
             _generosService = generos;
         }
 
@@ -47,9 +46,9 @@ namespace Web.Controllers
         [HttpPost]
         public async Task<IActionResult> GetModals(string ModalName = "", int? id = null)
         {
-          ViewBag.Generos = (await this._generosService.GetAll())
-            .Select(o => new SelectListItem { Text = o.Genero, Value = o.Genero })
-            .ToList();
+            ViewBag.Generos = (await this._generosService.GetAll())
+              .Select(o => new SelectListItem { Text = o.Genero, Value = o.Genero })
+              .ToList();
             ((List<SelectListItem>)ViewBag.Generos).OrderBy(o => o.Text);
 
             switch (ModalName)

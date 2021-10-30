@@ -1,0 +1,53 @@
+@model IEnumerable<Models.Usuario>
+
+@{
+    ViewData["Title"] = "Usuários";
+}
+<section class="modals">
+    <div class="modal fade">
+        <div class="modal-dialog">
+            <div class="modal-content" editModal>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container-fluid p-5 my-5 border bg-dark">
+    <a class="btn btn-success" novoUsuario type="button">Adicionar Usuário</a>
+
+    <div class="table-responsive">
+
+        <table width="100%" class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>
+                        @Html.DisplayNameFor(model => model.Nome)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.Perfil)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.Email)
+                    </th>
+                    <th>
+                        Data de Criação
+                    </th>
+                    <th>
+                        Ações
+                    </th>
+                </tr>
+            </thead>
+        </table>
+    </div>
+
+</div>
+
+@section scripts{
+   <script src="~/scriptsviews/Usuarios/index.js"></script>
+}
+
+<style>
+    [novoUsuario] {
+        margin-bottom: 2rem
+    }
+</style>

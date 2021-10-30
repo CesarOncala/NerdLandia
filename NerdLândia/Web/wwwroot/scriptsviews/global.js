@@ -8,10 +8,9 @@ const getModal = (ActionName, contentSelector, formData, method, funcAfterLoad) 
         .then(result => {
             let section = document.querySelector(contentSelector);
             section.innerHTML = result;
-
             $(".modal").modal("show");
             var $form = $('form');
-            //$.validator.unobtrusive.parse($form);
+            $.validator.unobtrusive.parse($form);
         })
         .finally(result => (funcAfterLoad == null ? () => { } : funcAfterLoad()))
 

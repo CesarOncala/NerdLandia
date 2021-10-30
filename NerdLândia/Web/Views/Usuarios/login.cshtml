@@ -1,3 +1,4 @@
+ @model Models.Usuario
 <!DOCTYPE html>
 <html>
 <head>
@@ -11,17 +12,19 @@
             <h1>Entrar</h1>
             <form asp-action="Login">
                 <div class='label-float'>
-                    <input name='Email' type='text' id='usuario' paceholder='' required>
-                    <label for='usuario'>Email</label>
+                    <input  asp-for="Email"  type='text' id='usuario' paceholder=''>
+                    <label asp-for="Email" >Email</label>
+                    <span asp-validation-for="Email" class="text-danger"></span>
                 </div>
 
                 <div class='label-float'>
-                    <input name='Senha' type='password' id='senha' paceholder='' required>
-                    <label for='senha'>Senha</label>
+                    <input  asp-for="Senha"  type='password' id='senha' paceholder='' >
+                    <label asp-for="Senha" >Senha</label>
+                      <span asp-validation-for="Senha" class="text-danger"></span>
                 </div>
 
                 <div class='centralizar'>   
-                    <button class='btn btn-primary'>Entrar</button>
+                    <button type="submit" class='btn btn-primary'>Entrar</button>
                 </div>
             </form>
                 <div class='centralizar'>   
@@ -36,3 +39,38 @@
     </div>
 </body>
 </html>
+
+@* @model Models.Usuario
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<h1>Login</h1>
+
+<h4>Usuario</h4>
+<hr />
+<div class="row">
+    <div class="col-md-12">
+        <form asp-action="Login">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Id" class="control-label"></label>
+                <input asp-for="Id" class="form-control" />
+                <span asp-validation-for="Id" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Senha" class="control-label"></label>
+                <input asp-for="Senha" class="form-control" />
+                <span asp-validation-for="Senha" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Acessar" class="btn btn-primary" />
+            </div>
+        </form>
+        @if (@ViewBag.MSG != null)
+        {
+            <h3 style="color:red">@ViewBag.MSG </h3>
+        }
+    </div>
+</div> *@

@@ -14,12 +14,15 @@ namespace Repositorys
     {
         public ListaUsuarioRepository(ApplicationDBContext context) : base(context) { }
 
+        public int UserId {get; set;}
+
         public object Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
+
             Func<ListaUsuario, bool> filter = o =>
              {
                  return
-                 ((FiltrarGenero != null && o.Categoria
+                ( ((FiltrarGenero != null && o.Categoria
                  .ToUpper()
                  .Split(',')
                  .Any(t=> FiltrarGenero.ToUpper().Trim().Contains(t.ToUpper().Trim()))
@@ -29,7 +32,7 @@ namespace Repositorys
                    (MostrarPor == "Games" && o.IsGame) ||
                    (MostrarPor == "TV" && !o.IsGame))
                    &&
-                   (Status == (int)o.Status || Status == 0);
+                   (Status == (int)o.Status || Status == 0) ) && GlobalFunctions.LoggedUserId == o.UsuarioId;
              };
 
 

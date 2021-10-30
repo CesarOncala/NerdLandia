@@ -1,60 +1,113 @@
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Models;
 using Repositorys;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Security.Claims;
 using System.Threading.Tasks;
 
 namespace Web.Controllers
 {
-    [Authorize(Roles ="Administrador")]
+    [Authorize(Roles = "Admin")]
     public class UsuariosController : Controller
     {
         private readonly IUsuarioService _UsuarioService;
+        private readonly IWebHostEnvironment webHostEnvironment;
 
-        public UsuariosController(IUsuarioService UsuarioService)
+        public UsuariosController(IUsuarioService UsuarioService, IWebHostEnvironment hostEnvironment)
         {
             _UsuarioService = UsuarioService;
+            webHostEnvironment = hostEnvironment;
         }
         public async Task<IActionResult> Index()
         {
-            //return View(await _UsuarioService.GetAll());
-            return View("cadastro");
+            return View(await _UsuarioService.GetAll());
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> GetModals(string ModalName = "", int? id = null)
+        {
+
+            switch (ModalName)
+            {
+                case "new":
+                    return PartialView("Create");
+
+                case "Edit":
+                    ViewBag.Details = false;
+                    return PartialView("_Edit", await this._UsuarioService.GetById((int)id));
+                case "Details":
+                    ViewBag.Details = true;
+                    return PartialView("_Edit", await this._UsuarioService.GetById((int)id));
+                default:
+                    return Json(new { result = "Not Found" });
+            }
         }
 
         // GET: Generos/Create
-        [AllowAnonymous]
         public IActionResult Create()
         {
-            return View("cadastro");
+            return PartialView();
         }
 
         // POST: Generos/Create
         // To protect from overposting attacks, enable the specific properties you want to bind to.
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("Id,Nome,Email,Senha,Perfil")] Usuario usuario)
+        public async Task<IActionResult> Create(Usuario usuario, List<IFormFile> picture)
         {
-            if (ModelState.IsValid)
+            if (ModelState.IsValid && !this._UsuarioService.GetByFilter(o => o.Email.Trim()
+            .Equals(usuario.Email.Trim(), StringComparison.CurrentCultureIgnoreCase) || o.Nome.Trim().Equals(usuario.Nome.Trim()
+            , StringComparison.OrdinalIgnoreCase)).Any())
             {
+                var file = picture.FirstOrDefault();
+
+                string filePath = @"wwwroot/Fotos de Perfil/";
+                string filename = Path.GetRandomFileName().Replace(".", "") + Path.GetExtension(file.FileName);
+                if (!Directory.Exists(filePath))
+                {
+                    Directory.CreateDirectory(filePath);
+                }
+
+                using (var stream = System.IO.File.Create(Path.Combine(filePath, filename)))
+                {
+                    await file.CopyToAsync(stream);
+                    usuario.Foto = Path.Combine(filePath, filename);
+
+                    LoadClaims(usuario);
+                }
+
                 usuario.Senha = BCrypt.Net.BCrypt.HashPassword(usuario.Senha);
-                await _UsuarioService.Save(usuario);
-                return RedirectToAction(nameof(Index));
+
+                return Json(new { success = await _UsuarioService.Save(usuario) });
             }
-            return View(usuario);
+
+            return Json(new { success = false });
         }
+
 
 
         // GET: Generos/Create
         [AllowAnonymous]
         public IActionResult Login()
         {
-            return View("login");
+            return View();
+        }
+
+
+
+        public async Task<IActionResult> Lista()
+        {
+            return Json(new
+            {
+                aaData = await this._UsuarioService.Lista()
+            });
         }
 
         // POST: Generos/Create
@@ -65,8 +118,8 @@ namespace Web.Controllers
         [AllowAnonymous]
         public async Task<IActionResult> Login([Bind("Email,Senha")] Usuario usuario)
         {
-            return Json(new{p=usuario});
-            var user = await _UsuarioService.GetById(usuario.Id);
+            var user = _UsuarioService.GetByFilter(o => o.Email.Equals(usuario.Email, StringComparison.OrdinalIgnoreCase))
+            .FirstOrDefault();
 
             if (user == null)
             {
@@ -85,11 +138,28 @@ namespace Web.Controllers
 
             if (isSenhaOk)
             {
+                LoadClaims(user);
+                return Redirect("/");
+            }
+
+            ViewBag.MSG = "Usuário e/ou Senha inválidos!";
+            return View();
+        }
+
+        async void LoadClaims(Usuario user)
+        {
+            if (User?.Claims?.ElementAtOrDefault(1)?.Value?.Trim().ToLower() == user.Email.Trim().ToLower() || User.Claims.ElementAtOrDefault(1) == null)
+            {
+                if (User.Claims.ElementAtOrDefault(1) != null)
+                    await HttpContext.SignOutAsync();
+
+
                 var claims = new List<Claim>
                 {
                     new Claim(ClaimTypes.Name, user.Nome),
                     new Claim(ClaimTypes.NameIdentifier, user.Email),
                     new Claim(ClaimTypes.Role, user.Perfil.ToString()),
+                    new Claim ("Foto", user.Foto)
                 };
 
                 var userIdentity = new ClaimsIdentity(claims, "login");
@@ -103,15 +173,24 @@ namespace Web.Controllers
                     IsPersistent = true
                 };
 
+                GlobalFunctions.LoggedUserId = user.Id;
+
                 await HttpContext.SignInAsync(principal, props);
-
-                return Redirect("/");
             }
-
-            ViewBag.MSG = "Usuário e/ou Senha inválidos!";
-            return View();
         }
 
+
+
+        [HttpDelete]
+        public async Task<IActionResult> Deletar(int id)
+        {
+            var item = await this._UsuarioService.GetById(id);
+            System.IO.File.Delete(item.Foto);
+
+            bool success = await this._UsuarioService.Delete(id);
+
+            return Json(new { result = success });
+        }
         [AllowAnonymous]
         public async Task<IActionResult> Logout()
         {

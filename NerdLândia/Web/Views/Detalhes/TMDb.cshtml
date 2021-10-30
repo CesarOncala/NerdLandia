@@ -50,8 +50,13 @@
                     <h4 class="card-title">@(Model.Infos.original_title)</h4>
                 </div>
                 <div class="card-footer" style="display: flex; justify-content: flex-end;">
+                  
+                  @if (User.Identity.IsAuthenticated)
+            {
+
                     <button type="button" add class="btn btn-success">Adicionar a Lista <i class="fa fa-plus"
                             aria-hidden="true"></i></button>
+            }
                 </div>
             </div>
         </div>

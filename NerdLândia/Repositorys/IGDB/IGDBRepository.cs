@@ -214,7 +214,7 @@ namespace Repositorys
                 Status = Enums.Status.Recente,
                 QtdAssistida = 0,
                 Review = "",
-                UsuarioId = -1,
+                UsuarioId = GlobalFunctions.LoggedUserId,
                 IsGame = true,
                 itemId = id
             });
