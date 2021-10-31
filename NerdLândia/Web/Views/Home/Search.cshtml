@@ -1,7 +1,6 @@
 <!-- Content Wrapper. Contains page content -->
 @model Models.TMDbData
 
-<div class="content-wrapper">
 
     <div class="content" style=" overflow: scroll; max-height: 53rem;">
         <div class="container-fluid p-5 my-5 bg-dark  border">
@@ -12,7 +11,7 @@
                     {
                         <div class="col-sm-2">
                                 <div class="card" style="max-height:40rem; min-height:40rem" >
-                            <a href="#" id="@item.id">
+                            <a targetDetalhes href='#' data-type="game" id="@(item.id)">
                                     <img class="card-img-top  img-fluid rounded" src='https://images.igdb.com/igdb/image/upload/t_cover_big@(item.cover?.url.Substring(item.cover?.url.LastIndexOf("/") ?? 0))' alt="Card image">
                             </a>
                                     <div class="card-body">
@@ -27,7 +26,7 @@
                     {
                         <div class="col-sm-2">
                                 <div class="card"  style="max-height:40rem; min-height:40rem">
-                            <a href="#" id="@item.id">
+                            <a targetDetalhes href="#" data-type="@item.media_type" id="@item.id">
                                     <img width="270" height="376" class="card-img-top img-fluid rounded" src="https://image.tmdb.org/t/p/w500/@(item.poster_path)" alt="Card image">
                             </a>
                                     <div class="card-body">
@@ -42,4 +41,18 @@
             </div>
         </div>
     </div>
-</div>
+
+<script>
+    document.querySelectorAll("[targetDetalhes]").
+    forEach(o=>{
+            o.addEventListener('click',(e)=>{
+
+                let id = e.target.parentElement.getAttribute("id");
+                let type = e.target.parentElement.getAttribute("data-type")
+
+                window.open(window.location.origin+`/detalhes?id=${id}&type=${type}`,"_self");
+
+            })
+
+    })
+</script>

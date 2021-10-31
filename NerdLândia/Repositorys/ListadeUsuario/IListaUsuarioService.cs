@@ -6,6 +6,7 @@ namespace Repositorys
 {
     public interface IListaUsuarioService : IRepository<ListaUsuario>
     {
-        public object Lista(int? FiltrarGenero, string MostrarPor, int Status);
+        int UserId { get; set; }
+        object Lista(string FiltrarGenero, string MostrarPor, int Status);
     }
 }

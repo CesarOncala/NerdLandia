@@ -1,28 +1,41 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.AspNetCore.Authorization;
 using Models;
 using Repositorys;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using System.Security.Claims;
 
 namespace Web.Controllers
 {
+    [Authorize(Roles = "Admin,User")]
     public class ListaUsuarioController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;
+        readonly IGenerosService _generosService;
 
-        public ListaUsuarioController(IListaUsuarioService listaUsuarioService)
+        public ListaUsuarioController(IListaUsuarioService listaUsuarioService, IGenerosService generos)
         {
             _ListaUsuarioService = listaUsuarioService;
+
+            _generosService = generos;
         }
 
-        public IActionResult Index()
+        public async Task<IActionResult> Index()
         {
+            ViewBag.Generos = (await this._generosService.GetAll())
+            .Select(o => new SelectListItem { Text = o.Genero, Value = o.Genero })
+            .ToList();
+            ((List<SelectListItem>)ViewBag.Generos).OrderBy(o => o.Text);
+            ((List<SelectListItem>)ViewBag.Generos).Insert(0, new SelectListItem { Selected = true, Value = "All", Text = "Todos" });
+
             return View();
         }
 
-        public IActionResult Lista(int? FiltrarGenero = null, string MostrarPor = "", int Status = 0)
+        public IActionResult Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
             return Json(new
             {
@@ -33,6 +46,11 @@ namespace Web.Controllers
         [HttpPost]
         public async Task<IActionResult> GetModals(string ModalName = "", int? id = null)
         {
+            ViewBag.Generos = (await this._generosService.GetAll())
+              .Select(o => new SelectListItem { Text = o.Genero, Value = o.Genero })
+              .ToList();
+            ((List<SelectListItem>)ViewBag.Generos).OrderBy(o => o.Text);
+
             switch (ModalName)
             {
                 case "Edit":
@@ -48,7 +66,7 @@ namespace Web.Controllers
 
         [HttpPut]
         public async Task<IActionResult> Editar(ListaUsuario item)
-            =>Json(new { result = await this._ListaUsuarioService.Save(item) });
+            => Json(new { result = await this._ListaUsuarioService.Save(item) });
 
         [HttpDelete]
         public async Task<IActionResult> Deletar(int id) =>

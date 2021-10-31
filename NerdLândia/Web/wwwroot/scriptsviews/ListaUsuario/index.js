@@ -27,6 +27,7 @@ function LoadTableEvents() {
         .forEach(o => {
             o?.addEventListener('click', (e) => {
 
+                e.stopPropagation()
                 let formData = new FormData()
                 let btnid = e.target.getAttribute("data-id")
                 let btnType = e.target.getAttributeNames()
@@ -110,5 +111,3 @@ $(".filtros").on('change', () =>
 document.querySelector("[clearFilters]")
     .addEventListener('click', () => $(".filtros").val(null).trigger('change'))
 
-
-   

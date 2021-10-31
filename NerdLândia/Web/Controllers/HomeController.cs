@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Models;
@@ -11,6 +12,7 @@ using Repositorys;
 
 namespace Web.Controllers
 {
+    [Authorize(Roles = "Admin,User")]
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
@@ -26,14 +28,16 @@ namespace Web.Controllers
         }
 
         public IActionResult Index()
-        {       
-           return View();
+        {
+            return View();
         }
 
-        public async Task<IActionResult> Search(string search){
-            
+        [AllowAnonymous]
+        public async Task<IActionResult> Search(string search)
+        {
+
             var games = await _ITMDbService.Search(search);
-            var diversos =  await _igbdService.VisualizationSearch(search);
+            var diversos = await _igbdService.VisualizationSearch(search);
 
             ArrayList items = new ArrayList();
 

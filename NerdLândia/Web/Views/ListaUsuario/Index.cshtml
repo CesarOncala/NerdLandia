@@ -1,8 +1,5 @@
 ﻿@using Enums
 
-
-<div class="content-wrapper">
-    <div class="content">
         <section class="modals">
             <div class="modal fade">
                 <div class="modal-dialog">
@@ -14,10 +11,10 @@
 
         <div class="container-fluid bg-dark p-4 my-2  border">
             <h3 class="text-white">Filtros</h3>
-            <div class="row">
+            <div class="row filtros">
                 <div class="col-sm-4">
                     <label for="FiltrarGenero">Genêro</label>
-                    @(Html.DropDownList("FiltrarGenero", Html.GetEnumSelectList<Enums.genero>(), new { @class= "form-control filtros" }))
+                    @(Html.DropDownList("FiltrarGenero", (List<SelectListItem>) ViewBag.Generos, new  { @class= "form-control filtros"}))
                 </div>
                 <div class="col-sm-4">
                     <label for="mostrarpor">Mostrar Por</label>
@@ -56,8 +53,7 @@
                 </table>
             </div>
         </div>
-    </div>
-</div>
+
 
 @section scripts{
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.5.2/bootbox.min.js"></script>
@@ -74,4 +70,7 @@
     .checked {
         color: orange;
     }
+    
+
+
 </style>

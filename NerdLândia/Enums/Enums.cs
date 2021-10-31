@@ -1,3 +1,5 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace Enums
 {
 
@@ -7,29 +9,19 @@ namespace Enums
         Suporte = 2,
         Avaliar = 3
     };
-   public enum genero
-    {
-        Aventura = 1,
-        Comedia = 2,
-        Ação = 3,
-        Bibiografico = 4,
-        Anime = 5,
-        Historico = 6,
-        Drama = 6,
-        Fantasia = 7,
-        FicçãoCientifica = 8,
-        Musical = 9,
-        Romantico = 10,
-        Terror = 11,
-    };
 
     public enum Status
     {
+        Todos = 0,
+
        Jogando = 1,
        Assistindo = 2, 
-       NaFila = 3,
+       [Display(Name = "Adicionado Recentemente")]
+       Recente = 3,
        Concluido = 4,
-       Dropado = 5
+       Dropado = 5,
+       [Display(Name = "Tá na Lista !")]
+       NaLista = 6
     }
 
 }

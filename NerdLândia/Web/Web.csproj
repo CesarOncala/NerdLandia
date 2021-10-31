@@ -1,18 +1,17 @@
-﻿<!--System.Web.Mvc this line only exists so that razorgenerator picks this up as an mvc project--> 
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
     <TargetFramework>net5.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNet.Mvc" Version="5.2.7" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.10" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.10" />
     <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.1.0" />
+    <PackageReference Include="BCrypt.Net" Version="0.1.0"/>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Models\Models.csproj" />
-    <ProjectReference Include="..\Enums\Enums.csproj" />
-    <ProjectReference Include="..\Repositorys\Repositorys.csproj" />
+    <ProjectReference Include="..\Models\Models.csproj"/>
+    <ProjectReference Include="..\Enums\Enums.csproj"/>
+    <ProjectReference Include="..\Repositorys\Repositorys.csproj"/>
   </ItemGroup>
   <ItemGroup>
     <Compile Update="Views\Home\Index.generated.cs">
@@ -42,21 +41,21 @@
       <LastGenOutput>Index.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\Home\Search.cshtml">
-      <Generator></Generator>
+      <Generator/>
     </Content>
     <Content Update="Views\Home\Suporte.cshtml">
       <Generator>RazorGenerator</Generator>
       <LastGenOutput>Suporte.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\ListaUsuario\Index.cshtml">
-      <Generator></Generator>
+      <Generator/>
     </Content>
     <Content Update="Views\Shared\_Footer.cshtml">
       <Generator>RazorGenerator</Generator>
       <LastGenOutput>_Footer.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\Shared\_Layout.cshtml">
-      <Generator></Generator>
+      <Generator/>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Content>
     <Content Update="Views\Shared\_NavBar.cshtml">
@@ -65,7 +64,7 @@
       <LastGenOutput>_NavBar.generated.cs</LastGenOutput>
     </Content>
     <Content Update="Views\Shared\_SideBar.cshtml">
-      <Generator></Generator>
+      <Generator/>
     </Content>
   </ItemGroup>
 </Project>

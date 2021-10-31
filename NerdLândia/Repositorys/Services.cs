@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Repositorys;
+using Microsoft.AspNetCore.Http;
 
 namespace Repositorys
 {
@@ -17,7 +18,11 @@ namespace Repositorys
 
             services.AddScoped<IIGDBService, IGDBRepository>();
             services.AddScoped<ITMDBService, TMDBRepository>();
+            services.AddScoped<IGenerosService,GenerosRepository>();
             services.AddScoped<IListaUsuarioService, ListaUsuarioRepository>();
+            services.AddScoped<IUsuarioService, UsuarioRepository>();
+
+            
         }
     }
 }
