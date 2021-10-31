@@ -12,10 +12,25 @@ namespace Web.Controllers
 {
     public class RelatorioController : Controller
     {
-          public IActionResult relatorio()
-        {       
-           return View();
+
+        private readonly IRelatorioService relatorioService;
+
+        public RelatorioController(IRelatorioService relatorio)
+        {
+            relatorioService = relatorio;
         }
+
+        public IActionResult relatorio()
+        {
+            var items =  this.relatorioService.ItemsRelatorio();
+            ViewBag.CincoEstrelas = items.Total5Estrelas;
+            ViewBag.TotalAvaliacoes = items.TotaldeAvaliacoes;
+            ViewBag.GraficoBarras = items.top10MaisBemAvalliados;
+            ViewBag.GraficoGeneros = items.CategoriasMaisNotaveis;
+        
+            return View();
+        }
+
 
     }
 }

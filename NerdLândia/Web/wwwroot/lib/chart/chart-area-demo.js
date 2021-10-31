@@ -27,12 +27,28 @@ function number_format(number, decimals, dec_point, thousands_sep) {
   return s.join(dec);
 }
 
+
+
+var labels = []
+var data = []
+
+GraficoTabela.forEach(o=>{
+
+  labels.push(o.NomeDoConteudo)
+  data.push(o.AvaliacaoUsuario)
+  
+
+})
+
+
+
+
 // Area Chart Example
 var ctx = document.getElementById("myAreaChart");
 var myLineChart = new Chart(ctx, {
   type: 'bar',
   data: {
-    labels: ["item 1", "item 2", "item 3", "item 4", "item 5", "item 6", "item 7", "item 8", "item 9", "item 10"],
+    labels: labels,
     datasets: [{
       lineTension: 0.3,
       backgroundColor: "rgba(78, 115, 223, 0.05)",
@@ -45,7 +61,7 @@ var myLineChart = new Chart(ctx, {
       pointHoverBorderColor: "rgba(78, 115, 223, 1)",
       pointHitRadius: 10,
       pointBorderWidth: 2,
-      data: [5,5,5,4.95,4.90,4.60,4.20,4,4,3.90],
+      data: data,
       backgroundColor: [
         'rgba(255, 99, 132, 0.2)',
         'rgba(255, 159, 64, 0.2)',

@@ -21,6 +21,7 @@ namespace Repositorys
             services.AddScoped<IGenerosService,GenerosRepository>();
             services.AddScoped<IListaUsuarioService, ListaUsuarioRepository>();
             services.AddScoped<IUsuarioService, UsuarioRepository>();
+            services.AddScoped<IRelatorioService,RelatorioRepository>();
 
             
         }

@@ -1,5 +1,5 @@
 
-         <div class="content-wrapper" div style='text-align:center'>
+
     <div class="content-header">
       <div class="container-fluid">
 
@@ -54,7 +54,7 @@
                   <div class="row no-gutters align-items-center">
                     <div class="col mr-2">
                       <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">Total de  Avaliações </div>
-                      <div class="h5 mb-0 font-weight-bold text-gray-800">185</div>
+                      <div class="h5 mb-0 font-weight-bold text-gray-800">@(ViewBag.TotalAvaliacoes)</div>
                     </div>
                     <div class="col-auto">
                       <i class="fas fa-calendar fa-2x text-gray-300"></i>
@@ -74,7 +74,7 @@
                   <div class="row no-gutters align-items-center">
                     <div class="col mr-2">
                       <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">Total de Avaliações de 5 estrelas </div>
-                      <div class="h5 mb-0 font-weight-bold text-gray-800">3</div>
+                      <div class="h5 mb-0 font-weight-bold text-gray-800"> @(ViewBag.CincoEstrelas) </div>
                     </div>
                     <div class="col-auto">
                       <i class="fas fa-cubes fa-2x text-gray-300"></i>
@@ -158,4 +158,18 @@
     </div>
     <div class="content">
     </div>
-  </div>
+
+    @section scripts{
+
+
+      <script> 
+         var GraficoTabela = JSON.parse('@(Html.Raw(ViewBag.GraficoBarras))')
+         var GraficoGeneros = JSON.parse('@(Html.Raw(ViewBag.GraficoGeneros))')
+      </script>
+      
+    <!-- Page level custom scripts -->
+    <script src="~/lib/chart/chart-area-demo.js"></script>
+    <script src="~/lib/chart/chart-pie-demo.js"></script>
+
+
+    }

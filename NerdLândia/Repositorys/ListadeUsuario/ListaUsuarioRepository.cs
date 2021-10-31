@@ -14,8 +14,6 @@ namespace Repositorys
     {
         public ListaUsuarioRepository(ApplicationDBContext context) : base(context) { }
 
-        public int UserId {get; set;}
-
         public object Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
 

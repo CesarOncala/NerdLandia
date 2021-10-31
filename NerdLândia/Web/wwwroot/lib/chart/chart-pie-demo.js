@@ -2,22 +2,18 @@
 Chart.defaults.global.defaultFontFamily = 'Nunito', '-apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif';
 Chart.defaults.global.defaultFontColor = '#858796';
 
+
+
 // Pie Chart Example
 var ctx = document.getElementById("myPieChart");
 var myPieChart = new Chart(ctx, {
   type: 'doughnut',
   data: {
-    labels: ["Série", "filme","Desenho","Jogo"],
+    labels: GraficoGeneros.labels,
     datasets: [{
-      data: [55, 30,60,40],
+      data: GraficoGeneros.data,
      
-      backgroundColor: [
-        'rgb(255, 99, 132)',
-        'rgb(50,205, 50)',
-        'rgb(255, 205, 86)',
-        'rgb(123, 104, 238)'
-
-      ],
+      backgroundColor: GraficoGeneros.backgroundColors,
       hoverOffset: 4
     }],
   },
