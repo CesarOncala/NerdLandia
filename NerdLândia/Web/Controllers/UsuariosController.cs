@@ -37,14 +37,15 @@ namespace Web.Controllers
             switch (ModalName)
             {
                 case "new":
+                  ViewBag.Details = false;
                     return PartialView("Create");
 
                 case "Edit":
                     ViewBag.Details = false;
-                    return PartialView("_Edit", await this._UsuarioService.GetById((int)id));
+                    return PartialView("Create", await this._UsuarioService.GetById((int)id));
                 case "Details":
                     ViewBag.Details = true;
-                    return PartialView("_Edit", await this._UsuarioService.GetById((int)id));
+                    return PartialView("Create", await this._UsuarioService.GetById((int)id));
                 default:
                     return Json(new { result = "Not Found" });
             }
@@ -60,38 +61,56 @@ namespace Web.Controllers
         // To protect from overposting attacks, enable the specific properties you want to bind to.
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
-        public async Task<IActionResult> Create(Usuario usuario, List<IFormFile> picture)
+        public async Task<IActionResult> Edit(Usuario usuario, List<IFormFile> picture)
         {
-            if (ModelState.IsValid && !this._UsuarioService.GetByFilter(o => o.Email.Trim()
+            if ((!this._UsuarioService.GetByFilter(o => o.Email.Trim()
             .Equals(usuario.Email.Trim(), StringComparison.CurrentCultureIgnoreCase) || o.Nome.Trim().Equals(usuario.Nome.Trim()
-            , StringComparison.OrdinalIgnoreCase)).Any())
+            , StringComparison.OrdinalIgnoreCase)).Any() || usuario.Id>0))
             {
                 var file = picture.FirstOrDefault();
 
-                string filePath = @"wwwroot/Fotos de Perfil/";
-                string filename = Path.GetRandomFileName().Replace(".", "") + Path.GetExtension(file.FileName);
-                if (!Directory.Exists(filePath))
-                {
-                    Directory.CreateDirectory(filePath);
+                if(file!=null){
+                        string filePath = @"wwwroot/Fotos de Perfil/";
+                        string filename = Path.GetRandomFileName().Replace(".", "") + Path.GetExtension(file.FileName);
+                        if (!Directory.Exists(filePath))
+                        {
+                            Directory.CreateDirectory(filePath);
+                        }
+
+                        using (var stream = System.IO.File.Create(Path.Combine(filePath, filename)))
+                        {
+                            await file.CopyToAsync(stream);
+                            usuario.Foto = Path.Combine(filePath, filename);
+
+                            LoadClaims(usuario);
+                        }
                 }
+                if(usuario.Id == 0)
+                        usuario.Senha = BCrypt.Net.BCrypt.HashPassword(usuario.Senha);
+                else{
+                    
+                    var user = await this._UsuarioService.GetById(usuario.Id);
 
-                using (var stream = System.IO.File.Create(Path.Combine(filePath, filename)))
-                {
-                    await file.CopyToAsync(stream);
-                    usuario.Foto = Path.Combine(filePath, filename);
+                    bool isSenhaOk = false;
 
-                    LoadClaims(usuario);
+                            try
+                    {
+                        isSenhaOk = BCrypt.Net.BCrypt.Verify(usuario.Senha, user.Senha);
+                    }
+                    catch { }
+
+                    if(!isSenhaOk)
+                           return Json(new { success = false, message = "Senha Invalida!" });
+                    else
+                        usuario.Senha = user.Senha;
+
                 }
-
-                usuario.Senha = BCrypt.Net.BCrypt.HashPassword(usuario.Senha);
 
                 return Json(new { success = await _UsuarioService.Save(usuario) });
             }
 
             return Json(new { success = false });
         }
-
-
 
         // GET: Generos/Create
         [AllowAnonymous]
@@ -150,7 +169,7 @@ namespace Web.Controllers
         {
             if (User?.Claims?.ElementAtOrDefault(1)?.Value?.Trim().ToLower() == user.Email.Trim().ToLower() || User.Claims.ElementAtOrDefault(1) == null)
             {
-                if (User.Claims.ElementAtOrDefault(1) != null)
+                if (User.Claims?.ElementAtOrDefault(1) != null)
                     await HttpContext.SignOutAsync();
 
 
@@ -159,7 +178,7 @@ namespace Web.Controllers
                     new Claim(ClaimTypes.Name, user.Nome),
                     new Claim(ClaimTypes.NameIdentifier, user.Email),
                     new Claim(ClaimTypes.Role, user.Perfil.ToString()),
-                    new Claim ("Foto", user.Foto)
+                    new Claim ("Foto", user.Foto ?? " ")
                 };
 
                 var userIdentity = new ClaimsIdentity(claims, "login");

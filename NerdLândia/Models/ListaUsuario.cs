@@ -21,7 +21,6 @@ namespace Models
         public int UsuarioId { get; set; }
         public bool IsGame { get; set; }
         public int itemId { get; set; }
-        // public virtual Usuario Usuario { get; set; }
 
     }
 }

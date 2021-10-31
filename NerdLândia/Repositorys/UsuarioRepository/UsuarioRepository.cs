@@ -24,6 +24,8 @@ namespace Repositorys
                string.Format(o.DateCreate.ToString(), CultureInfo.CurrentCulture),
                string.Format(@"
                     <div>
+                            <button data-id='{0}' edit class='btn btn-md btn-primary'>Editar</button> 
+                            <button data-id='{0}' view class='btn btn-md btn-info'>Visualizar</button> 
                             <button data-id='{0}' delete class='btn btn-md btn-danger'>Deletar</button> 
                    </div>    
           
