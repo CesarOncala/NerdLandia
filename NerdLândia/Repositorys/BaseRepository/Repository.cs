@@ -24,7 +24,7 @@ namespace Repositorys.BaseRepository
 
         public async Task<bool> SaveRange(List<T> arrayEntity)
         {
-             await  this._context.Set<T>().AddRangeAsync(arrayEntity);
+            await this._context.Set<T>().AddRangeAsync(arrayEntity);
             return await this._context.SaveChangesAsync() > 0;
         }
 
@@ -91,5 +91,22 @@ namespace Repositorys.BaseRepository
                 return false;
             }
         }
+
+        public async Task<bool> DeleteRange(List<T> items)
+        {
+            try
+            {
+                this._context.Set<T>().RemoveRange(items);
+                this._context.SaveChangesAsync();
+                return true;
+            }
+            catch (System.Exception)
+            {
+
+                return false;
+            }
+
+        }
+
     }
 }

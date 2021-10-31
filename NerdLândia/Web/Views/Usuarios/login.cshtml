@@ -31,9 +31,13 @@
                     <hr>
                 </div>
 
-                <p>Novo no site?
+                   @if (@ViewBag.MSG != null)
+                    {
+                        <h3 style="color:red">@ViewBag.MSG </h3>
+                    }
+                @* <p>Novo no site?
                     <a asp-controller='Usuarios' asp-action='Create'>Registre-se</a>
-                </p>
+                </p> *@
         </div>
 
     </div>

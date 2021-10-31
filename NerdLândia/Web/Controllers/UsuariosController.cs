@@ -18,12 +18,12 @@ namespace Web.Controllers
     public class UsuariosController : Controller
     {
         private readonly IUsuarioService _UsuarioService;
-        private readonly IWebHostEnvironment webHostEnvironment;
+        private readonly IListaUsuarioService _listaUsuarioService;
 
-        public UsuariosController(IUsuarioService UsuarioService, IWebHostEnvironment hostEnvironment)
+        public UsuariosController(IUsuarioService UsuarioService, IListaUsuarioService listausuario)
         {
             _UsuarioService = UsuarioService;
-            webHostEnvironment = hostEnvironment;
+            _listaUsuarioService = listausuario;
         }
         public async Task<IActionResult> Index()
         {
@@ -37,7 +37,7 @@ namespace Web.Controllers
             switch (ModalName)
             {
                 case "new":
-                  ViewBag.Details = false;
+                    ViewBag.Details = false;
                     return PartialView("Create");
 
                 case "Edit":
@@ -65,42 +65,44 @@ namespace Web.Controllers
         {
             if ((!this._UsuarioService.GetByFilter(o => o.Email.Trim()
             .Equals(usuario.Email.Trim(), StringComparison.CurrentCultureIgnoreCase) || o.Nome.Trim().Equals(usuario.Nome.Trim()
-            , StringComparison.OrdinalIgnoreCase)).Any() || usuario.Id>0))
+            , StringComparison.OrdinalIgnoreCase)).Any() || usuario.Id > 0))
             {
                 var file = picture.FirstOrDefault();
 
-                if(file!=null){
-                        string filePath = @"wwwroot/Fotos de Perfil/";
-                        string filename = Path.GetRandomFileName().Replace(".", "") + Path.GetExtension(file.FileName);
-                        if (!Directory.Exists(filePath))
-                        {
-                            Directory.CreateDirectory(filePath);
-                        }
+                if (file != null)
+                {
+                    string filePath = @"wwwroot/Fotos de Perfil/";
+                    string filename = Path.GetRandomFileName().Replace(".", "") + Path.GetExtension(file.FileName);
+                    if (!Directory.Exists(filePath))
+                    {
+                        Directory.CreateDirectory(filePath);
+                    }
 
-                        using (var stream = System.IO.File.Create(Path.Combine(filePath, filename)))
-                        {
-                            await file.CopyToAsync(stream);
-                            usuario.Foto = Path.Combine(filePath, filename);
+                    using (var stream = System.IO.File.Create(Path.Combine(filePath, filename)))
+                    {
+                        await file.CopyToAsync(stream);
+                        usuario.Foto = Path.Combine(filePath, filename);
 
-                            LoadClaims(usuario);
-                        }
+                        LoadClaims(usuario);
+                    }
                 }
-                if(usuario.Id == 0)
-                        usuario.Senha = BCrypt.Net.BCrypt.HashPassword(usuario.Senha);
-                else{
-                    
+                if (usuario.Id == 0)
+                    usuario.Senha = BCrypt.Net.BCrypt.HashPassword(usuario.Senha);
+                else
+                {
+
                     var user = await this._UsuarioService.GetById(usuario.Id);
 
                     bool isSenhaOk = false;
 
-                            try
+                    try
                     {
                         isSenhaOk = BCrypt.Net.BCrypt.Verify(usuario.Senha, user.Senha);
                     }
                     catch { }
 
-                    if(!isSenhaOk)
-                           return Json(new { success = false, message = "Senha Invalida!" });
+                    if (!isSenhaOk)
+                        return Json(new { success = false, message = "Senha Invalida!" });
                     else
                         usuario.Senha = user.Senha;
 
@@ -205,6 +207,8 @@ namespace Web.Controllers
         {
             var item = await this._UsuarioService.GetById(id);
             System.IO.File.Delete(item.Foto);
+
+            await this._listaUsuarioService.DeleteRange(this._listaUsuarioService.GetByFilter(o => o.UsuarioId == id).ToList());
 
             bool success = await this._UsuarioService.Delete(id);
 

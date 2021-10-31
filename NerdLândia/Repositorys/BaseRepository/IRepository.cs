@@ -14,5 +14,7 @@ namespace Repositorys
         Task<bool> Save(T entity);
 
         Task<bool> Delete(int id);
+
+        Task<bool>DeleteRange(List<T> items);
     }
 }
