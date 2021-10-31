@@ -144,6 +144,8 @@
                                     <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
                                 </fieldset>
                             </div>
+                            <label for="Favorito">Adicionar como favorito</label>
+                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control",@disabled="true"}))
                         }
                         else
                         {
@@ -157,6 +159,8 @@
                                     <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
                                 </fieldset>
                             </div>
+                            <label for="Favorito">Adicionar como favorito</label>
+                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control"}))
                         }
 
 

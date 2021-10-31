@@ -32,6 +32,9 @@ namespace DataAccess.Migrations
                     b.Property<DateTime>("DateCreate")
                         .HasColumnType("datetime(6)");
 
+                    b.Property<bool>("Favorito")
+                        .HasColumnType("tinyint(1)");
+
                     b.Property<bool>("IsGame")
                         .HasColumnType("tinyint(1)");
 
