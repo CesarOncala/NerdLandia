@@ -14,9 +14,12 @@ namespace Repositorys
     {
         public ListaUsuarioRepository(ApplicationDBContext context) : base(context) { }
 
-        public int UserId {get; set;}
+        public IEnumerable<ListaUsuario> Favoritos()
+        {
+           return this.GetByFilter(o=>o.Favorito);
+        }
 
-        public object Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
+        public object Lista(int? FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
 
             Func<ListaUsuario, bool> filter = o =>
