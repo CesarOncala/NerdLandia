@@ -1,8 +1,10 @@
 ﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Models;
@@ -10,30 +12,41 @@ using Repositorys;
 
 namespace Web.Controllers
 {
+    [Authorize(Roles = "Admin,User")]
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
         private readonly IIGDBService _igbdService;
         private readonly ITMDBService _ITMDbService;
-        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService ,  IIGDBService IGDBService)
+
+        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService, IIGDBService IGDBService)
         {
             // Teste
+            _ITMDbService = ITMDbService;
             _igbdService = IGDBService;
             _logger = logger;
-            _ITMDbService = ITMDbService;
         }
 
         public IActionResult Index()
-        {       
-           return View();
+        {
+           return RedirectToAction("Inicio", "ListaDashboard");
         }
 
-        public IActionResult Search(string search){
-            
-          
-            ViewBag.IGBD =   _igbdService.VisualizationSearch(search);
+        [AllowAnonymous]
+        public async Task<IActionResult> Search(string search)
+        {
 
-            return View("Suporte");
+            var games = await _ITMDbService.Search(search);
+            var diversos = await _igbdService.VisualizationSearch(search);
+
+            ArrayList items = new ArrayList();
+
+            items.AddRange(games.results);
+            items.AddRange(diversos);
+
+            ViewBag.items = items;
+
+            return View();
         }
 
         public IActionResult Suporte()

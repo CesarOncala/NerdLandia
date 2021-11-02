@@ -1,0 +1,76 @@
+﻿@using Enums
+
+        <section class="modals">
+            <div class="modal fade">
+                <div class="modal-dialog">
+                    <div class="modal-content" editModal>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container-fluid bg-dark p-4 my-2  border">
+            <h3 class="text-white">Filtros</h3>
+            <div class="row filtros">
+                <div class="col-sm-4">
+                    <label for="FiltrarGenero">Genêro</label>
+                    @(Html.DropDownList("FiltrarGenero", (List<SelectListItem>) ViewBag.Generos, new  { @class= "form-control filtros"}))
+                </div>
+                <div class="col-sm-4">
+                    <label for="mostrarpor">Mostrar Por</label>
+                    <select id="mostrarpor" class="form-control filtros">
+                        <option value="All">Mostrar Todos</option>
+                        <option value="Games">Jogos</option>
+                        <option value="TV">Filmes/Séries/Animes</option>
+                    </select>
+                </div>
+                <div class="col-sm-4">
+                    <label for="status">Status</label>
+                    @(Html.DropDownList("status", Html.GetEnumSelectList<Enums.Status>(), new { @class= "form-control filtros" }))
+                </div>
+            </div>
+            <div class="my-2" style="display: flex; justify-content: flex-end;">
+                <button clearFilters class="pull-right btn btn-warning">Limpar Filtros</button>
+            </div>
+        </div>
+
+        <div class="container-fluid p-5 my-5 border bg-dark">
+
+            <div class="table-responsive">
+                <table width="100%" class="table-striped table-bordered">
+                    <thead>
+                        <tr>
+                            <th> Capa </th>
+                            <th>Nome do Título</th>
+                            <th>Categoria </th>
+                            <th> Nota do Usuário </th>
+                            <th>Status</th>
+                            <th>Qtd Assistidos / Achievements</th>
+                            <th>Review do Usuário</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                </table>
+            </div>
+        </div>
+
+
+@section scripts{
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.5.2/bootbox.min.js"></script>
+    <script src="~/scriptsviews/ListaUsuario/index.js"></script>
+
+}
+
+<style>
+
+    table {
+        text-align: center !important;
+    }
+
+    .checked {
+        color: orange;
+    }
+    
+
+
+</style>
