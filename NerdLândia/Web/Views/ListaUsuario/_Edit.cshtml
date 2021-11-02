@@ -129,7 +129,7 @@
             </div>
 
             <div class="row">
-                <div class="col-sm-8">
+                <div class="col-sm-6">
                     <div class="form-group">
 
                         @if (ViewBag.Details)
@@ -144,8 +144,6 @@
                                     <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
                                 </fieldset>
                             </div>
-                            <label for="Favorito">Adicionar como favorito</label>
-                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control",@disabled="true"}))
                         }
                         else
                         {
@@ -159,12 +157,24 @@
                                     <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
                                 </fieldset>
                             </div>
-                            <label for="Favorito">Adicionar como favorito</label>
-                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control"}))
                         }
 
 
                     </div>
+                </div>
+                <div class="col-sm-6" style="    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;">
+                        @if (ViewBag.Details)
+                        {
+                              <label for="Favorito">Adicionar como favorito</label>
+                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control",@disabled="true"}))
+                        }
+                        else{
+                               <label for="Favorito">Adicionar como favorito</label>
+                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control"}))
+                        }
                 </div>
             </div>
 

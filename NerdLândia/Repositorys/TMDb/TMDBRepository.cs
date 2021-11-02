@@ -20,6 +20,16 @@ namespace Repositorys
             _listaUsuarioService = listaUsuarioService;
             _generosService = generos;
         }
+        
+          public async Task<List<TMDbData>> EmAlta()
+        {
+
+            var content = await _TMDb.GetAsync($"trending/all/day?{key}");
+            var contentResult = await content.Content.ReadAsStringAsync();
+            var results = JsonConvert.DeserializeObject<TMDb_API_Result>(contentResult);
+
+            return results.results;
+        }
 
         public async Task<TMDb_API_Result> Search(string search)
         {
@@ -76,7 +86,7 @@ namespace Repositorys
 
             return await _listaUsuarioService.Save(new ListaUsuario
             {
-                NomeDoConteudo = !string.IsNullOrWhiteSpace(elemnt.Infos.title) ? elemnt.Infos.title : elemnt.Infos.original_title,
+                NomeDoConteudo =  elemnt.Infos.title ?? elemnt.Infos.original_title,
                 urlCapa = $"https://image.tmdb.org/t/p/original/{elemnt.Infos.poster_path}",
                 Categoria = string.Join(", ", elemnt.Infos.genres?.Select(o => o.name)) ?? "",
                 AvaliacaoUsuario = 0,

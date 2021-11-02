@@ -3,9 +3,8 @@
   ViewData["Title"] = "ListaDashboard";
 }
 
-<div class="content-wrapper" div style='text-align:center'>
   <div class="content">
-    <div class="container my-3 p-2  bg-dark  border">
+    <div class="container-fluid my-3 p-2  bg-dark  border">
 
       <html lang="pt-br">
 
@@ -22,9 +21,6 @@
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
           integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
 
-
-
-        <title>Carousel</title>
       </head>
 
       <body>
@@ -132,7 +128,7 @@
           </div>
         </div>
 
-        <div class="container marketing">
+        <div class="container-fluid marketing">
 
           <!-- START THE FEATURETTES -->
 
@@ -145,6 +141,7 @@
                   <th scope="col"></th>
                   <th scope="col">Nome</th>
                   <th scope="col">Gênero</th>
+                  <th scope="col">Tipo</th>
                 </tr>
               </thead>
               <tbody>
@@ -156,6 +153,7 @@
                       alt=""> </td>
                     <td>@(item.NomeDoConteudo)</td>
                     <td>@(item.Categoria.ToString())</td>
+                    <td>@(item.IsGame? "Game" : "Cinema")</td>
                   </tr>
                 }
               </tbody>
@@ -188,7 +186,6 @@
 
     </div>
   </div>
-</div>
 
 <script>
   document.querySelectorAll("[targetDetalhes]").
@@ -203,4 +200,22 @@
       })
 
     })
+document.addEventListener('keydown', function(e) {
+	var key = e.key || e.keyCode;
+	switch (key) {
+		case 'ArrowLeft': case 37:
+            document.querySelector("a[data-slide='prev']").click()
+			break;
+		case 'ArrowUp': case 38:
+		//	alert('up');
+			break;
+		case 'ArrowRight': case 39:
+            document.querySelector("a[data-slide='next']").click()
+			break;
+		case 'ArrowDown': case 40:
+			//alert('down');
+			break;
+	}
+});
+
 </script>

@@ -16,10 +16,10 @@ namespace Repositorys
 
         public IEnumerable<ListaUsuario> Favoritos()
         {
-           return this.GetByFilter(o=>o.Favorito);
+           return this.GetByFilter(o=>o.Favorito && o.UsuarioId ==   GlobalFunctions.LoggedUserId  );
         }
 
-        public object Lista(int? FiltrarGenero = null, string MostrarPor = "", int Status = 0)
+        public object Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
         {
 
             Func<ListaUsuario, bool> filter = o =>
@@ -35,7 +35,7 @@ namespace Repositorys
                    (MostrarPor == "Games" && o.IsGame) ||
                    (MostrarPor == "TV" && !o.IsGame))
                    &&
-                   (Status == (int)o.Status || Status == 0) ) && GlobalFunctions.LoggedUserId == o.UsuarioId;
+                   (Status == (int)o.Status || Status == 0) && GlobalFunctions.LoggedUserId == o.UsuarioId ) ;
              };
 
 

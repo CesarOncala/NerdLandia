@@ -65,8 +65,12 @@ namespace Web.Controllers
         }
 
         [HttpPut]
-        public async Task<IActionResult> Editar(ListaUsuario item)
-            => Json(new { result = await this._ListaUsuarioService.Save(item) });
+        public async Task<IActionResult> Editar(ListaUsuario item){
+
+                item.UsuarioId = GlobalFunctions.LoggedUserId;
+
+           return Json(new { result = await this._ListaUsuarioService.Save(item) });
+        }
 
         [HttpDelete]
         public async Task<IActionResult> Deletar(int id) =>
