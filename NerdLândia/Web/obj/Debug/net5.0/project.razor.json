@@ -1,5 +1,5 @@
 {
-  "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Web.csproj",
+  "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Web.csproj",
   "Configuration": {
     "ConfigurationName": "MVC-3.0",
     "LanguageVersion": "5.0",
@@ -15619,108 +15619,108 @@
   "RootNamespace": "Web",
   "Documents": [
     {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Shared\\_SideBar.cshtml",
-      "TargetPath": "Views\\Shared\\_SideBar.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\_ViewImports.cshtml",
-      "TargetPath": "Views\\_ViewImports.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\ListaDashboard\\Inicio.cshtml",
-      "TargetPath": "Views\\ListaDashboard\\Inicio.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Usuarios\\Create.cshtml",
-      "TargetPath": "Views\\Usuarios\\Create.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Home\\Index.cshtml",
-      "TargetPath": "Views\\Home\\Index.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Comunidade\\Comunity.cshtml",
-      "TargetPath": "Views\\Comunidade\\Comunity.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Usuarios\\Index.cshtml",
-      "TargetPath": "Views\\Usuarios\\Index.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\_ViewStart.cshtml",
-      "TargetPath": "Views\\_ViewStart.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\ListaUsuario\\_Edit.cshtml",
-      "TargetPath": "Views\\ListaUsuario\\_Edit.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Shared\\_Layout.cshtml",
-      "TargetPath": "Views\\Shared\\_Layout.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Shared\\_Footer.cshtml",
-      "TargetPath": "Views\\Shared\\_Footer.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Shared\\Error.cshtml",
-      "TargetPath": "Views\\Shared\\Error.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Home\\Search.cshtml",
-      "TargetPath": "Views\\Home\\Search.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-      "TargetPath": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Home\\Suporte.cshtml",
-      "TargetPath": "Views\\Home\\Suporte.cshtml",
-      "FileKind": "mvc"
-    },
-    {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\ListaUsuario\\Index.cshtml",
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\ListaUsuario\\Index.cshtml",
       "TargetPath": "Views\\ListaUsuario\\Index.cshtml",
       "FileKind": "mvc"
     },
     {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Detalhes\\Index.cshtml",
-      "TargetPath": "Views\\Detalhes\\Index.cshtml",
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\ListaUsuario\\_Edit.cshtml",
+      "TargetPath": "Views\\ListaUsuario\\_Edit.cshtml",
       "FileKind": "mvc"
     },
     {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Usuarios\\login.cshtml",
-      "TargetPath": "Views\\Usuarios\\login.cshtml",
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\ListaDashboard\\Inicio.cshtml",
+      "TargetPath": "Views\\ListaDashboard\\Inicio.cshtml",
       "FileKind": "mvc"
     },
     {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Usuarios\\AccessDenied.cshtml",
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Shared\\Error.cshtml",
+      "TargetPath": "Views\\Shared\\Error.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Home\\Suporte.cshtml",
+      "TargetPath": "Views\\Home\\Suporte.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Shared\\_Layout.cshtml",
+      "TargetPath": "Views\\Shared\\_Layout.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Usuarios\\Create.cshtml",
+      "TargetPath": "Views\\Usuarios\\Create.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Usuarios\\AccessDenied.cshtml",
       "TargetPath": "Views\\Usuarios\\AccessDenied.cshtml",
       "FileKind": "mvc"
     },
     {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Detalhes\\TMDb.cshtml",
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Usuarios\\login.cshtml",
+      "TargetPath": "Views\\Usuarios\\login.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\_ViewStart.cshtml",
+      "TargetPath": "Views\\_ViewStart.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Detalhes\\TMDb.cshtml",
       "TargetPath": "Views\\Detalhes\\TMDb.cshtml",
       "FileKind": "mvc"
     },
     {
-      "FilePath": "c:\\Users\\rick\\Downloads\\pco-si-2021-2-tec-web-nerdland\\NerdLândia\\Web\\Views\\Shared\\_NavBar.cshtml",
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Detalhes\\Index.cshtml",
+      "TargetPath": "Views\\Detalhes\\Index.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+      "TargetPath": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Shared\\_SideBar.cshtml",
+      "TargetPath": "Views\\Shared\\_SideBar.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\_ViewImports.cshtml",
+      "TargetPath": "Views\\_ViewImports.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Usuarios\\Index.cshtml",
+      "TargetPath": "Views\\Usuarios\\Index.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Home\\Search.cshtml",
+      "TargetPath": "Views\\Home\\Search.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Comunidade\\Comunity.cshtml",
+      "TargetPath": "Views\\Comunidade\\Comunity.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Shared\\_NavBar.cshtml",
       "TargetPath": "Views\\Shared\\_NavBar.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Home\\Index.cshtml",
+      "TargetPath": "Views\\Home\\Index.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "c:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\NerdLândia\\Web\\Views\\Shared\\_Footer.cshtml",
+      "TargetPath": "Views\\Shared\\_Footer.cshtml",
       "FileKind": "mvc"
     }
   ],
