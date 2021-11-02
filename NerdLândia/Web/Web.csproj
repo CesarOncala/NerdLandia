@@ -3,12 +3,68 @@
     <TargetFramework>net5.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.10"/>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.10"/>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.10" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.1.0" />
+    <PackageReference Include="BCrypt.Net" Version="0.1.0"/>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Models\Models.csproj"/>
-    <ProjectReference Include="..\Enums\Enums.csproj"/> 
+    <ProjectReference Include="..\Enums\Enums.csproj"/>
     <ProjectReference Include="..\Repositorys\Repositorys.csproj"/>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Views\Home\Index.generated.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Index.cshtml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\Home\Suporte.generated.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Suporte.cshtml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\Shared\_Footer.generated.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>_Footer.cshtml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\Shared\_NavBar.generated.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>_NavBar.cshtml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="Views\Home\Index.cshtml">
+      <Generator>RazorGenerator</Generator>
+      <LastGenOutput>Index.generated.cs</LastGenOutput>
+    </Content>
+    <Content Update="Views\Home\Search.cshtml">
+      <Generator/>
+    </Content>
+    <Content Update="Views\Home\Suporte.cshtml">
+      <Generator>RazorGenerator</Generator>
+      <LastGenOutput>Suporte.generated.cs</LastGenOutput>
+    </Content>
+    <Content Update="Views\ListaUsuario\Index.cshtml">
+      <Generator/>
+    </Content>
+    <Content Update="Views\Shared\_Footer.cshtml">
+      <Generator>RazorGenerator</Generator>
+      <LastGenOutput>_Footer.generated.cs</LastGenOutput>
+    </Content>
+    <Content Update="Views\Shared\_Layout.cshtml">
+      <Generator/>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Content>
+    <Content Update="Views\Shared\_NavBar.cshtml">
+      <Generator>RazorGenerator</Generator>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <LastGenOutput>_NavBar.generated.cs</LastGenOutput>
+    </Content>
+    <Content Update="Views\Shared\_SideBar.cshtml">
+      <Generator/>
+    </Content>
   </ItemGroup>
 </Project>

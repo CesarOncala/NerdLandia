@@ -21,10 +21,18 @@ namespace Repositorys.BaseRepository
         {
 
         }
-        public IEnumerable<T> GetByFilter(Func<T, bool> filter, string [] Includes = null) {
-            
+
+        public async Task<bool> SaveRange(List<T> arrayEntity)
+        {
+            await this._context.Set<T>().AddRangeAsync(arrayEntity);
+            return await this._context.SaveChangesAsync() > 0;
+        }
+
+        public IEnumerable<T> GetByFilter(Func<T, bool> filter, string[] Includes = null)
+        {
+
             var result = this.getIncludes(Includes);
-              return  result.Where(filter); 
+            return result.Where(filter);
         }
 
         public async Task<T> GetById(int Id, string[] Includes = null)
@@ -83,5 +91,22 @@ namespace Repositorys.BaseRepository
                 return false;
             }
         }
+
+        public async Task<bool> DeleteRange(List<T> items)
+        {
+            try
+            {
+                this._context.Set<T>().RemoveRange(items);
+                this._context.SaveChangesAsync();
+                return true;
+            }
+            catch (System.Exception)
+            {
+
+                return false;
+            }
+
+        }
+
     }
 }

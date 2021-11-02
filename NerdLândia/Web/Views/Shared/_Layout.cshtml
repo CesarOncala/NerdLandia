@@ -1,36 +1,64 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - NerdLand</title>
 
-   
-     <!-- Google Font: Source Sans Pro -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="~/adminlte3/plugins/fontawesome-free/css/all.min.css">
-  <!-- Theme style -->
-  <link rel="stylesheet" href="~/adminlte3/dist/css/adminlte.min.css">
 
-     @RenderSection("Styles", required: false)
+    <!-- Google Font: Source Sans Pro -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="~/adminlte3/plugins/fontawesome-free/css/all.min.css">
+    <!-- Theme style -->
+    <link rel="stylesheet" href="~/adminlte3/dist/css/adminlte.min.css">
+    <link href="~/css/select2.min.css" rel="stylesheet" />
+    <link href="~/css/toastr.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="~/lib/DataTables/datatables.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    @* <link href="~/css/cadastro.css" rel="stylesheet" />
+    <link href="~/css/login.css" rel="stylesheet" /> *@
+    @RenderSection("Styles", required: false)
 </head>
+
 <body>
 
-    <partial name="_NavBar"/>
-    <partial name="_SideBar"/>
+    <div class="wrapper">
 
-    @RenderBody()
-    <partial name="_Footer"/>
 
-<!-- REQUIRED SCRIPTS -->
+        <partial name="_NavBar" />
+        <partial name="_SideBar" />
+        <div class="content-wrapper">
+            <div class="content">
+                @RenderBody()
+            </div>
+        </div>
+        <partial name="_Footer" />
+    </div>
 
-<!-- jQuery -->
-<script src="~/adminlte3/plugins/jquery/jquery.min.js"></script>
-<!-- Bootstrap 4 -->
-<script src="~/adminlte3/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
-<!-- AdminLTE App -->
-<script src="~/adminlte3/dist/js/adminlte.min.js"></script>
-    @RenderSection("Scripts", required: false)
+
+    <!-- REQUIRED SCRIPTS -->
+    <!-- jQuery -->
+    <script src="~/adminlte3/plugins/jquery/jquery.min.js"></script>
+    <!-- Bootstrap 4 -->
+    <script src="~/adminlte3/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- AdminLTE App -->
+    <script src="~/adminlte3/dist/js/adminlte.min.js"></script>
+    <script src="~/scriptsviews/global.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <script src="~/js/signalr/dist/browser/signalr.min.js"></script>
+    <script src="~/js/site.js"></script>
+    <script src="~/lib/Toastr/toastr.js"></script>
+    <script type="text/javascript" src="~/lib/DataTables/datatables.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.5.2/bootbox.min.js"></script>
+    <script src="~/lib/select2/select2.min.js"></script>
+
+   @await RenderSectionAsync("Scripts", required: false)
+    @* @RenderSection("Scripts", required: false) *@
 </body>
+
 </html>

@@ -1,24 +1,58 @@
 <!-- Content Wrapper. Contains page content -->
-@model Models.IGDBVisualization
+@model Models.TMDbData
 
-<div class="content-wrapper">
-    <div class="content-header">
-        <div class="container-fluid">
-        
-      
 
+    <div class="content" style=" overflow: scroll; max-height: 53rem;">
+        <div class="container-fluid p-5 my-5 bg-dark  border">
+            <div class="row">
+                @foreach (var item in ViewBag.items)
+                {
+                    if (!(item is TMDbData))
+                    {
+                        <div class="col-sm-2">
+                                <div class="card" style="max-height:40rem; min-height:40rem" >
+                            <a targetDetalhes href='#' data-type="game" id="@(item.id)">
+                                    <img class="card-img-top  img-fluid rounded" src='https://images.igdb.com/igdb/image/upload/t_cover_big@(item.cover?.url.Substring(item.cover?.url.LastIndexOf("/") ?? 0))' alt="Card image">
+                            </a>
+                                    <div class="card-body">
+                                        <h4 class="card-title" style="color:black"><strong>@item?.name</strong></h4>
+                                        <p class="card-text" style="color: black;overflow-y: scroll; max-height: 11rem">@(item?.summary)</p>
+                                        <i class="fa fa-gamepad" style="color:black" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="col-sm-2">
+                                <div class="card"  style="max-height:40rem; min-height:40rem">
+                            <a targetDetalhes href="#" data-type="@item.media_type" id="@item.id">
+                                    <img width="270" height="376" class="card-img-top img-fluid rounded" src="https://image.tmdb.org/t/p/w500/@(item.poster_path)" alt="Card image">
+                            </a>
+                                    <div class="card-body">
+                                        <h4 class="card-title" style="color:black"><strong>@item?.title </strong></h4>
+                                        <p class="card-text" style="color: black; overflow-y: scroll; max-height: 11rem">@(item?.overview) </p>
+                                        <i class="fa fa-film" aria-hidden="true" style="color:black"></i>
+                                    </div>
+                                </div>
+                        </div>
+                    }
+                }
+            </div>
         </div>
     </div>
 
-    <div class="content">
+<script>
+    document.querySelectorAll("[targetDetalhes]").
+    forEach(o=>{
+            o.addEventListener('click',(e)=>{
 
-        @{
-            foreach(IGDBVisualization item in ViewBag.IGBD){
-                <h1>@item.name</h1>
-                <h5>@item.id</h5>
-                <img alt="Sem Capa" src='https://images.igdb.com/igdb/image/upload/t_cover_big@(item.cover?.url.Substring(item.cover?.url.LastIndexOf("/") ?? 0))' />
-            }
-        }
+                let id = e.target.parentElement.getAttribute("id");
+                let type = e.target.parentElement.getAttribute("data-type")
 
-    </div>
-</div>
+                window.open(window.location.origin+`/detalhes?id=${id}&type=${type}`,"_self");
+
+            })
+
+    })
+</script>

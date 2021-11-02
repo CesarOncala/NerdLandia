@@ -1,0 +1,252 @@
+﻿@model Models.ListaUsuario
+@using Enums
+
+<div class="content">
+    <!-- Modal Header -->
+    <div class="modal-header">
+        <h4 class="modal-title">Editar Item</h4>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+
+    <!-- Modal body -->
+    <div class="modal-body">
+
+        <form id="FormEdit">
+            @Html.HiddenFor(o => o.Id)
+            @Html.HiddenFor(o => o.urlCapa)
+            @Html.HiddenFor(o => o.IsGame)
+
+            <div class="row">
+                <div class="col-sm-8">
+                    <div class="form-group">
+                        @Html.LabelFor(o => o.NomeDoConteudo)
+
+                        @if (ViewBag.Details)
+                        {
+                            @Html.TextBoxFor(o => o.NomeDoConteudo, htmlAttributes: new { @class = "form-control", @disabled = true });
+                        }
+                        else
+                        {
+                            @Html.TextBoxFor(o => o.NomeDoConteudo, htmlAttributes: new { @class = "form-control", });
+                        }
+
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="form-group">
+                        @Html.LabelFor(o => o.Categoria)
+                        @if (ViewBag.Details)
+                        {
+                            @Html.TextBoxFor(o => o.Categoria, htmlAttributes: new { @class = "form-control", @disabled = true })
+                        }
+                        else
+                        {
+                            @Html.TextBoxFor(o => o.Categoria, htmlAttributes: new { @class = "form-control" })
+                        }
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.LabelFor(o => o.Review)
+
+                        @if (ViewBag.Details)
+                        {
+
+                            @Html.TextAreaFor(o => o.Review, htmlAttributes: new { @class = "form-control", @disabled = true })
+                        }
+                        else
+                        {
+                            @Html.TextAreaFor(o => o.Review, htmlAttributes: new { @class = "form-control" })
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-sm-8">
+                    <div class="form-group">
+                        @Html.LabelFor(o => o.Status)
+                        @if (ViewBag.Details)
+                        {
+
+                            @Html.DropDownListFor(o => o.Status, Html.GetEnumSelectList<Status>(), "", new { @class = "form-control", @disabled = true })
+                        }
+                        else
+                        {
+
+                            @Html.DropDownListFor(o => o.Status, Html.GetEnumSelectList<Status>(), "", new { @class = "form-control" })
+                        }
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-sm-8">
+                    <div class="form-group">
+
+                        @if (Model.IsGame)
+                        {
+                            @if (ViewBag.Details)
+                            {
+                                <label for='QtdAssistida'> Conquistas Desbloqueadas </label>
+                                @Html.TextBoxFor(o => o.QtdAssistida, htmlAttributes: new { @type = "number", @class = "form-control", @disabled = true })
+
+                            }
+                            else
+                            {
+                                <label for='QtdAssistida'> Conquistas Desbloqueadas </label>
+                                @Html.TextBoxFor(o => o.QtdAssistida, htmlAttributes: new { @type = "number", @class = "form-control" })
+                            }
+
+
+                        }
+                        else
+                        {
+
+                            @if (ViewBag.Details)
+                            {
+                                <label for="QtdAssistida">Quantidade Assistida</label>
+                                @Html.TextBoxFor(o => o.QtdAssistida, htmlAttributes: new { @type = "number", @class = "form-control", @disabled = true })
+
+                            }
+                            else
+                            {
+                                <label for="QtdAssistida">Quantidade Assistida</label>
+                                @Html.TextBoxFor(o => o.QtdAssistida, htmlAttributes: new { @type = "number", @class = "form-control" })
+                            }
+
+                        }
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="form-group">
+
+                        @if (ViewBag.Details)
+                        {
+                            <div style="display: flex; flex-direction: column; align-items: center;">
+                                <label for="stars">Nota do Usuário</label>
+                                <fieldset disabled id="stars" class="rating">
+                                    <input type="radio" id="star5" @(Model.AvaliacaoUsuario == 5 ? "checked" : "") name="AvaliacaoUsuario" value="5" /><label for="star5" title="Top da Balada!">5 stars</label>
+                                    <input type="radio" id="star4" @(Model.AvaliacaoUsuario == 4 ? "checked" : "") name="AvaliacaoUsuario" value="4" /><label for="star4" title="Deu Pra Divertir !">4 stars</label>
+                                    <input type="radio" id="star3" @(Model.AvaliacaoUsuario == 3 ? "checked" : "") name="AvaliacaoUsuario" value="3" /><label for="star3" title="Nhe"> stars</label>
+                                    <input type="radio" id="star2" @(Model.AvaliacaoUsuario == 2 ? "checked" : "") name="AvaliacaoUsuario" value="2" /><label for="star2" title="Merda">2 stars</label>
+                                    <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
+                                </fieldset>
+                            </div>
+                        }
+                        else
+                        {
+                            <div style="display: flex; flex-direction: column; align-items: center;">
+                                <label for="stars">Nota do Usuário</label>
+                                <fieldset id="stars" class="rating">
+                                    <input type="radio" id="star5" @(Model.AvaliacaoUsuario == 5 ? "checked" : "") name="AvaliacaoUsuario" value="5" /><label for="star5" title="Top da Balada!">5 stars</label>
+                                    <input type="radio" id="star4" @(Model.AvaliacaoUsuario == 4 ? "checked" : "") name="AvaliacaoUsuario" value="4" /><label for="star4" title="Deu Pra Divertir !">4 stars</label>
+                                    <input type="radio" id="star3" @(Model.AvaliacaoUsuario == 3 ? "checked" : "") name="AvaliacaoUsuario" value="3" /><label for="star3" title="Nhe"> stars</label>
+                                    <input type="radio" id="star2" @(Model.AvaliacaoUsuario == 2 ? "checked" : "") name="AvaliacaoUsuario" value="2" /><label for="star2" title="Merda">2 stars</label>
+                                    <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
+                                </fieldset>
+                            </div>
+                        }
+
+
+                    </div>
+                </div>
+                <div class="col-sm-6" style="    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;">
+                        @if (ViewBag.Details)
+                        {
+                              <label for="Favorito">Adicionar como favorito</label>
+                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control",@disabled="true"}))
+                        }
+                        else{
+                               <label for="Favorito">Adicionar como favorito</label>
+                            @(Html.CheckBoxFor(o=>o.Favorito,new{@class="form-control"}))
+                        }
+                </div>
+            </div>
+
+        </form>
+
+
+    </div>
+
+    <!-- Modal footer -->
+    <div class="modal-footer">
+        <button type="button" saveEdit data-dismiss="modal" class="btn btn-success">Salvar</button>
+        <button type="button" class="btn btn-danger" data-dismiss="modal">Fechar</button>
+    </div>
+</div>
+
+
+
+
+<style>
+    .rating {
+        float: left;
+    }
+
+        /* :not(:checked) is a filter, so that browsers that don’t support :checked don’t
+    follow these rules. Every browser that supports :checked also supports :not(), so
+    it doesn’t make the test unnecessarily selective */
+        .rating:not(:checked) > input {
+            position: absolute;
+            top: -9999px;
+            clip: rect(0,0,0,0);
+        }
+
+        .rating:not(:checked) > label {
+            float: right;
+            width: 1em;
+            padding: 0 .1em;
+            overflow: hidden;
+            white-space: nowrap;
+            cursor: pointer;
+            font-size: 200%;
+            line-height: 1.2;
+            color: #ddd;
+            text-shadow: 1px 1px #bbb, 2px 2px #666, .1em .1em .2em rgba(0,0,0,.5);
+        }
+
+            .rating:not(:checked) > label:before {
+                content: '★ ';
+            }
+
+        .rating > input:checked ~ label {
+            color: #f70;
+            text-shadow: 1px 1px #c60, 2px 2px #940, .1em .1em .2em rgba(0,0,0,.5);
+        }
+
+        .rating:not(:checked) > label:hover,
+        .rating:not(:checked) > label:hover ~ label {
+            color: gold;
+            text-shadow: 1px 1px goldenrod, 2px 2px #B57340, .1em .1em .2em rgba(0,0,0,.5);
+        }
+
+        .rating > input:checked + label:hover,
+        .rating > input:checked + label:hover ~ label,
+        .rating > input:checked ~ label:hover,
+        .rating > input:checked ~ label:hover ~ label,
+        .rating > label:hover ~ input:checked ~ label {
+            color: #ea0;
+            text-shadow: 1px 1px goldenrod, 2px 2px #B57340, .1em .1em .2em rgba(0,0,0,.5);
+        }
+
+        .rating > label:active {
+            position: relative;
+            top: 2px;
+            left: 2px;
+        }
+</style>
