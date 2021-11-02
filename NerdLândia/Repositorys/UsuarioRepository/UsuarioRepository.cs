@@ -18,16 +18,15 @@ namespace Repositorys
 
         public object Amigos()
         {
-            return this._amigosService.GetByFilter(o => o.UsuarioId == GlobalFunctions.LoggedUserId,
-              new string[] { "Amigo" }
-             ).ToList().Select(o => o.Usuario).Select(o => new object[] {
-
+            return this._amigosService.GetByFilter(o => o.UsuarioId > -1, new string [] { "Usuario" }
+             )
+             .Select(o => o.Usuario)
+             .Select(o => new object[] {
                        $@"<img src='{(o.Foto.Replace("wwwroot",""))}' class='img-circle elevation-2'
-                    style='margin-left: 70px; width: 70px;' alt=' User Image'/>",
+                    style='width: 110px; height:110px' alt=' User Image'/>",
                     o.Nome,
                     o.Email,
-                    o.Perfil,
-                    "<button> Visualizar </button>"
+                    $"<button userId='{o.Id}' DetalhesAmigo> Visualizar </button>"
              });
         }
 

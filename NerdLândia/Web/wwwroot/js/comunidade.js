@@ -24,15 +24,19 @@ $(".slider").owlCarousel({
   
 
   connection.on("ReceiveMessage", function (user, message) {
+
+
     var li = document.createElement("li");
-    /* var userP = document.querySelector(".info a small").textContent.split(' ')[0] + " " + document.querySelector(".info a small").textContent.split(' ')[1] || ""
+     var userP = document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[0] + " " 
+     + document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[2] || ""
+
       li.classList.add("list-group-item")
     if (user == (userP)) {
       li.classList.add("list-group-item-success")
     }
     else{
             li.classList.add("list-group-item-primary")
-    } */
+    } 
     console.log(li)
     document.getElementById("messagesList").appendChild(li);
     // We can assign user-supplied strings to an element's textContent because it
@@ -67,7 +71,7 @@ $(".slider").owlCarousel({
 
   function EnviarMensagem(){
     var message = document.getElementById("messageInput").value;
-    var user = 'Samuel' //document.querySelector(".info a small").textContent.split(' ')[0] + " " + document.querySelector(".info a small").textContent.split(' ')[1]
+    var user =  document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[0] + " " + document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[2] || ""
     
     connection.invoke("SendMessage", user, message)
       .catch(function (err) {
@@ -76,5 +80,18 @@ $(".slider").owlCarousel({
     document.querySelector("#messageInput").value = ""
   }
 
+  DataTable("#TableUsuario","Lista",null,null,
+  [
+    { targets: [0], width: 16 }
+],null,()=>{
 
-  DataTable("#TableUsuario","Lista")
+  document.querySelectorAll("[DetalhesAmigo]")
+  .forEach(btn=>{
+    btn.addEventListener('click',()=>{
+
+          alert("oi")
+
+    })
+
+  })
+})

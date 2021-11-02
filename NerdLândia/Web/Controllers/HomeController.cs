@@ -29,7 +29,7 @@ namespace Web.Controllers
 
         public IActionResult Index()
         {
-           return RedirectToAction("Inicio", "ListaDashboard");
+           return RedirectToAction("Index", "Comunidade");
         }
 
         [AllowAnonymous]

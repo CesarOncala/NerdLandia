@@ -25,7 +25,7 @@ namespace Web.Controllers
 
         public async Task<IActionResult> Inicio()
         {
-           return View();
+           return View(this._ListaUsuarioService.Favoritos());
         }        
     }
 }

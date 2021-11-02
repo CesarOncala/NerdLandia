@@ -24,20 +24,22 @@ namespace Web.Controllers
             this._usuarioService = usuarioS;
         }
 
-        public IActionResult Lista()
+          public IActionResult Lista()
         {
+
             return Json(new
             {
-                aaData = this._usuarioService.Amigos()
+                aaData =this._usuarioService.Amigos()
             });
         }
 
 
-        public async Task<IActionResult> Comunity()
+
+        public async Task<IActionResult> Index()
         {
             var FilmesEmAlta = await this._tmdbService.EmAlta();
 
-            return View(FilmesEmAlta);
+            return View("Comunity",FilmesEmAlta);
         }
 
     }
