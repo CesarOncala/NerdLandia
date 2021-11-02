@@ -1,11 +1,10 @@
-* {
-    margin:0;
-    padding:0;
-    font-family:Arial, Helvetica, sans-serif;
-}
 
-body {
-    background-color: silver;  
+.content-wrapper{
+    background-image: url(https://i.imgur.com/eNq9dWW.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
 }
 
 .container {
@@ -19,12 +18,23 @@ body {
     background-color: #ffffff;
     padding: 25px;
     border-radius: 2%;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-h1{
+.logo {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.classedoh1{
     text-align: center;
     margin-bottom: 15px;
-    color:darkslategrey
+    color:darkslategrey;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
 .label-float input{
@@ -70,10 +80,10 @@ h1{
     color:darkslategrey;
 }
 
-button{
+.classedobutton{
     background-color: transparent;
-    border-color: darkslategrey;
-    color: darkslategrey;
+    border-color: purple;
+    color: purple;
     padding: 5px;
     font-weight: bold;
     font-size: 10pt;
@@ -84,8 +94,8 @@ button{
     transition: all .4s ease-out;
 }
 
-button:hover{
-    background-color: darkslategrey;
+.classedobutton:hover{
+    background-color: purple;
     color: #ffffff;
 }
 
@@ -94,25 +104,28 @@ button:hover{
     justify-content: center;
 }
 
-hr{
+.classedohr{
     margin-top: 10%;
     margin-bottom: 10%;
     width: 60%;
 }
 
-p{
+.classedop{
     color: darkslategrey;
     font-size: 14pt;
     text-align: center;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-a{
+.classedoa{
     color: rgb(63, 104, 104);
     font-weight: bold;
     text-decoration: none;
     transition: all .4s ease-out;
 }
 
-a:hover{
+.classedoa:hover{
     color: darkslategrey;
 }
