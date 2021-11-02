@@ -2,7 +2,7 @@
 <aside class="main-sidebar sidebar-dark-primary elevation-4">
     <!-- Brand Logo -->
     <a asp-action="index" asp-controller="home" class="brand-link">
-        <img src="https://i.imgur.com/8l4LCAk.png" alt="Nerdlandia Logo" class="brand-image img-circle elevation-3"
+        <img src="https://opengameart.org/sites/default/files/heart%20pixel%20art%20254x254.png" alt="Nerdlandia Logo" class="brand-image img-circle elevation-3"
             style="opacity: .8">
         <span class="brand-text font-weight-light">NerdLândia</span>
     </a>
@@ -22,8 +22,8 @@
                             <small style="margin-left: 20px; color: white;display: flex;
     flex-direction: column;
     justify-content: center;    align-items: center;">
-                               <span> @User.Identity.Name</span>
-                               <span>(@User.Claims.ElementAt(2).Value) </span>
+                                <span> @User.Identity.Name</span>
+                                <span>(@User.Claims.ElementAt(2).Value) </span>
                             </small>
                         </a>
                     </div>
@@ -35,40 +35,49 @@
             <nav class="mt-2">
                 <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
                     <!-- Add icons to the links using the .nav-icon class
-                           with font-awesome or any other icon font library -->
-                <li class="nav-item menu-open">
+                               with font-awesome or any other icon font library -->
+                @* <li class="nav-item menu-open">
 
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="ListaUsuario" asp-action="Index" class="nav-link active">
-                                <i class="far fa-circle nav-icon"></i>
-                                <p>Lista</p>
-                            </a>
-                        </li>
-                    </ul>
-                        <li class="nav-item">
-                            <a class="nav-link active" asp-area="" asp-controller="ListaDashboard" asp-action="Inicio">
-                                <i class="far fa-circle nav-icon"></i>
-                                <p>Dashboard</p>
-                            </a>
-                        </li>
-                </li>
+                        <ul class="nav nav-treeview">
+
+                        </ul>
+
+                    </li> *@
+
                     <li class="nav-item">
-                        <a href="#" class="nav-link">
+                        <a style="font-weight: bold;
+    background: purple;" asp-controller="ListaUsuario" asp-action="Index" class="nav-link">
+                            <i class="far fa-circle nav-icon"></i>
+                            <p>Lista</p>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a style="font-weight: bold;
+    background: purple;" class="nav-link " asp-area="" asp-controller="ListaDashboard" asp-action="Inicio">
+                            <i class="far fa-circle nav-icon"></i>
+                            <p>Dashboard</p>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a style="font-weight: bold;
+    background: purple;" href="#" class="nav-link active">
                             <i class="far fa-circle nav-icon"></i>
                             <p>Relatorios</p>
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a href="#" class="nav-link">
+                        <a style="font-weight: bold;
+    background: purple;" href="#" class="nav-link active">
                             <i class="far fa-circle nav-icon"></i>
                             <p>Comunidade</p>
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Suporte">
+                        <a style="font-weight: bold;
+    background: purple;" class="nav-link active" asp-area="" asp-controller="Home" asp-action="Suporte">
                             <i class="far fa-circle nav-icon"></i>
                             <p>
                                 Suporte
@@ -77,7 +86,8 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" asp-area="" asp-controller="Usuarios" asp-action="Index">
+                        <a style="font-weight: bold;
+    background: purple;" class="nav-link active" asp-area="" asp-controller="Usuarios" asp-action="Index">
                             <i class="far fa-circle nav-icon"></i>
                             <p>
                                 Usuários
