@@ -12,24 +12,20 @@ using Repositorys;
 
 namespace Web.Controllers
 {
+   //[Authorize(Roles = "Admin,User")]
     public class ListaDashboardController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;
-        readonly ITMDBService _tmdbService;
 
-        public ListaDashboardController(IListaUsuarioService listaUsuarioService, ITMDBService tmdbService)
+
+        public ListaDashboardController(IListaUsuarioService listaUsuarioService)
         {
             _ListaUsuarioService = listaUsuarioService;
-            _tmdbService = tmdbService;
         }
 
         public async Task<IActionResult> Inicio()
         {
-             var FilmesEmAlta =  await this._tmdbService.EmAlta();
-
-             ViewBag.FilmesEmAlta = FilmesEmAlta;
-
-            return View(this._ListaUsuarioService.Favoritos());
+           return View();
         }        
     }
 }

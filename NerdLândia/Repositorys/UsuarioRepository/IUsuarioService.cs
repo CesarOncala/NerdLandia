@@ -5,6 +5,7 @@ namespace Repositorys
 {
     public interface IUsuarioService : IRepository<Usuario>
     {
-           Task<object> Lista();
+        Task<object> Lista();
+        object Amigos();
     }
 }

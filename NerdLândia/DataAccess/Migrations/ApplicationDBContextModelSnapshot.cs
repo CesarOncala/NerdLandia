@@ -17,6 +17,31 @@ namespace DataAccess.Migrations
                 .HasAnnotation("Relational:MaxIdentifierLength", 64)
                 .HasAnnotation("ProductVersion", "5.0.10");
 
+            modelBuilder.Entity("Models.Amigo", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<int>("AmigoId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("DateCreate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("LastUpdate")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("UsuarioId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("AmigoId");
+
+                    b.ToTable("Amigos");
+                });
+
             modelBuilder.Entity("Models.Generos", b =>
                 {
                     b.Property<int>("Id")
@@ -117,9 +142,37 @@ namespace DataAccess.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
+                    b.Property<int?>("UsuarioId")
+                        .HasColumnType("int");
+
                     b.HasKey("Id");
 
+                    b.HasIndex("UsuarioId");
+
                     b.ToTable("Usuarios");
+                });
+
+            modelBuilder.Entity("Models.Amigo", b =>
+                {
+                    b.HasOne("Models.Usuario", "Usuario")
+                        .WithMany()
+                        .HasForeignKey("AmigoId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Usuario");
+                });
+
+            modelBuilder.Entity("Models.Usuario", b =>
+                {
+                    b.HasOne("Models.Usuario", null)
+                        .WithMany("Amigos")
+                        .HasForeignKey("UsuarioId");
+                });
+
+            modelBuilder.Entity("Models.Usuario", b =>
+                {
+                    b.Navigation("Amigos");
                 });
 #pragma warning restore 612, 618
         }

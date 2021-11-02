@@ -24,7 +24,7 @@ namespace Repositorys
           public async Task<List<TMDbData>> EmAlta()
         {
 
-            var content = await _TMDb.GetAsync($"trending/all/day?{key}");
+            var content = await _TMDb.GetAsync($"trending/all/day?{key}&language=pt-BR");
             var contentResult = await content.Content.ReadAsStringAsync();
             var results = JsonConvert.DeserializeObject<TMDb_API_Result>(contentResult);
 

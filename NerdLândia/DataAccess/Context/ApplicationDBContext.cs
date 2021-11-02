@@ -9,6 +9,8 @@ namespace DataAccess.Context
 
         public DbSet<ListaUsuario> ListaUsuarios { get; set; }
         public DbSet<Generos> Generos { get; set; }
-        public DbSet<Usuario>  Usuarios { get; set; }
+        public DbSet<Usuario> Usuarios { get; set; }
+
+        public DbSet<Amigo> Amigos { get; set; }
     }
 }
