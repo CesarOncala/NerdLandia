@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "s8jO8O8cicWAQkH0MJ5x7IshwBZspvWR2PacVe+ur7RL/ZlVtWCJqt19lzs51bI6/0cj9z/rvQnZZy6dChexjA==",
+  "dgSpecHash": "dvXLCfKHEK42T2i+HssOMzNOMbSaj1Zcjvi3s7r7mT6oAAJwTyE9UttnSd3MOMonv0eTW/m1IzZyKkGdOL7xAw==",
   "success": true,
-  "projectFilePath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\DataAccess\\DataAccess.csproj",
+  "projectFilePath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\DataAccess\\DataAccess.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\samue\\.nuget\\packages\\humanizer.core\\2.8.26\\humanizer.core.2.8.26.nupkg.sha512",
     "C:\\Users\\samue\\.nuget\\packages\\microsoft.aspnetcore.http\\2.2.2\\microsoft.aspnetcore.http.2.2.2.nupkg.sha512",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nkH9w1FlGy4NEo+a4leqrGVr65Bl91YSrxtvDJyJOit2mtMJ5FoQc92Wu+41ecOVqukcHKB+/yKuIJjnmPcg0w==",
+  "dgSpecHash": "Jh186b9rcFrlSc0JSZh6ZfSVlVISrhoUKGfXPNP0mNi93v/A4tFEeerCdrhqllq4Dj8TgsWRywM5VboFvbg3Mg==",
   "success": true,
-  "projectFilePath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Repositorys\\Repositorys.csproj",
+  "projectFilePath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Repositorys\\Repositorys.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\samue\\.nuget\\packages\\humanizer.core\\2.8.26\\humanizer.core.2.8.26.nupkg.sha512",
     "C:\\Users\\samue\\.nuget\\packages\\microsoft.aspnetcore.authentication.abstractions\\2.2.0\\microsoft.aspnetcore.authentication.abstractions.2.2.0.nupkg.sha512",

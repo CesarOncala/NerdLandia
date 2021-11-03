@@ -2441,11 +2441,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Repositorys\\Repositorys.csproj",
+      "projectUniqueName": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Repositorys\\Repositorys.csproj",
       "projectName": "Repositorys",
-      "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Repositorys\\Repositorys.csproj",
+      "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Repositorys\\Repositorys.csproj",
       "packagesPath": "C:\\Users\\samue\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Repositorys\\obj\\",
+      "outputPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Repositorys\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\",
@@ -2467,14 +2467,14 @@
         "net5.0": {
           "targetAlias": "net5.0",
           "projectReferences": {
-            "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\DataAccess\\DataAccess.csproj": {
-              "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\DataAccess\\DataAccess.csproj"
+            "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\DataAccess\\DataAccess.csproj": {
+              "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\DataAccess\\DataAccess.csproj"
             },
-            "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Enums\\Enums.csproj": {
-              "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Enums\\Enums.csproj"
+            "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Enums\\Enums.csproj": {
+              "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Enums\\Enums.csproj"
             },
-            "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Models\\Models.csproj": {
-              "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\nerdlândia\\Models\\Models.csproj"
+            "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Models\\Models.csproj": {
+              "projectPath": "C:\\Users\\samue\\Desktop\\pco-si-2021-2-tec-web-nerdland-2\\Nerdlândia\\Models\\Models.csproj"
             }
           }
         }
