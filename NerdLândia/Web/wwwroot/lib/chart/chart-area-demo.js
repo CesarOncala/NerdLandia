@@ -51,34 +51,37 @@ var myLineChart = new Chart(ctx, {
     labels: labels,
     datasets: [{
       lineTension: 0.3,
-      backgroundColor: "rgba(78, 115, 223, 0.05)",
-      borderColor: "rgba(78, 115, 223, 1)",
+      backgroundColor: "rgba(78, 115, 223)",
+      borderColor: "rgba(78, 115, 223)",
       pointRadius: 3,
-      pointBackgroundColor: "rgba(78, 115, 223, 1)",
+      pointBackgroundColor: "rgba(78, 115, 223)",
       pointBorderColor: "rgba(78, 115, 223, 1)",
       pointHoverRadius: 3,
-      pointHoverBackgroundColor: "rgba(78, 115, 223, 1)",
-      pointHoverBorderColor: "rgba(78, 115, 223, 1)",
+      pointHoverBackgroundColor: "rgba(78, 115, 223)",
+      pointHoverBorderColor: "rgba(78, 115, 223)",
       pointHitRadius: 10,
       pointBorderWidth: 2,
       data: data,
       backgroundColor: [
-        'rgba(255, 99, 132, 0.2)',
-        'rgba(255, 159, 64, 0.2)',
-        'rgba(255, 205, 86, 0.2)',
-        'rgba(75, 192, 192, 0.2)',
-        'rgba(54, 162, 235, 0.2)',
-        'rgba(153, 102, 255, 0.2)',
-        'rgba(201, 203, 207, 0.2)',
-         'rgba(173,255, 47 , 0.2)',
-         'rgba(255,0,255,0.2)',
-         'rgba(255,105,180, 0.2)'
+        'rgba(255, 99, 132)',
+        'rgba(255, 159, 64)',
+        'rgba(255, 205, 86)',
+        'rgba(75, 192, 192)',
+        'rgba(54, 162, 235)',
+        'rgba(153, 102, 255)',
+        'rgba(201, 203, 207)',
+         'rgba(173,255, 47 )',
+         'rgba(255,0,255)',
+         'rgba(255,105,180)'
       ],
     }],
   },
   options: {
   
     scales: {
+      y: {
+        beginAtZero: true
+      },
      
       xAxes: [{
         time: {

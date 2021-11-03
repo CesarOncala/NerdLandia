@@ -80,7 +80,7 @@ namespace Repositorys
                 new ListaUsuario{
                         NomeDoConteudo = "StarWars VII",
                         Status = Status.Concluido,
-                        AvaliacaoUsuario = 1,
+                        AvaliacaoUsuario = 2,
                         DateCreate = DateTime.Now,
                         Categoria = "Suspense"
                   },
