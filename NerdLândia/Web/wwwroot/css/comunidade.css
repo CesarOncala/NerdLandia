@@ -1,5 +1,5 @@
 
-/*Slides Carousel Estilo*/
+/*Slides Carousel Estilo Início*/
 
 .carousel-indicators li {
     width: 10px;
@@ -13,7 +13,10 @@
   #carousel-indicadores1{
     margin-right: 20px;
   }
-  /*Chat Estilo*/
+  /*Slides Carousel Estilo Fim*/
+
+
+  /*Chat Estilo Início*/
   body {
     background: #f4f6f9;
     font-family: Arial, Helvetica, sans-serif;
@@ -25,7 +28,7 @@
   #edita_card{
     height: 270px;
   }
-  /* Button used to open the chat form - fixed at the bottom of the page */
+  
   .open-button {
     background-color: #555;
     color: white;
@@ -39,7 +42,7 @@
     width: 280px;
   }
   
-  /* The popup chat - hidden by default */
+  
   .chat-popup {
     display: none;
     position: fixed;
@@ -49,14 +52,14 @@
     z-index: 9;
   }
   
-  /* Add styles to the form container */
+  
   .form-container {
     width: 470px;
     padding: 10px;
     background-color: white;
   }
   
-  /* Full-width textarea */
+  
   .form-container textarea {
     width: 100%;
     padding: 15px;
@@ -68,13 +71,13 @@
     min-height: 60px;
   }
   
-  /* When the textarea gets focus, do something */
+  
   .form-container textarea:focus {
     background-color: #ddd;
     outline: none;
   }
   
-  /* Set a style for the submit/send button */
+  
   .form-container .btn {
     background-color: #04AA6D;
     color: white;
@@ -86,37 +89,33 @@
     opacity: 0.8;
   }
   
-  /* Add a red background color to the cancel button */
+  
   .form-container .cancel {
     background-color: red;
   }
   
-  /* Add some hover effects to buttons */
+  
   .form-container .btn:hover,
   .open-button:hover {
     opacity: 1;
   }
+  /*Chat Estilo Fim*/
   
-  
-  /*PARALAX*/
+  /*PARALAX Início*/
   .header-site{
       
-      margin-bottom: -16px;
+    margin-bottom: -16px;
     margin-top: -34px;
-    
-  
     
   }
   #edita_primeiro_texto_header{
    margin-bottom: 250px;
-  
-   
   }
   
   
   .content-site{
-      padding-top: 150px;
-      padding-bottom: 150px;
+    padding-top: 150px;
+    padding-bottom: 150px;
     background-color: white;
     box-shadow:1px 1px 5px black;
   }
@@ -133,15 +132,7 @@
       padding-bottom: 200px;
     box-shadow:1px 1px 5px black;
   }
-  
-  .footer-site{
-      background-color: #333333;
-      color: #ffffff;
-      padding-top: 250px;
-      padding-bottom: 250px;
-  }
-  
-  
+   
   #edita_imagem_amizadesgroot{
    width: 350px;
    border-radius:60px;
@@ -159,9 +150,9 @@
       border-radius:60px;
       box-shadow: 2px 2px 10px black;
   }
+  /*PARALAX Fim*/
   
-  
-  /*TABELA DE USUÁRIOS*/
+  /*TABELA DE USUÁRIOS Início*/
   @import url('https://fonts.googleapis.com/css2?family=Roboto:ital@1&display=swap');
   *{
     margin: 0;
@@ -171,12 +162,7 @@
   #cor_table{
     background-color: white;
   }
-  .content-site_table{
-    padding-top: 20px;
-      padding-bottom: 20px;
-    background-color: white;
-    box-shadow:1px 1px 5px black;
-  }
+  
   
   td img{
     height: 60px;
@@ -222,10 +208,9 @@
     color: #E6E7E8;
     font-size: 15px;
   }
-  /* ::-webkit-scrollbar{
-    width: 6px;
-  }
-   */
+
+  /*TABELA DE USUÁRIOS Fim*/
+ 
   
   
   /*CARDS DE FILMES*/
@@ -238,7 +223,7 @@
     font-family: 'Poppins', sans-serif;
   }
   
-  /* Conteduo reaçoes */
+  /* Conteudo reaçoes */
   #editasessaoreagir{
     background-color: #351d1d;
     padding-top: 30px;

@@ -11,7 +11,7 @@ using System.Security.Claims;
 
 namespace Web.Controllers
 {
-    [Authorize(Roles = "Admin,User")]
+   // [Authorize(Roles = "Admin,User")]
     public class ListaUsuarioController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;
