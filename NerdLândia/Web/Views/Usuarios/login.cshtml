@@ -1,98 +1,99 @@
- @model Models.Usuario
+@model Models.Usuario
 <!DOCTYPE html>
 <html>
+
 <head>
-<title>Tela de Login</title>
+    <title>Tela de Login</title>
+    <link href="~/css/login.css" rel="stylesheet" />
 </head>
 
 
-<body >
-    <link href="~/css/login.css" rel="stylesheet" />
-    
-    <div class="content-wrapper">
-    <div class="content-header">
-      <div class="container-fluid"> 
+<div style="margin-top: -1.2rem;">
+    <div class="container-fluid">
 
-    <div class='logo'>
-        <img src="https://i.imgur.com/xAwT8Yp.png">
-    </div>
-    <div class='container'>
-        <div class='card'>
+        <div class='logo'>
+            <img style="margin-top: 5rem;" src="https://i.imgur.com/xAwT8Yp.png">
+        </div>
+        <div class="row formulario">
+            <div class="col-sm-4">
+                <div class='card'>
 
-            <h1 class="classedoh1">Login</h1>
-            &nbsp;
-            <form asp-action="Login">
-                <div class='label-float'>
-                    <input  asp-for="Email"  type='text' id='usuario' paceholder=''>
-                    <label asp-for="Email" >Email</label>
-                    <span asp-validation-for="Email" class="text-danger"></span>
-                </div>
+                    <h1 class="classedoh1">Login</h1>
+                    &nbsp;
+                    <form asp-action="Login">
+                        <div class='label-float'>
+                            <input asp-for="Email" type='text' id='usuario' paceholder=''>
+                            <label asp-for="Email">Email</label>
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
 
-                <div class='label-float'>
-                    <input  asp-for="Senha"  type='password' id='senha' paceholder='' >
-                    <label asp-for="Senha" >Senha</label>
-                      <span asp-validation-for="Senha" class="text-danger"></span>
-                </div>
+                        <div class='label-float'>
+                            <input asp-for="Senha" type='password' id='senha' paceholder=''>
+                            <label asp-for="Senha">Senha</label>
+                            <span asp-validation-for="Senha" class="text-danger"></span>
+                        </div>
 
-                <div class='centralizar'>   
-                    <button type="submit" class='classedobutton'>Entrar</button>
-                </div>
-            </form>
-                <div class='centralizar'>   
-                    <hr class="classedohr">
-                </div>
+                        <div class='centralizar'>
+                            <button type="submit" class='classedobutton btn'><strong>Entrar<strong></button>
+                        </div>
+                    </form>
+                    <div class='centralizar'>
+                        <hr class="classedohr">
+                    </div>
 
-                   @if (@ViewBag.MSG != null)
+                    @if (@ViewBag.MSG != null)
                     {
                         <h3 style="color:red">@ViewBag.MSG </h3>
                     }
-                @* <p>Novo no site?
-                    <a asp-controller='Usuarios' asp-action='Create'>Registre-se</a>
-                </p> *@
+                    @* <p>Novo no site?
+                        <a asp-controller='Usuarios' asp-action='Create'>Registre-se</a>
+                        </p> *@
+                </div>
+            </div>
         </div>
 
     </div>
 
-          </div>
-    </div>
-    <div class="content">
-    </div>
-  </div>
-    </div>
-</body>
+</div>
+
+
+
+
 </html>
 
 @* @model Models.Usuario
 
-@{
+    @{
     ViewData["Title"] = "Login";
-}
+    }
 
-<h1>Login</h1>
+    <h1>Login</h1>
 
-<h4>Usuario</h4>
-<hr />
-<div class="row">
+    <h4>Usuario</h4>
+    <hr />
+    <div class="row">
     <div class="col-md-12">
-        <form asp-action="Login">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <div class="form-group">
-                <label asp-for="Id" class="control-label"></label>
-                <input asp-for="Id" class="form-control" />
-                <span asp-validation-for="Id" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Senha" class="control-label"></label>
-                <input asp-for="Senha" class="form-control" />
-                <span asp-validation-for="Senha" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <input type="submit" value="Acessar" class="btn btn-primary" />
-            </div>
-        </form>
-        @if (@ViewBag.MSG != null)
-        {
-            <h3 style="color:red">@ViewBag.MSG </h3>
-        }
+    <form asp-action="Login">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="form-group">
+    <label asp-for="Id" class="control-label"></label>
+    <input asp-for="Id" class="form-control" />
+    <span asp-validation-for="Id" class="text-danger"></span>
     </div>
-</div> *@
+    <div class="form-group">
+    <label asp-for="Senha" class="control-label"></label>
+    <input asp-for="Senha" class="form-control" />
+    <span asp-validation-for="Senha" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+    <input type="submit" value="Acessar" class="btn btn-primary" />
+    </div>
+    </form>
+    @if (@ViewBag.MSG != null)
+    {
+    <h3 style="color:red">@ViewBag.MSG </h3>
+    }
+    </div>
+    </div> *@
+
+
