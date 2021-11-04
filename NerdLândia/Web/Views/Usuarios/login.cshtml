@@ -4,12 +4,23 @@
 <head>
 <title>Tela de Login</title>
 </head>
-<body>
-    <link rel="stylesheet" href="login.css">
+
+
+<body >
+    <link href="~/css/login.css" rel="stylesheet" />
+    
+    <div class="content-wrapper">
+    <div class="content-header">
+      <div class="container-fluid"> 
+
+    <div class='logo'>
+        <img src="https://i.imgur.com/xAwT8Yp.png">
+    </div>
     <div class='container'>
         <div class='card'>
 
-            <h1>Entrar</h1>
+            <h1 class="classedoh1">Login</h1>
+            &nbsp;
             <form asp-action="Login">
                 <div class='label-float'>
                     <input  asp-for="Email"  type='text' id='usuario' paceholder=''>
@@ -24,11 +35,11 @@
                 </div>
 
                 <div class='centralizar'>   
-                    <button type="submit" class='btn btn-primary'>Entrar</button>
+                    <button type="submit" class='classedobutton'>Entrar</button>
                 </div>
             </form>
                 <div class='centralizar'>   
-                    <hr>
+                    <hr class="classedohr">
                 </div>
 
                    @if (@ViewBag.MSG != null)
@@ -40,6 +51,13 @@
                 </p> *@
         </div>
 
+    </div>
+
+          </div>
+    </div>
+    <div class="content">
+    </div>
+  </div>
     </div>
 </body>
 </html>
