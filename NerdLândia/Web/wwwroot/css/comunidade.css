@@ -110,7 +110,6 @@
   }
   #edita_primeiro_texto_header{
    margin-bottom: 250px;
-
   }
   
   
@@ -135,14 +134,19 @@
   }
    
   #edita_imagem_amizadesgroot{
+   width: 350px;
    border-radius:60px;
    box-shadow: 5px 5px 10px black;
   }
   #edita_imagem_coringa{
+      width: 350px;
+      height: 196px;
       border-radius:60px;
       box-shadow: 2px 2px 10px black;
   }
   #edita_imagem_icarly{
+      width: 350px;
+      height: 196px;
       border-radius:60px;
       box-shadow: 2px 2px 10px black;
   }
