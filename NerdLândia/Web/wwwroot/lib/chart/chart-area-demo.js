@@ -77,51 +77,29 @@ var myLineChart = new Chart(ctx, {
     }],
   },
   options: {
-  
-    scales: {
-      y: {
-        beginAtZero: true
-      },
-     
-      xAxes: [{
-        time: {
-          unit: 'date'
-        },
-        gridLines: {
-          display: false,
-          drawBorder: false
-        },
-        
-      }],
-      yAxes: [{
-        
-        gridLines: {
-          color: "rgb(234, 236, 244)",
-          zeroLineColor: "rgb(234, 236, 244)",
-          drawBorder: false,
-          borderDash: [2],
-          zeroLineBorderDash: [2]
-        }
-      }],
-    },
+    responsive: true,
     legend: {
       display: false
+  },
+    scales: {
+
+        xAxes: [{
+                display: true,
+                scaleLabel: {
+                    display: true,
+                  
+                }
+            }],
+        yAxes: [{
+                display: true,
+                ticks: {
+                    beginAtZero: true,
+                
+                    
+                    max: 5
+                }
+            }]
     },
-    tooltips: {
-      backgroundColor: "rgb(255,255,255)",
-      bodyFontColor: "#858796",
-      titleMarginBottom: 10,
-      titleFontColor: '#6e707e',
-      titleFontSize: 14,
-      borderColor: '#dddfeb',
-      borderWidth: 1,
-      xPadding: 15,
-      yPadding: 15,
-      displayColors: false,
-      intersect: false,
-      mode: 'index',
-      caretPadding: 10,
-    }
-    
-  }
+   
+}
 });
