@@ -14,7 +14,7 @@ using System.Threading.Tasks;
 
 namespace Web.Controllers
 {
-    [Authorize(Roles = "Admin")]
+   // [Authorize(Roles = "Admin")]
     public class UsuariosController : Controller
     {
         private readonly IUsuarioService _UsuarioService;
