@@ -51,10 +51,13 @@ namespace Web.Controllers
             }
         }
 
+        [AllowAnonymous]
         // GET: Generos/Create
         public IActionResult Create()
         {
-            return PartialView();
+            ViewBag.Details = false;
+            ViewBag.cadastro = true;
+            return View();
         }
 
         // POST: Generos/Create
@@ -206,7 +209,8 @@ namespace Web.Controllers
         public async Task<IActionResult> Deletar(int id)
         {
             var item = await this._UsuarioService.GetById(id);
-            System.IO.File.Delete(item.Foto);
+            if(item.Foto != null)
+                    System.IO.File.Delete(item.Foto);
 
             await this._listaUsuarioService.DeleteRange(this._listaUsuarioService.GetByFilter(o => o.UsuarioId == id).ToList());
 

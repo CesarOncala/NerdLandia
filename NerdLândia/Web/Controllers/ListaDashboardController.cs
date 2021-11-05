@@ -12,7 +12,7 @@ using Repositorys;
 
 namespace Web.Controllers
 {
-   //[Authorize(Roles = "Admin,User")]
+    //[Authorize(Roles = "Admin,User")]
     public class ListaDashboardController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;
