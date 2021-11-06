@@ -16,7 +16,6 @@ namespace Web.Controllers
     {
         readonly IListaUsuarioService _ListaUsuarioService;
         readonly IGenerosService _generosService;
-
         public ListaUsuarioController(IListaUsuarioService listaUsuarioService, IGenerosService generos)
         {
             _ListaUsuarioService = listaUsuarioService;
@@ -42,6 +41,7 @@ namespace Web.Controllers
                 aaData = this._ListaUsuarioService.Lista(FiltrarGenero, MostrarPor, Status)
             });
         }
+
 
         [HttpPost]
         public async Task<IActionResult> GetModals(string ModalName = "", int? id = null)

@@ -14,20 +14,42 @@ using System.Threading.Tasks;
 
 namespace Web.Controllers
 {
-   // [Authorize(Roles = "Admin")]
+    // [Authorize(Roles = "Admin")]
     public class UsuariosController : Controller
     {
         private readonly IUsuarioService _UsuarioService;
         private readonly IListaUsuarioService _listaUsuarioService;
+        readonly IAmigosService _amigosService;
 
-        public UsuariosController(IUsuarioService UsuarioService, IListaUsuarioService listausuario)
+        public UsuariosController(IUsuarioService UsuarioService, 
+        IListaUsuarioService listausuario, IAmigosService amigosService)
         {
             _UsuarioService = UsuarioService;
             _listaUsuarioService = listausuario;
+            _amigosService = amigosService;
         }
         public async Task<IActionResult> Index()
         {
             return View(await _UsuarioService.GetAll());
+        }
+
+        [HttpGet]
+        public IActionResult TodosUsuarios()
+        {
+            return Json(new
+            {
+                aaData = this._UsuarioService.Amigos(true)
+            });
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> AddAmigo(int AmigoId)
+        {
+            if (this._amigosService.GetByFilter(o => o.AmigoId == AmigoId && o.UsuarioId == GlobalFunctions.LoggedUserId ).Any())
+                return Json(new { success = false, message = "Amigo já adiconado!" });
+
+            return Json(new { success = await _amigosService.Save(new Amigo { AmigoId = AmigoId, 
+            UsuarioId = GlobalFunctions.LoggedUserId }) });
         }
 
         [HttpPost]
@@ -209,8 +231,8 @@ namespace Web.Controllers
         public async Task<IActionResult> Deletar(int id)
         {
             var item = await this._UsuarioService.GetById(id);
-            if(item.Foto != null)
-                    System.IO.File.Delete(item.Foto);
+            if (item.Foto != null)
+                System.IO.File.Delete(item.Foto);
 
             await this._listaUsuarioService.DeleteRange(this._listaUsuarioService.GetByFilter(o => o.UsuarioId == id).ToList());
 

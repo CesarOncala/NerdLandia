@@ -16,9 +16,10 @@ namespace Repositorys
             this._amigosService = amigos;
         }
 
-        public object Amigos()
+        public object Amigos(bool TrazerTodos = false)
         {
-            return this._amigosService.GetByFilter(o => o.UsuarioId > -1, new string [] { "Usuario" }
+            return this._amigosService.GetByFilter(o => o.UsuarioId == GlobalFunctions.LoggedUserId
+             || TrazerTodos , new string [] { "Usuario" }
              )
              .Select(o => o.Usuario)
              .Select(o => new object[] {
@@ -26,7 +27,7 @@ namespace Repositorys
                     style='width: 110px; height:110px' alt=' User Image'/>",
                     o.Nome,
                     o.Email,
-                    $"<button userId='{o.Id}' DetalhesAmigo> Visualizar </button>"
+                    $"<button addAmigo='{o.Id}'  DetalhesAmigo> Visualizar </button>"
              });
         }
 

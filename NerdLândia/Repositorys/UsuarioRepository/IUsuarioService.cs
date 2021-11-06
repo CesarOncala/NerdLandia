@@ -6,6 +6,6 @@ namespace Repositorys
     public interface IUsuarioService : IRepository<Usuario>
     {
         Task<object> Lista();
-        object Amigos();
+        object Amigos(bool TrazerTodos = false);
     }
 }
