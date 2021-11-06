@@ -18,62 +18,73 @@ $("#TableUsuario").DataTable({
         }
     ],
     "drawCallback": () => {
+        
+        document.querySelectorAll("[delete]")
+        .forEach(o=> o.addEventListener('click',(e)=>{
 
-        document.querySelectorAll("[addAmigo]")
-            .forEach(o => o.addEventListener('click', (e) => {
-
-
-                bootbox.confirm({
-                    message: "Tem certeza que deseja adicionar este amigo?",
-                    buttons: {
-                        confirm: {
-                            label: 'Sim',
-                            className: 'btn-success'
-                        },
-                        cancel: {
-                            label: 'Não',
-                            className: 'btn-danger'
-                        }
+            bootbox.confirm({
+                message: "Tem certeza que deseja deletar este amigo? :(",
+                buttons: {
+                    confirm: {
+                        label: 'Sim',
+                        className: 'btn-success'
                     },
-                    callback: function (result) {
-
-                        if (result) {
-                            let formData = new FormData();
-                            formData.append("AmigoId", 
-                            e.target.getAttribute("addamigo"))
-
-                            var dialog = bootbox.dialog({
-                                message: '<p class="text-center mb-0"><i class="fa fa-spin fa-cog"></i> Loading...</p>',
-                                closeButton: false
-                            });
-
-                            fetch("/ListaUsuario/AddAmigo", {
-                                method: "POST",
-                                body: formData
-                            })
-                                .then(o => o.json())
-                                .then(result => {
-                                    if (result.success)
-                                        toastr.success("Item adicionado :D ")
-                                    else
-                                        toastr.info(result.message);
-
-                                })
-                                .finally(o=>{
-                                    setTimeout(o=>dialog.modal("hide"),500)   
-                                })
-                        }
-
-
-
-
+                    cancel: {
+                        label: 'Não',
+                        className: 'btn-danger'
                     }
-                })
+                },
+                callback: function (result) {
+      
+                    if (result) {
+                        let formData = new FormData();
+                        formData.append("AmigoId", 
+                        e.target.getAttribute("addamigo"))
+      
+                        var dialog = bootbox.dialog({
+                            message: '<p class="text-center mb-0"><i class="fa fa-spin fa-cog"></i> Loading...</p>',
+                            closeButton: false
+                        });
+      
+                        fetch("/Usuarios/DeletarAmigo", {
+                            method: "DELETE",
+                            body: formData
+                        })
+                            .then(o => o.json())
+                            .then(result => {
+                                if (result.success)
+                                    toastr.success("Amigo Excluido  !")
+                                else
+                                    toastr.info(result.message);
+      
+                            })
+                            .finally(o=>{
+                                setTimeout(o=>dialog.modal("hide"),500)   
+                                $("#TableUsuario").DataTable().ajax.reload(null,false)
+                            })
+                    }
+      
+      
+      
+      
+                }
+            })
 
+        }));
 
-            }))
+        
+        document.querySelectorAll("[view]")
+        .forEach(o=> o.addEventListener('click',(e)=>{
+
+            window.open(window.location.origin+`/ListaUsuario?AmigoId=${e.target.getAttribute("addAmigo")}`,"_self");
+
+        }))
+
+     
     },
-    columnDefs: {}
+    columnDefs: [
+        { targets: [0], width: 15 },
+    ], 
     // language: {
     //     "decimal": "",
     //     "emptyTable": "No hay información",

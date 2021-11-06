@@ -38,7 +38,7 @@ namespace Web.Controllers
         {
             return Json(new
             {
-                aaData = this._UsuarioService.Amigos(true)
+                aaData = this._UsuarioService.Amigos()
             });
         }
 
@@ -240,6 +240,18 @@ namespace Web.Controllers
 
             return Json(new { result = success });
         }
+
+        [HttpDelete]
+        public async Task<IActionResult> DeletarAmigo(int AmigoId)
+        {
+           
+           bool success= await  this._amigosService.Delete(this._amigosService.GetByFilter(o=> o.AmigoId == AmigoId
+            && o.UsuarioId == GlobalFunctions.LoggedUserId).First().Id);
+
+            return Json(new { success = success});
+        
+        }
+
         [AllowAnonymous]
         public async Task<IActionResult> Logout()
         {

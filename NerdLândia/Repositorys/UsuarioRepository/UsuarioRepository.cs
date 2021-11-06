@@ -16,10 +16,9 @@ namespace Repositorys
             this._amigosService = amigos;
         }
 
-        public object Amigos(bool TrazerTodos = false)
+        public object Amigos()
         {
-            return this._amigosService.GetByFilter(o => o.UsuarioId == GlobalFunctions.LoggedUserId
-             || TrazerTodos , new string [] { "Usuario" }
+            return this._amigosService.GetByFilter(o => o.UsuarioId == GlobalFunctions.LoggedUserId, new string [] { "Usuario" }
              )
              .Select(o => o.Usuario)
              .Select(o => new object[] {
@@ -27,7 +26,21 @@ namespace Repositorys
                     style='width: 110px; height:110px' alt=' User Image'/>",
                     o.Nome,
                     o.Email,
-                    $"<button addAmigo='{o.Id}'  DetalhesAmigo> Visualizar </button>"
+                    $@"<button addAmigo='{o.Id}' class='btn btn-info' view> Visualizar </button>
+                       <button addAmigo='{o.Id}' class='btn btn-danger' delete> Excluir Amigo </button>
+                    "
+             });
+        }
+
+        public async Task<object> TodosUsuarios(){
+            return (await this.GetAll()).ToList()
+             .Where(o=> o.Id != GlobalFunctions.LoggedUserId)
+             .Select(o => new object[] {
+                       $@"<img src='{(o.Foto.Replace("wwwroot",""))}' class='img-circle elevation-2'
+                    style='width: 110px; height:110px' alt=' User Image'/>",
+                    o.Nome,
+                    o.Email,
+                    $"<button addAmigo='{o.Id}'> Adicionar Amigo </button>"
              });
         }
 
