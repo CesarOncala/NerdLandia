@@ -21,7 +21,7 @@ $("#TableUsuario").DataTable({
         
         document.querySelectorAll("[delete]")
         .forEach(o=> o.addEventListener('click',(e)=>{
-
+            e.stopPropagation();
             bootbox.confirm({
                 message: "Tem certeza que deseja deletar este amigo? :(",
                 buttons: {
@@ -75,7 +75,7 @@ $("#TableUsuario").DataTable({
         
         document.querySelectorAll("[view]")
         .forEach(o=> o.addEventListener('click',(e)=>{
-
+            e.stopPropagation();
             window.open(window.location.origin+`/ListaUsuario?AmigoId=${e.target.getAttribute("addAmigo")}`,"_self");
 
         }))

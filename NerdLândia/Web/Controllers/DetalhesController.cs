@@ -15,6 +15,7 @@ using Microsoft.AspNetCore.Authorization;
 
 namespace Web.Controllers
 {
+    [Authorize(Roles = "Admin,User")]
     public class DetalhesController : Controller
     {
         private readonly IIGDBService _igbdService;
@@ -26,7 +27,7 @@ namespace Web.Controllers
             _ITMDbService = ITMDbService;
         }
 
-
+        [AllowAnonymous]
         public async Task<IActionResult> Index(int id, string type)
         {
 
