@@ -1,16 +1,24 @@
 
 @model Models.Usuario
 
+@if(ViewBag.cadastro!=null && ViewBag.cadastro){
+
+<link href="~/css/cadastro.css" rel="stylesheet" />
+}
 <div class="container">
 
     <div class="modal-header">
-        <h4 class="modal-title">Usuário</h4>
-        <button type="button" btnClose class="close" data-dismiss="modal" aria-label="Close">
+        <h4 class="modal-title">Cadastro</h4>
+        @if(ViewBag.cadastro==null || !ViewBag.cadastro)
+        {
+            <button type="button" btnClose class="close" data-dismiss="modal" aria-label="Close">
             <span aria-hidden="true">&times;</span>
-        </button>
+            </button>
+        }
+        
     </div>
 
-    <form id="formEdit" action="Usuarios/Create" method="POST">
+    <form id="formEdit" action="Edit" method="POST">
         <div class="modal-body">
             <div style="flex-direction: column; display:flex; align-items:center">
                 <div class="row">
@@ -20,7 +28,7 @@
                     @(Html.HiddenFor(o=> o.DateCreate))
                     @(Html.HiddenFor(o=> o.Foto))
 
-                    @if(!ViewBag.Details){
+                    @if(ViewBag.Details != null && !ViewBag.Details){
                         
    
                             <div class="form-group">
@@ -30,7 +38,7 @@
                                             </div>
                     }
                     else{
-                                         <img src='@(Model.Foto.Replace("wwwroot",""))' class="img-circle elevation-2"
+                                         <img src='@(Model?.Foto.Replace("wwwroot",""))' class="img-circle elevation-2"
                     style="margin-left: 70px; width: 70px;" alt=" User Image">
                                 <div class="form-group">
                                                 @(Html.LabelFor(o=> o.Nome, htmlAttributes: new { @class="control-label"}))
@@ -43,7 +51,7 @@
                     </div>
                     <div class="col-sm-12">
 
-             @if(!ViewBag.Details){
+             @if(ViewBag.Details != null && !ViewBag.Details){
 
                         <div class="form-group">
                             <label asp-for="Email" class="control-label"></label>
@@ -60,7 +68,7 @@
              }
                     </div>
                     <div class="col-sm-12">
-                 @if(!ViewBag.Details){
+                 @if(ViewBag.Details != null && !ViewBag.Details){
                         <div class="form-group">
 
                         @if(Model?.Id == null){
@@ -78,7 +86,7 @@
                     <div class="col-sm-8">
 
 
-             @if(!ViewBag.Details){
+             @if(ViewBag.Details != null && !ViewBag.Details){
 
 
                         <div class="form-group">
@@ -112,10 +120,71 @@
         </div>
         <div class="modal-footer">
 
-              @if(!ViewBag.Details){
+              @if(ViewBag.Details != null && !ViewBag.Details){
             <button type="submit" saveEdit class="btn btn-success">Salvar</button>}
-
-            <button data-dismiss="modal" type="button" class="btn btn-danger"> Voltar</button>
+              @if(ViewBag.cadastro != null){
+            <a btnClose asp-controller='Usuarios' asp-action='Login' type="button" class="btn btn-danger"> Voltar</a>
+              }
+              else{
+            <button data-dismiss="modal" type="button" class="btn btn-danger"> Voltar</button>}
         </div>
     </form>
 </div>
+
+@section scripts{
+
+<script>
+
+(()=>{
+
+let somenteusuario = '@(ViewBag.cadastro)'
+if (somenteusuario === 'True' ){
+
+    document
+    .querySelector("#Perfil")
+    .removeChild(document
+                .querySelector("#Perfil").children[0])
+
+                    document.querySelector("#formEdit").addEventListener("submit", (e) => {
+                        e.preventDefault();
+                        
+                    if ($("#formEdit").valid()) {
+
+                        let or = new FormData(document.querySelector("#formEdit"))
+                        or.append("picture",document.querySelector("#foto").files[0])
+                        
+                        fetch(`/Usuarios/${"Edit"}`,{
+                            method:"POST",
+                            body: or, 
+                        })
+                        .then(o=> o.json())
+                        .then((e) => {
+
+                                    if (e.success){
+                                        toastr.success("Salvo !")
+                                        document.querySelector("[btnClose]").click();
+                                        
+                                    }
+                                    else{
+                                        
+                                        if(typeof e.message != "undefined")
+                                            toastr.error(e.message)
+                                        else
+                                            toastr.info("Nome ou email já utilizado !")
+                                    }
+                        })
+
+                        
+
+                       
+                    }
+                                              
+                })          
+
+}
+
+})()
+
+
+</script>
+}

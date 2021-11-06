@@ -19,7 +19,7 @@ namespace Repositorys
            return this.GetByFilter(o=>o.Favorito && o.UsuarioId ==   GlobalFunctions.LoggedUserId  );
         }
 
-        public object Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
+        public object Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0, int? AmigoId = null)
         {
 
             Func<ListaUsuario, bool> filter = o =>
@@ -35,7 +35,9 @@ namespace Repositorys
                    (MostrarPor == "Games" && o.IsGame) ||
                    (MostrarPor == "TV" && !o.IsGame))
                    &&
-                   (Status == (int)o.Status || Status == 0) && GlobalFunctions.LoggedUserId == o.UsuarioId ) ;
+                   (Status == (int)o.Status || Status == 0) &&
+                   
+                   AmigoId != null ? (o.UsuarioId == AmigoId) :  (GlobalFunctions.LoggedUserId == o.UsuarioId));
              };
 
 
@@ -54,6 +56,9 @@ namespace Repositorys
                 o.Status.ToString(),
                 $"{o.QtdAssistida}",
                 $"<p>{(o.Review?.Length>55? o.Review.Remove(56) + "..." : o.Review)}</p>",
+              
+
+              AmigoId == null ?
                string.Format(@"
                     <div>
                             <button data-id='{0}' edit class='btn btn-md btn-primary'>Editar</button> 
@@ -61,7 +66,9 @@ namespace Repositorys
                             <button data-id='{0}' delete class='btn btn-md btn-danger'>Deletar</button> 
                    </div>    
           
-                ",o.Id)
+                ",o.Id) : $"<div> <button data-id='{AmigoId}' view class='btn btn-md btn-info'>Visualizar</button> </div>"
+            
+            
             });
 
             return dadosFinais;

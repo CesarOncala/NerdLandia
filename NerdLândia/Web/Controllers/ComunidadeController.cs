@@ -25,12 +25,12 @@ namespace Web.Controllers
             this._usuarioService = usuarioS;
         }
 
-          public IActionResult Lista()
+          public async Task<IActionResult> Lista()
         {
 
             return Json(new
             {
-                aaData =this._usuarioService.Amigos()
+                aaData = await this._usuarioService.TodosUsuarios()
             });
         }
 

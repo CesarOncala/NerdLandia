@@ -85,13 +85,58 @@ $(".slider").owlCarousel({
     { targets: [0], width: 16 }
 ],null,()=>{
 
-  document.querySelectorAll("[DetalhesAmigo]")
-  .forEach(btn=>{
-    btn.addEventListener('click',()=>{
+  document.querySelectorAll("[addAmigo]")
+  .forEach(o => o.addEventListener('click', (e) => {
 
-          alert("oi")
 
-    })
+      bootbox.confirm({
+          message: "Tem certeza que deseja adicionar este amigo?",
+          buttons: {
+              confirm: {
+                  label: 'Sim',
+                  className: 'btn-success'
+              },
+              cancel: {
+                  label: 'Não',
+                  className: 'btn-danger'
+              }
+          },
+          callback: function (result) {
 
-  })
+              if (result) {
+                  let formData = new FormData();
+                  formData.append("AmigoId", 
+                  e.target.getAttribute("addamigo"))
+
+                  var dialog = bootbox.dialog({
+                      message: '<p class="text-center mb-0"><i class="fa fa-spin fa-cog"></i> Loading...</p>',
+                      closeButton: false
+                  });
+
+                  fetch("/Usuarios/AddAmigo", {
+                      method: "POST",
+                      body: formData
+                  })
+                      .then(o => o.json())
+                      .then(result => {
+                          if (result.success)
+                              toastr.success("Amigo adicionado :D ")
+                          else
+                              toastr.info(result.message);
+
+                      })
+                      .finally(o=>{
+                          setTimeout(o=>dialog.modal("hide"),500)   
+                      })
+              }
+
+
+
+
+          }
+      })
+
+
+  }))
+
 })

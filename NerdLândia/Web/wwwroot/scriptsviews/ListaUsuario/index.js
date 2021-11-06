@@ -4,6 +4,7 @@ DataTable("table", "Lista", null,
             d.FiltrarGenero = document.querySelector("#FiltrarGenero").value,
             d.MostrarPor = document.querySelector("#mostrarpor").value,
             d.Status = document.querySelector("#status").value
+            d.AmigoId = AmigoId
     }, [
     { targets: [5], width: 15 },
     { targets: [0], width: 15 },

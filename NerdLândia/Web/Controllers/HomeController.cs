@@ -18,13 +18,14 @@ namespace Web.Controllers
         private readonly ILogger<HomeController> _logger;
         private readonly IIGDBService _igbdService;
         private readonly ITMDBService _ITMDbService;
-
-        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService, IIGDBService IGDBService)
+        private readonly IListaUsuarioService _listaUsuarioService;
+        public HomeController(ILogger<HomeController> logger, ITMDBService ITMDbService, IIGDBService IGDBService, IListaUsuarioService listausuario)
         {
             // Teste
             _ITMDbService = ITMDbService;
             _igbdService = IGDBService;
             _logger = logger;
+            _listaUsuarioService = listausuario;
         }
 
         public IActionResult Index()
@@ -51,6 +52,10 @@ namespace Web.Controllers
 
         public IActionResult Suporte()
         {
+            return View();
+        }
+
+        public IActionResult Perfil(){
             return View();
         }
 

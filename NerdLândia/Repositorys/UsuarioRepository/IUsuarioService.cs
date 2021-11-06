@@ -7,5 +7,6 @@ namespace Repositorys
     {
         Task<object> Lista();
         object Amigos();
+        Task<object> TodosUsuarios();
     }
 }

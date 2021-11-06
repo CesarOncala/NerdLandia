@@ -6,7 +6,7 @@ namespace Repositorys
 {
     public interface IListaUsuarioService : IRepository<ListaUsuario>
     {
-        object Lista(string FiltrarGenero, string MostrarPor, int Status);
+        object Lista(string FiltrarGenero, string MostrarPor, int Status, int? AmigoId = null);
         IEnumerable<ListaUsuario> Favoritos();
     }
 }

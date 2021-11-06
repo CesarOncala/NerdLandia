@@ -1,10 +1,4 @@
-* {
-    margin:0;
-    padding:0;
-    font-family:Arial, Helvetica, sans-serif;
-}
-
-body {
+.classebody {
     background-color: silver;  
 }
 
@@ -20,9 +14,12 @@ body {
     padding: 25px;
     border-radius: 2%;
     width: 500px;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-h1{
+.classeh1{
     text-align: center;
     margin-bottom: 15px;
     color:darkslategrey
@@ -71,7 +68,7 @@ h1{
     color:darkslategrey;
 }
 
-button{
+.classebutton{
     background-color: transparent;
     border-color: darkslategrey;
     color: darkslategrey;
@@ -85,7 +82,7 @@ button{
     transition: all .4s ease-out;
 }
 
-button:hover{
+.classebutton:hover{
     background-color: darkslategrey;
     color: #ffffff;
 }
@@ -95,7 +92,7 @@ button:hover{
     justify-content: center;
 }
 
-a{
+.classea{
     color: rgb(63, 104, 104);
     font-weight: bold;
     text-decoration: none;

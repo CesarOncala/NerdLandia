@@ -16,7 +16,6 @@ namespace Web.Controllers
     {
         readonly IListaUsuarioService _ListaUsuarioService;
         readonly IGenerosService _generosService;
-
         public ListaUsuarioController(IListaUsuarioService listaUsuarioService, IGenerosService generos)
         {
             _ListaUsuarioService = listaUsuarioService;
@@ -24,7 +23,7 @@ namespace Web.Controllers
             _generosService = generos;
         }
 
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(int? AmigoId = null)
         {
             ViewBag.Generos = (await this._generosService.GetAll())
             .Select(o => new SelectListItem { Text = o.Genero, Value = o.Genero })
@@ -32,16 +31,19 @@ namespace Web.Controllers
             ((List<SelectListItem>)ViewBag.Generos).OrderBy(o => o.Text);
             ((List<SelectListItem>)ViewBag.Generos).Insert(0, new SelectListItem { Selected = true, Value = "All", Text = "Todos" });
 
+            ViewBag.AmigoId = AmigoId;
+
             return View();
         }
 
-        public IActionResult Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0)
+        public IActionResult Lista(string FiltrarGenero = null, string MostrarPor = "", int Status = 0, int? AmigoId = null)
         {
             return Json(new
             {
-                aaData = this._ListaUsuarioService.Lista(FiltrarGenero, MostrarPor, Status)
+                aaData = this._ListaUsuarioService.Lista(FiltrarGenero, MostrarPor, Status, AmigoId)
             });
         }
+
 
         [HttpPost]
         public async Task<IActionResult> GetModals(string ModalName = "", int? id = null)
