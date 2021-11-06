@@ -8,11 +8,12 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Models;
 using Repositorys;
-
+using Microsoft.AspNetCore.Authorization;
 
 
 namespace Web.Controllers
 {
+    [Authorize(Roles = "Admin,User")]
     public class ComunidadeController : Controller
     {
         readonly ITMDBService _tmdbService;

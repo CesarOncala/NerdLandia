@@ -28,6 +28,9 @@ function LoadTableEvents() {
             o?.addEventListener('click', (e) => {
 
                 e.stopPropagation()
+
+    debugger;
+
                 let formData = new FormData()
                 let btnid = e.target.getAttribute("data-id")
                 let btnType = e.target.getAttributeNames()

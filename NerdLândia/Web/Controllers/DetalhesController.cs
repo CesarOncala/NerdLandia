@@ -11,6 +11,8 @@ using Microsoft.Extensions.Logging;
 using Models;
 using Repositorys;
 
+using Microsoft.AspNetCore.Authorization;
+
 namespace Web.Controllers
 {
     public class DetalhesController : Controller
