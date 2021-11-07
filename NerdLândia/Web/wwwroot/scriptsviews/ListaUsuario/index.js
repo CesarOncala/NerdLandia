@@ -35,7 +35,6 @@ function LoadTableEvents() {
                 let btnid = e.target.getAttribute("data-id")
                 let btnType = e.target.getAttributeNames()
 
-                console.log(btnType)
 
                 if (btnType.includes('view')) {
                     formData.append("ModalName", "Details");

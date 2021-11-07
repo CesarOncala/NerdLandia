@@ -186,7 +186,7 @@ namespace Repositorys
 
         public async Task<bool> Save(int id)
         {
-
+                UpdateToken();
             if (this._listadeUsuarioService.GetByFilter(o => o.itemId == id && o.IsGame).Any())
                 return false;
 

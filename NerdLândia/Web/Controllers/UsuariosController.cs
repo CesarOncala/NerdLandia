@@ -239,8 +239,9 @@ namespace Web.Controllers
             var item = await this._UsuarioService.GetById(id);
             if (item.Foto != null)
                 System.IO.File.Delete(item.Foto);
-
+                // Da pra melhorar habilitando delete cascade no entity, mas fiquei sem tempo de procurar como faz rs
             await this._listaUsuarioService.DeleteRange(this._listaUsuarioService.GetByFilter(o => o.UsuarioId == id).ToList());
+            await this._amigosService.DeleteRange(this._amigosService.GetByFilter(o=> o.UsuarioId == GlobalFunctions.LoggedUserId).ToList());
 
             bool success = await this._UsuarioService.Delete(id);
 
@@ -248,6 +249,7 @@ namespace Web.Controllers
         }
 
         [HttpDelete]
+        [AllowAnonymous]
         public async Task<IActionResult> DeletarAmigo(int AmigoId)
         {
            

@@ -242,12 +242,15 @@
         <div class="container">
           <div class="row">
             <div class="col-sm-12">
+              <h4 class="text-white" style="text-align: center;">Lançamentos</h4>
               <div class="slider owl-carousel">
                 @for (int i = 0; i < Model.Count; i++)
                 {
                   <div class="card" style="max-height:40rem; min-height:40rem">
                     <div class="img">
+                          <a targetDetalhes  data-type="@Model[i].media_type" id="@Model[i].id">
                       <img src="https://image.tmdb.org/t/p/original/@(Model[i].backdrop_path)" alt="">
+                      </a>
                     </div>
                     <div class="content">
                       <div class="title"> @(Html.Raw(
@@ -322,7 +325,7 @@
             </div>
           </div>
 
-          <textarea value="" id="messageInput" placeholder="Digite e pressione enter" name="msg" required>
+          <textarea value="" id="messageInput" placeholder="Digite e pressione enter 😁" name="msg" required>
 
           </textarea>
 
@@ -337,6 +340,20 @@
 
 
   @section scripts{
+  <script>
+    document.querySelectorAll("[targetDetalhes]").
+      forEach(o => {
+        o.addEventListener('click', (e) => {
+
+          let id = e.target.parentElement.getAttribute("id");
+          let type = e.target.parentElement.getAttribute("data-type")
+
+          window.open(window.location.origin + `/detalhes?id=${id}&type=${type}`, "_self");
+
+        })
+
+      })
+  </script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
     integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
     crossorigin="anonymous"></script>

@@ -14,12 +14,12 @@ using Microsoft.AspNetCore.Authorization;
 namespace Web.Controllers
 {
    [Authorize(Roles = "Admin,User")]
-    public class ListaDashboardController : Controller
+    public class FavoritosController : Controller
     {
         readonly IListaUsuarioService _ListaUsuarioService;
 
 
-        public ListaDashboardController(IListaUsuarioService listaUsuarioService)
+        public FavoritosController(IListaUsuarioService listaUsuarioService)
         {
             _ListaUsuarioService = listaUsuarioService;
         }
