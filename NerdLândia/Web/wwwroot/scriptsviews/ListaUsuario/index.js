@@ -30,7 +30,6 @@ function LoadTableEvents() {
 
                 e.stopPropagation()
 
-    debugger;
 
                 let formData = new FormData()
                 let btnid = e.target.getAttribute("data-id")
@@ -58,11 +57,11 @@ function LoadTableEvents() {
                             SendFecthRequest("Editar", "PUT", new FormData(document.querySelector("#FormEdit")), (result) => {
 
                                 if (result.result) {
-                                    toastr.success("Registro Alterado !")
+                                    toastr.success("Registro Alterado! 😉")
                                     $("table").DataTable().ajax.reload(null, false);
                                 }
                                 else {
-                                    toastr.error("Um erro aconteceu !")
+                                    toastr.error("Um erro aconteceu! 😒")
                                 }
 
                             })
@@ -72,7 +71,7 @@ function LoadTableEvents() {
                 }
                 else {
                     bootbox.confirm({
-                        message: "Tem certeza que deseja remover este item ?",
+                        message: "Tem certeza que deseja remover este item ? 🤔",
                         buttons: {
                             confirm: {
                                 label: 'Sim',
@@ -92,11 +91,11 @@ function LoadTableEvents() {
                                 SendFecthRequest("Deletar", "DELETE", formData, (response) => {
 
                                     if (response.result) {
-                                        toastr.success("Registro removido !")
+                                        toastr.success("Registro removido! 😉")
                                         $("table").DataTable().ajax.reload(null, false);
                                     }
                                     else
-                                        toastr.error("Um erro acontenceu !")
+                                        toastr.error("Um erro acontenceu! 😒")
 
                                 })
                             }
@@ -109,8 +108,7 @@ function LoadTableEvents() {
 
 }
 
-$(".filtros").on('change', () =>
-    $("table").DataTable().ajax.reload(null, false))
+$(".filtros").on('change', () => $("table").DataTable().ajax.reload(null,false) )
 
 document.querySelector("[clearFilters]")
     .addEventListener('click', () => $(".filtros").val(null).trigger('change'))

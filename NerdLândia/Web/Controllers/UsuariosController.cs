@@ -14,7 +14,7 @@ using System.Threading.Tasks;
 
 namespace Web.Controllers
 {
-   // [Authorize(Roles = "Admin")]
+   [Authorize(Roles = "Admin")]
     public class UsuariosController : Controller
     {
         private readonly IUsuarioService _UsuarioService;
@@ -33,8 +33,9 @@ namespace Web.Controllers
             return View(await _UsuarioService.GetAll());
         }
 
+        [AllowAnonymous]
         [HttpGet]
-        public IActionResult TodosUsuarios()
+        public IActionResult Amigos()
         {
             return Json(new
             {
@@ -42,11 +43,12 @@ namespace Web.Controllers
             });
         }
 
+        [AllowAnonymous]
         [HttpPost]
         public async Task<IActionResult> AddAmigo(int AmigoId)
         {
             if (this._amigosService.GetByFilter(o => o.AmigoId == AmigoId && o.UsuarioId == GlobalFunctions.LoggedUserId ).Any())
-                return Json(new { success = false, message = "Amigo já adiconado!" });
+                return Json(new { success = false, message = "Amigo já adiconado! 😉" });
 
             return Json(new { success = await _amigosService.Save(new Amigo { AmigoId = AmigoId, 
             UsuarioId = GlobalFunctions.LoggedUserId }) });
@@ -85,6 +87,7 @@ namespace Web.Controllers
         // POST: Generos/Create
         // To protect from overposting attacks, enable the specific properties you want to bind to.
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
+        [AllowAnonymous]
         [HttpPost]
         public async Task<IActionResult> Edit(Usuario usuario, List<IFormFile> picture)
         {
@@ -127,7 +130,7 @@ namespace Web.Controllers
                     catch { }
 
                     if (!isSenhaOk)
-                        return Json(new { success = false, message = "Senha Invalida!" });
+                        return Json(new { success = false, message = "Senha Invalida! 😐" });
                     else
                         usuario.Senha = user.Senha;
 
@@ -169,7 +172,7 @@ namespace Web.Controllers
 
             if (user == null)
             {
-                ViewBag.MSG = "Usuário e/ou Senha inválidos!";
+                ViewBag.MSG = "Usuário e/ou Senha inválidos! 🙄";
                 return View();
             }
 
@@ -188,12 +191,15 @@ namespace Web.Controllers
                 return Redirect("/");
             }
 
-            ViewBag.MSG = "Usuário e/ou Senha inválidos!";
+            ViewBag.MSG = "Usuário e/ou Senha inválidos! 🙄";
             return View();
         }
 
         async void LoadClaims(Usuario user)
         {
+            if(user.Id == 0)
+                return;
+
             if (User?.Claims?.ElementAtOrDefault(1)?.Value?.Trim().ToLower() == user.Email.Trim().ToLower() || User.Claims.ElementAtOrDefault(1) == null)
             {
                 if (User.Claims?.ElementAtOrDefault(1) != null)

@@ -91,7 +91,7 @@
                 <div class="col-sm-8">
                     <div class="form-group">
 
-                        @if (Model.IsGame)
+                        @if (Model?.IsGame != null && Model.IsGame)
                         {
                             @if (ViewBag.Details)
                             {
@@ -137,11 +137,11 @@
                             <div style="display: flex; flex-direction: column; align-items: center;">
                                 <label for="stars">Nota do Usuário</label>
                                 <fieldset disabled id="stars" class="rating">
-                                    <input type="radio" id="star5" @(Model.AvaliacaoUsuario == 5 ? "checked" : "") name="AvaliacaoUsuario" value="5" /><label for="star5" title="Top da Balada!">5 stars</label>
-                                    <input type="radio" id="star4" @(Model.AvaliacaoUsuario == 4 ? "checked" : "") name="AvaliacaoUsuario" value="4" /><label for="star4" title="Deu Pra Divertir !">4 stars</label>
-                                    <input type="radio" id="star3" @(Model.AvaliacaoUsuario == 3 ? "checked" : "") name="AvaliacaoUsuario" value="3" /><label for="star3" title="Nhe"> stars</label>
-                                    <input type="radio" id="star2" @(Model.AvaliacaoUsuario == 2 ? "checked" : "") name="AvaliacaoUsuario" value="2" /><label for="star2" title="Merda">2 stars</label>
-                                    <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
+                                    <input type="radio" id="star5" @(Model?.AvaliacaoUsuario == 5 ? "checked" : "") name="AvaliacaoUsuario" value="5" /><label for="star5" title="Top da Balada!">5 stars</label>
+                                    <input type="radio" id="star4" @(Model?.AvaliacaoUsuario == 4 ? "checked" : "") name="AvaliacaoUsuario" value="4" /><label for="star4" title="Deu Pra Divertir !">4 stars</label>
+                                    <input type="radio" id="star3" @(Model?.AvaliacaoUsuario == 3 ? "checked" : "") name="AvaliacaoUsuario" value="3" /><label for="star3" title="Nhe"> stars</label>
+                                    <input type="radio" id="star2" @(Model?.AvaliacaoUsuario == 2 ? "checked" : "") name="AvaliacaoUsuario" value="2" /><label for="star2" title="Merda">2 stars</label>
+                                    <input type="radio" id="star1" @(Model?.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
                                 </fieldset>
                             </div>
                         }
@@ -150,11 +150,11 @@
                             <div style="display: flex; flex-direction: column; align-items: center;">
                                 <label for="stars">Nota do Usuário</label>
                                 <fieldset id="stars" class="rating">
-                                    <input type="radio" id="star5" @(Model.AvaliacaoUsuario == 5 ? "checked" : "") name="AvaliacaoUsuario" value="5" /><label for="star5" title="Top da Balada!">5 stars</label>
-                                    <input type="radio" id="star4" @(Model.AvaliacaoUsuario == 4 ? "checked" : "") name="AvaliacaoUsuario" value="4" /><label for="star4" title="Deu Pra Divertir !">4 stars</label>
-                                    <input type="radio" id="star3" @(Model.AvaliacaoUsuario == 3 ? "checked" : "") name="AvaliacaoUsuario" value="3" /><label for="star3" title="Nhe"> stars</label>
-                                    <input type="radio" id="star2" @(Model.AvaliacaoUsuario == 2 ? "checked" : "") name="AvaliacaoUsuario" value="2" /><label for="star2" title="Merda">2 stars</label>
-                                    <input type="radio" id="star1" @(Model.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
+                                    <input type="radio" id="star5" @(Model?.AvaliacaoUsuario == 5 ? "checked" : "") name="AvaliacaoUsuario" value="5" /><label for="star5" title="Top da Balada!">5 stars</label>
+                                    <input type="radio" id="star4" @(Model?.AvaliacaoUsuario == 4 ? "checked" : "") name="AvaliacaoUsuario" value="4" /><label for="star4" title="Deu Pra Divertir !">4 stars</label>
+                                    <input type="radio" id="star3" @(Model?.AvaliacaoUsuario == 3 ? "checked" : "") name="AvaliacaoUsuario" value="3" /><label for="star3" title="Nhe"> stars</label>
+                                    <input type="radio" id="star2" @(Model?.AvaliacaoUsuario == 2 ? "checked" : "") name="AvaliacaoUsuario" value="2" /><label for="star2" title="Merda">2 stars</label>
+                                    <input type="radio" id="star1" @(Model?.AvaliacaoUsuario == 1 ? "checked" : "") name="AvaliacaoUsuario" value="1" /><label for="star1" title="Cocôzao">1 star</label>
                                 </fieldset>
                             </div>
                         }

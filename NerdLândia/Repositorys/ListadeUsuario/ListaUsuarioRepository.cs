@@ -28,7 +28,7 @@ namespace Repositorys
                 ( ((FiltrarGenero != null && o.Categoria
                  .ToUpper()
                  .Split(',')
-                 .Any(t=> FiltrarGenero.ToUpper().Trim().Contains(t.ToUpper().Trim()))
+                 .Any(t=> FiltrarGenero.ToUpper().Trim().Equals(t.ToUpper().Trim()))
                  ) || FiltrarGenero == "All") &&
                  
                    (MostrarPor == "All" ||
@@ -37,7 +37,9 @@ namespace Repositorys
                    &&
                    (Status == (int)o.Status || Status == 0) &&
                    
-                   AmigoId != null ? (o.UsuarioId == AmigoId) :  (GlobalFunctions.LoggedUserId == o.UsuarioId));
+                  (AmigoId != null ? (o.UsuarioId == AmigoId) :  (GlobalFunctions.LoggedUserId == o.UsuarioId))
+                   
+                   );
              };
 
 
@@ -66,7 +68,7 @@ namespace Repositorys
                             <button data-id='{0}' delete class='btn btn-md btn-danger'>Deletar</button> 
                    </div>    
           
-                ",o.Id) : $"<div> <button data-id='{AmigoId}' view class='btn btn-md btn-info'>Visualizar</button> </div>"
+                ",o.Id) : $"<div> <button data-id='{o.Id}' view class='btn btn-md btn-info'>Visualizar</button> </div>"
             
             
             });

@@ -7,9 +7,12 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using Models;
+using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authorization;
 using Repositorys;
 namespace Web.Controllers
 {
+    [Authorize(Roles = "Admin,User")]
     public class RelatorioController : Controller
     {
 
@@ -27,7 +30,7 @@ namespace Web.Controllers
             ViewBag.TotalAvaliacoes = items.TotaldeAvaliacoes;
             ViewBag.GraficoBarras = items.top10MaisBemAvalliados;
             ViewBag.GraficoGeneros = items.CategoriasMaisNotaveis;
-        
+            
             return View();
         }
 

@@ -5,7 +5,7 @@ document.querySelector("[add]").addEventListener("click",(e)=>{
     e.stopPropagation();
 
     bootbox.confirm({
-        message: "Deseja adicionar este item a sua lista ?",
+        message: "Deseja adicionar este item a sua lista ? 🤔",
         buttons: {
             confirm: {
                 label: 'Sim',
@@ -36,7 +36,7 @@ document.querySelector("[add]").addEventListener("click",(e)=>{
               SendFecthRequest("AddList","POST",formData,(result)=>{
     
                 if(result.success)
-                    toastr.success("Item adicionado :D ")
+                    toastr.success("Item adicionado 😙 ")
                 else
                     toastr.info(result.message);
     

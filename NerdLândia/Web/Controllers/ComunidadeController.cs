@@ -10,7 +10,6 @@ using Models;
 using Repositorys;
 using Microsoft.AspNetCore.Authorization;
 
-
 namespace Web.Controllers
 {
     [Authorize(Roles = "Admin,User")]

@@ -4,7 +4,7 @@
     <a asp-action="index" asp-controller="home" class="brand-link">
         <img src="https://opengameart.org/sites/default/files/heart%20pixel%20art%20254x254.png" alt="Nerdlandia Logo" class="brand-image img-circle elevation-3"
             style="opacity: .8">
-        <span class="brand-text font-weight-light">NerdLândia</span>
+        <span class="brand-text font-weight-light" style="font-weight:bold">NerdLândia</span>
     </a>
 
     <!-- Sidebar -->
@@ -45,38 +45,39 @@
 
                     </li> *@
 
-                    <li class="nav-item">
-                        <a style="font-weight: bold;
-    background: purple;" asp-controller="ListaUsuario" asp-action="Index" class="nav-link">
+                    <li class="nav-item ">
+                        <a style="
+    background: purple;" asp-controller="ListaUsuario" asp-action="Index" class="nav-link active">
                             <i class="far fa-circle nav-icon"></i>
                             <p>Lista</p>
                         </a>
                     </li>
-                    <li class="nav-item">
-                        <a style="font-weight: bold;
-    background: purple;" class="nav-link " asp-area="" asp-controller="ListaDashboard" asp-action="Inicio">
+                    <li class="nav-item ">
+                        <a style="
+    background: purple;" class="nav-link  active" asp-area="" asp-controller="ListaDashboard" asp-action="Inicio">
                             <i class="far fa-circle nav-icon"></i>
                             <p>Dashboard</p>
                         </a>
                     </li>
 
 
-                <li class="nav-item">
-                      <a class="nav-link" asp-area="" asp-controller="Relatorio" asp-action="relatorio">
+                <li class="nav-item ">
+                      <a style="
+                        background: purple;" class="nav-link active" asp-area="" asp-controller="Relatorio" asp-action="relatorio">
                         <i class="far fa-circle nav-icon"></i>
                         <p>Relatorios</p>
                     </a>
                 </li>
 
-                    <li class="nav-item">
-                        <a style="font-weight: bold;background: purple;" class="nav-link active" asp-area="" asp-controller ="Comunidade" asp-action= "Index">
+                    <li class="nav-item ">
+                        <a style="background: purple;" class="nav-link active" asp-area="" asp-controller ="Comunidade" asp-action= "Index">
                             <i class="far fa-circle nav-icon"></i>
                             <p>Comunidade</p>
                         </a>
                     </li>
 
-                    <li class="nav-item">
-                        <a style="font-weight: bold;
+                    <li class="nav-item ">
+                        <a style="
     background: purple;" class="nav-link active" asp-area="" asp-controller="Home" asp-action="Suporte">
                             <i class="far fa-circle nav-icon"></i>
                             <p>
@@ -85,9 +86,8 @@
                         </a>
                     </li>
 
-                    <li class="nav-item">
-                        <a style="font-weight: bold;
-    background: purple;" class="nav-link active" asp-area="" asp-controller="Usuarios" asp-action="Index">
+                    <li class="nav-item ">
+                        <a style="background: purple;" class="nav-link active" asp-area="" asp-controller="Usuarios" asp-action="Index">
                             <i class="far fa-circle nav-icon"></i>
                             <p>
                                 Usuários
@@ -103,3 +103,10 @@
     </div>
     <!-- /.sidebar -->
 </aside>
+
+<style>
+    .nav-item{
+        font-weight: bold;
+        color: #f0f0f0;
+    }
+</style>

@@ -10,7 +10,6 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.Extensions.Logging;
 using Models;
 using Repositorys;
-
 using Microsoft.AspNetCore.Authorization;
 
 namespace Web.Controllers
@@ -50,9 +49,9 @@ namespace Web.Controllers
         public async Task<IActionResult> AddList(int itemId, string type)
         {
             if (type == "game")
-                    return Json(new { success =   await this._igbdService.Save(itemId), message = "Item já adicionado ;)" });
+                    return Json(new { success =   await this._igbdService.Save(itemId), message = "Item já adicionado 😅" });
             else
-               return Json(new { success =  await this._ITMDbService.Save(itemId,type), message =  "Item já adicionado ;)" });
+               return Json(new { success =  await this._ITMDbService.Save(itemId,type), message =  "Item já adicionado 😅" });
         }
 
     }

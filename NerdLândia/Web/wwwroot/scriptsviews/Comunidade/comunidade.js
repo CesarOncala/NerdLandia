@@ -90,7 +90,7 @@ $(".slider").owlCarousel({
 
 
       bootbox.confirm({
-          message: "Tem certeza que deseja adicionar este amigo?",
+          message: "Tem certeza que deseja adicionar este amigo? 🤔",
           buttons: {
               confirm: {
                   label: 'Sim',
@@ -120,7 +120,7 @@ $(".slider").owlCarousel({
                       .then(o => o.json())
                       .then(result => {
                           if (result.success)
-                              toastr.success("Amigo adicionado :D ")
+                              toastr.success("Amigo adicionado 😁")
                           else
                               toastr.info(result.message);
 

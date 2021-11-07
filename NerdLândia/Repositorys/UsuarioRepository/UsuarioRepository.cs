@@ -22,7 +22,7 @@ namespace Repositorys
              )
              .Select(o => o.Usuario)
              .Select(o => new object[] {
-                       $@"<img src='{(o.Foto.Replace("wwwroot",""))}' class='img-circle elevation-2'
+                       $@"<img src='{(o.Foto?.Replace("wwwroot",""))}' class='img-circle elevation-2'
                     style='width: 110px; height:110px' alt=' User Image'/>",
                     o.Nome,
                     o.Email,

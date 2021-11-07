@@ -3,12 +3,12 @@
 
 @if(ViewBag.cadastro!=null && ViewBag.cadastro){
 
-<link href="~/css/cadastro.css" rel="stylesheet" />
+@* <link href="~/css/cadastro.css" rel="stylesheet" /> *@
 }
 <div class="container">
 
     <div class="modal-header">
-        <h4 class="modal-title">Cadastro</h4>
+        <h4 class="modal-title">Cadastro de Usuário</h4>
         @if(ViewBag.cadastro==null || !ViewBag.cadastro)
         {
             <button type="button" btnClose class="close" data-dismiss="modal" aria-label="Close">
@@ -134,7 +134,6 @@
 @section scripts{
 
 <script>
-
 (()=>{
 
 let somenteusuario = '@(ViewBag.cadastro)'
@@ -161,7 +160,7 @@ if (somenteusuario === 'True' ){
                         .then((e) => {
 
                                     if (e.success){
-                                        toastr.success("Salvo !")
+                                        toastr.success("Salvo! 😃")
                                         document.querySelector("[btnClose]").click();
                                         
                                     }
@@ -170,7 +169,7 @@ if (somenteusuario === 'True' ){
                                         if(typeof e.message != "undefined")
                                             toastr.error(e.message)
                                         else
-                                            toastr.info("Nome ou email já utilizado !")
+                                            toastr.info("Nome ou email já utilizado! 😅")
                                     }
                         })
 

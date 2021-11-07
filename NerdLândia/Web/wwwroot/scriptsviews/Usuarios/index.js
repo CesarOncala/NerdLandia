@@ -25,7 +25,7 @@ function LoadTableEvents() {
                         or, (e) => {
 
                             if (e.success){
-                                toastr.success("Salvo !")
+                                toastr.success("Salvo! 😀")
                                 document.querySelector("[btnClose]").click();
                                 
                             }
@@ -34,7 +34,7 @@ function LoadTableEvents() {
                                 if(typeof e.message != "undefined")
                                     toastr.error(e.message)
                                 else
-                                    toastr.info("Nome ou email já utilizado !")
+                                    toastr.info("Nome ou email já utilizado! 😅")
                             }
 
                         }, null, () => {
@@ -53,7 +53,7 @@ function LoadTableEvents() {
 
                 if (btnType.includes("delete")) {
                     bootbox.confirm({
-                        message: "Tem certeza que deseja remover este item ?",
+                        message: "Tem certeza que deseja remover este item ? 🤔",
                         buttons: {
                             confirm: {
                                 label: 'Sim',
@@ -73,11 +73,11 @@ function LoadTableEvents() {
                                 SendFecthRequest("Deletar", "DELETE", formData, (response) => {
 
                                     if (response.result) {
-                                        toastr.success("Registro removido !")
+                                        toastr.success("Registro removido! 😉")
                                         $("table").DataTable().ajax.reload(null, false);
                                     }
                                     else
-                                        toastr.error("Um erro acontenceu !")
+                                        toastr.error("Um erro acontenceu! 😒")
 
                                 })
                             }

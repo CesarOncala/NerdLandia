@@ -1,6 +1,6 @@
 $("#TableUsuario").DataTable({
     ajax: {
-        url: `/Usuarios/TodosUsuarios`,
+        url: `/Usuarios/Amigos`,
         method: "GET",
         async: true,
     },
@@ -23,7 +23,7 @@ $("#TableUsuario").DataTable({
         .forEach(o=> o.addEventListener('click',(e)=>{
             e.stopPropagation();
             bootbox.confirm({
-                message: "Tem certeza que deseja deletar este amigo? :(",
+                message: "Tem certeza que deseja deletar este amigo? 😥",
                 buttons: {
                     confirm: {
                         label: 'Sim',
@@ -53,7 +53,7 @@ $("#TableUsuario").DataTable({
                             .then(o => o.json())
                             .then(result => {
                                 if (result.success)
-                                    toastr.success("Amigo Excluido  !")
+                                    toastr.success("Amigo Excluido! 😕")
                                 else
                                     toastr.info(result.message);
       
