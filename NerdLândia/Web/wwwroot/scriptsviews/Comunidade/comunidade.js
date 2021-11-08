@@ -88,6 +88,7 @@ $(".slider").owlCarousel({
   document.querySelectorAll("[addAmigo]")
   .forEach(o => o.addEventListener('click', (e) => {
 
+    e.stopImmediatePropagation()
 
       bootbox.confirm({
           message: "Tem certeza que deseja adicionar este amigo? 🤔",

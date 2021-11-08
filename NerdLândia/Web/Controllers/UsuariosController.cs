@@ -240,8 +240,11 @@ namespace Web.Controllers
             if (item.Foto != null)
                 System.IO.File.Delete(item.Foto);
                 // Da pra melhorar habilitando delete cascade no entity, mas fiquei sem tempo de procurar como faz rs
-            await this._listaUsuarioService.DeleteRange(this._listaUsuarioService.GetByFilter(o => o.UsuarioId == id).ToList());
-            await this._amigosService.DeleteRange(this._amigosService.GetByFilter(o=> o.UsuarioId == GlobalFunctions.LoggedUserId).ToList());
+            
+            var amigos = this._amigosService.GetByFilter(o=> o.UsuarioId == id).ToList();
+            await this._amigosService.DeleteRange(amigos);
+            var lista = this._listaUsuarioService.GetByFilter(o => o.UsuarioId == id).ToList();
+            await this._listaUsuarioService.DeleteRange(lista);
 
             bool success = await this._UsuarioService.Delete(id);
 

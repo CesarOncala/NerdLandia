@@ -6,7 +6,9 @@ function LoadTableEvents() {
     document.querySelectorAll("[delete],[edit],[view],[novoUsuario]")
         .forEach(o => {
             o?.addEventListener('click', (e) => {
-                e.stopPropagation();
+
+
+                e.stopImmediatePropagation();
 
                 let formData = new FormData()
                 let btnid = e.target.getAttribute("data-id")

@@ -28,7 +28,7 @@ function LoadTableEvents() {
         .forEach(o => {
             o?.addEventListener('click', (e) => {
 
-                e.stopPropagation()
+                e.stopImmediatePropagation()
 
 
                 let formData = new FormData()

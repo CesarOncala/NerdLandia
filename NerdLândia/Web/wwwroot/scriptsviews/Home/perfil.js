@@ -21,7 +21,9 @@ $("#TableUsuario").DataTable({
         
         document.querySelectorAll("[delete]")
         .forEach(o=> o.addEventListener('click',(e)=>{
-            e.stopPropagation();
+            
+            e.stopImmediatePropagation()
+
             bootbox.confirm({
                 message: "Tem certeza que deseja deletar este amigo? 😥",
                 buttons: {
