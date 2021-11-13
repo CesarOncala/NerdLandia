@@ -53,7 +53,7 @@ Requisitos não Funcionais
 |ID | Descrição | Principal|
 |-- | -- | --|
 |RNF - 01 | O site deve ser publicado em um ambiente acessível publicamente na Internet; | (Média)|
-|RNF - 02 | O site deverá possibilitar uma boa visualização tanto pelo computador quanto pelo celular, transmitindo o projeto de forma adequada ao público | (alta)|
+|RNF - 02 | O site deverá possibilitar uma boa visualização  pelo computador, transmitindo o projeto de forma adequada ao público | (alta)|
 |RNF - 03 | O site deve apresentar um bom contraste entre os elementos da tela, permitindo uma melhor visualização | (média)|
 |RNF - 04 | O site deve ser compatível com os principais navegadores do mercado (Google Chrome, Firefox, Microsoft Edge) | (Alta)|
 |RNF - 05 | O site deve oferecer um bom desempenho | (alta)|
