@@ -7,7 +7,9 @@ Validar acessos de acordo com o tipo de usuário
 Para validarmos o funcionamento do acesso aos tipos de contas, foi realizado os seguintes testes:
 Autenticação com a conta de Usuário
 1- Acessamos o site: http://nerdland-001-site1.etempurl.com/
- ![image](https://user-images.githubusercontent.com/52250904/141699886-f75db43d-3b7a-4670-be9c-20d8b4cc1209.png)
+
+
+![image](https://user-images.githubusercontent.com/52250904/141699886-f75db43d-3b7a-4670-be9c-20d8b4cc1209.png)
 
 2-  Caso o usuário tenha uma conta, deverá realizar o Login, caso contrário o mesmo terá que criar sua conta clicando em Registre-se. Voltando ao processo de acesso a conta do usuário, o mesmo deverá inserir os dados cadastrados e clicar em Entrar. 
 
