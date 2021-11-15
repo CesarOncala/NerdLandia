@@ -2,7 +2,7 @@
 
 ## Avaliação
 
-Validar acessos de acordo com o tipo de usuário
+### Validar acessos de acordo com o tipo de usuário
 
 Para validarmos o funcionamento do acesso aos tipos de contas, foi realizado os seguintes testes:
 Autenticação com a conta de Usuário
@@ -29,7 +29,8 @@ Autenticação com a conta de Usuário
 ![image](https://user-images.githubusercontent.com/52250904/141699895-e365dbe7-a7f7-4c22-86be-91813eb7a0d4.png)
 
 
-Autenticação com a conta de Administrador:
+### Autenticação com a conta de Administrador:
+
 1- Agora iremos entrar com a conta do tipo Administrador. Entre novamente na tela de Login e coloque os dados referentes a conta.
 
 
@@ -76,7 +77,8 @@ Detectamos alguns detalhes que precisamos consertar, como mostrado na imagem aba
 
 Dependendo do tipo de foto do usuário, algumas ficam bem redimensionadas, outras não, e a questão do nome do usuário que precisa ser alinhado com base no que ele digitou. Portanto são detalhes fáceis de resolver, nossa equipe irá cuidar disso.
 
-Validar opção de filtro/pesquisa na lista para que possa localizar um conteúdo desejado
+### Validar opção de filtro/pesquisa na lista para que possa localizar um conteúdo desejado
+
 Na tela de lista, o usuário tem acesso aos conteúdos que foram adicionados. Neste teste o objetivo é filtrar e pesquisar por itens, para que o usuário não tenha o trabalho de percorrer a lista a todo momento, buscando determinado item.
 Para primeiro caso de teste, foi realizado a pesquisa na lista buscando o termo “star wars”
 E o resultado foi como desejado, foi apresentado para o usuário apenas os itens pertinentes ao termo digitado, onde foram descartados 4 outros itens não correspondentes. Vale ressaltar que o mesmo resultado foi apresentado, porém com o termo também digitado em UpperCase (tudo maiúsculo).
@@ -100,7 +102,8 @@ E o resultado foi como esperado. Os resultados do teste foram um sucesso como po
 ![image](https://user-images.githubusercontent.com/52250904/141699971-bd46e52a-94a4-4d4d-a1f7-1e501f805f39.png)
 
 
-O site deve permitir que usuário avalie determinado conteúdo em 1 até 5 estrelas 
+### O site deve permitir que usuário avalie determinado conteúdo em 1 até 5 estrelas 
+
 Na tela de lista, o usuário tem acesso aos conteúdos que foram adicionados. Neste teste o objetivo é permitir que teste todas às funcionalidades da avaliação do conteúdo. Podemos adicionar o filme para a nossa lista.
  
 Ao editar o filme podemos adicionar quantas estrelas quisermos.
@@ -125,7 +128,7 @@ Colocarmos como concluído, o filme vem para Relatório, mostrando assim uma ót
 ![image](https://user-images.githubusercontent.com/52250904/141700015-74d1b9cd-9bb0-4db1-8aaf-cbac168eedb5.png)
 
  
-O site deve permitir que o usuário cadastre se com uma conta no site, para que assim navegue usando todas as funcionalidades 
+### O site deve permitir que o usuário cadastre se com uma conta no site, para que assim navegue usando todas as funcionalidades 
 
 
 
@@ -156,7 +159,7 @@ Autenticação com a conta de Usuário
 Com este testes, pode-se observar que esta funcionalidade está funcionando de acordo com os requisitos especificados.
 
 
-Troca de Mensagens no chat com outros usuários
+### Troca de Mensagens no chat com outros usuários
 
 Para a realização do teste da funcionalidade do chat, foi preciso dois membros do grupo de usuário para a troca de mensagens. 
 1. O chat está localizado na página “Dashboard”
@@ -170,7 +173,7 @@ Para a realização do teste da funcionalidade do chat, foi preciso dois membros
  ![image](https://user-images.githubusercontent.com/52250904/141700046-361a562e-4f93-4397-8814-c9990ea21e87.png)
 
 
-Compatível com os principais navegadores do mercado
+### Compatível com os principais navegadores do mercado
 
 Foram realizados testes em 5 navegadores, sendo eles o Google Chrome, Mozilla Firefox, Microsoft Edge, Opera e Brave. Os testes tiveram sucesso, em que o site da aplicação funcionou corretamente em todos eles.
 
@@ -204,7 +207,7 @@ Foram realizados testes em 5 navegadores, sendo eles o Google Chrome, Mozilla Fi
 ![image](https://user-images.githubusercontent.com/52250904/141700060-05205277-c6a9-4ca3-9e5f-523f97043951.png)
 
 
-TESTE : O site deve permitir ao usuário visualizar o filme, jogo ou serie e anime que ele deseja com sinopse e trailer
+### O site deve permitir ao usuário visualizar o filme, jogo ou serie e anime que ele deseja com sinopse e trailer
 
 
 1 - pagina de inicio barra de pesquisa, botão de lupa
