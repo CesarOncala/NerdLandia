@@ -62,13 +62,13 @@ Autenticação com a conta de Administrador:
 
 
 Contudo, esse é o processo de testes ao acesso das contas dos dois tipos: administrador e usuário, ambas com suas opções, as quais o administrador possui mais recursos. Os testes foram realizados com sucesso, sem apresentar nenhum erro.
-Mudanças já feitas
-![image](https://user-images.githubusercontent.com/52250904/141699920-0294f4b4-6fdc-4317-a237-49341e055b44.png)
-
+Mudanças já feitas:
 
  Foram realizadas algumas alterações: antes na conta do tipo usuário, o mesmo tinha no menu uma opção chamada “Usuários” (mesma opção do tipo de conta administrador), quando um usuário tentava acessar essa opção, aparecia uma mensagem de acesso negado como mostra a imagem abaixo, pois essa opção só é permitida ao administrador. Logo ocultamos a opção da conta do tipo usuários.
  
-Mudanças a serem feitas
+ ![image](https://user-images.githubusercontent.com/52250904/141699920-0294f4b4-6fdc-4317-a237-49341e055b44.png)
+ 
+Mudanças a serem feitas:
 Detectamos alguns detalhes que precisamos consertar, como mostrado na imagem abaixo:
 
                                                    
