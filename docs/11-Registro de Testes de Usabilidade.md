@@ -4,5 +4,5 @@
 
 Relatório com evidências dos testes e relatos dos usuários participantes, baseado em um plano de testes pré-definido.
 
-> **Links Úteis**:
-> - [Ferramentas deTestes de Usabilidade](https://www.usability.gov/how-to-and-tools/resources/templates.html)
+
+[Teste de Usabilidade - NerdLândia.xlsx](https://github.com/ICEI-PUC-Minas-PCO-SI/pco-si-2021-2-tec-web-nerdland/files/7614543/Teste.de.Usabilidade.-.NerdLandia.xlsx)
