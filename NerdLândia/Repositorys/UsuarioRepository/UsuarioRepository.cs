@@ -22,7 +22,7 @@ namespace Repositorys
              )
              .Select(o => o.Usuario)
              .Select(o => new object[] {
-                       $@"<img src='{(o.Foto?.Replace("wwwroot",""))}' class='img-circle elevation-2'
+                       $@"<img src='{FotoUrl(o.Foto)}' class='img-circle elevation-2'
                     style='width: 110px; height:110px' alt=' User Image'/>",
                     o.Nome,
                     o.Email,
@@ -32,11 +32,15 @@ namespace Repositorys
              });
         }
 
+        // Usuarios sem foto usam o avatar padrao
+        private static string FotoUrl(string foto) =>
+            string.IsNullOrWhiteSpace(foto) ? "/adminlte3/dist/img/avatar.png" : foto.Replace("wwwroot", "");
+
         public async Task<object> TodosUsuarios(){
             return (await this.GetAll()).ToList()
              .Where(o=> o.Id != GlobalFunctions.LoggedUserId)
              .Select(o => new object[] {
-                       $@"<img src='{(o.Foto.Replace("wwwroot",""))}' class='img-circle elevation-2'
+                       $@"<img src='{FotoUrl(o.Foto)}' class='img-circle elevation-2'
                     style='width: 110px; height:110px' alt=' User Image'/>",
                     o.Nome,
                     o.Email,
