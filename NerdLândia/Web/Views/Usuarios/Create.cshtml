@@ -38,7 +38,7 @@
                                             </div>
                     }
                     else{
-                                         <img src='@(Model?.Foto.Replace("wwwroot",""))' class="img-circle elevation-2"
+                                         <img src='@(string.IsNullOrWhiteSpace(Model?.Foto) ? Url.Content("~/adminlte3/dist/img/avatar.png") : Model.Foto.Replace("wwwroot",""))' class="img-circle elevation-2"
                     style="margin-left: 70px; width: 70px;" alt=" User Image">
                                 <div class="form-group">
                                                 @(Html.LabelFor(o=> o.Nome, htmlAttributes: new { @class="control-label"}))

@@ -15,7 +15,7 @@
             <div class="user-panel mt-3 pb-3 mb-3 d-flex">
                 <div class="image">
                     <a asp-controller='home' asp-action='perfil'>
-                    <img src='@(User.Claims.ElementAt(3).Value.Replace("wwwroot",""))' class="img-circle elevation-2"
+                    <img src='@(string.IsNullOrWhiteSpace(User.Claims.ElementAt(3).Value) ? Url.Content("~/adminlte3/dist/img/avatar.png") : User.Claims.ElementAt(3).Value.Replace("wwwroot",""))' class="img-circle elevation-2"
                     style="margin-left: 70px; width: 70px;" alt=" User Image">                  </a>
                     <br>
                     <div class="info">

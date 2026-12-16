@@ -10,7 +10,7 @@ namespace Repositorys
 {
     internal class TMDBRepository : ITMDBService
     {
-        static HttpClient _TMDb = new HttpClient { BaseAddress = new Uri(@"https://api.themoviedb.org/3/") };
+        static HttpClient _TMDb = ApiHttpClient.Create("https://api.themoviedb.org/3/");
         static string key = "api_key=" + Environment.GetEnvironmentVariable("TMDB_API_KEY");
 
         private readonly IListaUsuarioService _listaUsuarioService;
@@ -24,20 +24,36 @@ namespace Repositorys
           public async Task<List<TMDbData>> EmAlta()
         {
 
-            var content = await _TMDb.GetAsync($"trending/all/day?{key}&language=pt-BR");
-            var contentResult = await content.Content.ReadAsStringAsync();
-            var results = JsonConvert.DeserializeObject<TMDb_API_Result>(contentResult);
+            try
+            {
+                var content = await _TMDb.GetAsync($"trending/all/day?{key}&language=pt-BR");
+                var contentResult = await content.Content.ReadAsStringAsync();
+                var results = JsonConvert.DeserializeObject<TMDb_API_Result>(contentResult);
 
-            return results.results;
+                return results?.results ?? new List<TMDbData>();
+            }
+            catch (Exception ex) when (ex is HttpRequestException || ex is TaskCanceledException)
+            {
+                // TMDb fora do ar ou lento: a página abre sem a lista de destaques
+                return new List<TMDbData>();
+            }
         }
 
         public async Task<TMDb_API_Result> Search(string search)
         {
-            var content = await _TMDb.GetAsync($"search/multi?{key}&language=pt-BR&query={search}&include_adult=false");
-            var contentResult = await content.Content.ReadAsStringAsync();
-            var results = JsonConvert.DeserializeObject<TMDb_API_Result>(contentResult);
+            try
+            {
+                var content = await _TMDb.GetAsync($"search/multi?{key}&language=pt-BR&query={Uri.EscapeDataString(search ?? string.Empty)}&include_adult=false");
+                var contentResult = await content.Content.ReadAsStringAsync();
+                var results = JsonConvert.DeserializeObject<TMDb_API_Result>(contentResult);
 
-            return results;
+                return results ?? new TMDb_API_Result { results = new List<TMDbData>() };
+            }
+            catch (Exception ex) when (ex is HttpRequestException || ex is TaskCanceledException)
+            {
+                // TMDb fora do ar ou lento: a busca mostra só os jogos do IGDB
+                return new TMDb_API_Result { results = new List<TMDbData>() };
+            }
         }
 
         public async Task<TMDbFinalDetails> GetItem(int id, string type)
@@ -48,11 +64,11 @@ namespace Repositorys
 
             var results = JsonConvert.DeserializeObject<TMDbDetails>(contentResult);
 
-            var images = JsonConvert.DeserializeObject<Wallpapers>(_TMDb.GetAsync(@$"{type}/{id}/images?{key}").Result
-            .Content.ReadAsStringAsync().Result);
+            var images = JsonConvert.DeserializeObject<Wallpapers>(
+                await _TMDb.GetStringAsync(@$"{type}/{id}/images?{key}"));
 
-            var videos = JsonConvert.DeserializeObject<Videos>(_TMDb.GetAsync(@$"{type}/{id}/videos?{key}").Result
-            .Content.ReadAsStringAsync().Result);
+            var videos = JsonConvert.DeserializeObject<Videos>(
+                await _TMDb.GetStringAsync(@$"{type}/{id}/videos?{key}"));
 
             var data = new TMDbFinalDetails();
 

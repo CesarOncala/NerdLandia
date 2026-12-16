@@ -9,10 +9,10 @@
                 {
                     if (!(item is TMDbData))
                     {
-                        <div class="col-sm-2">
+                        <div class="col-6 col-md-4 col-lg-3 col-xl-2 mb-4">
                                 <div class="card" style="max-height:40rem; min-height:40rem" >
                             <a targetDetalhes href='#' data-type="game" id="@(item.id)">
-                                    <img class="card-img-top  img-fluid rounded" src='https://images.igdb.com/igdb/image/upload/t_cover_big@(item.cover?.url.Substring(item.cover?.url.LastIndexOf("/") ?? 0))' alt="Card image">
+                                    <img class="card-img-top  img-fluid rounded" src='@(item.cover?.url == null ? Url.Content("~/img/sem-capa.svg") : "https://images.igdb.com/igdb/image/upload/t_cover_big" + item.cover.url.Substring(item.cover.url.LastIndexOf("/")))' alt="Card image">
                             </a>
                                     <div class="card-body">
                                         <h4 class="card-title" style="color:black"><strong>@item?.name</strong></h4>
@@ -24,10 +24,10 @@
                     }
                     else
                     {
-                        <div class="col-sm-2">
+                        <div class="col-6 col-md-4 col-lg-3 col-xl-2 mb-4">
                                 <div class="card"  style="max-height:40rem; min-height:40rem">
                             <a targetDetalhes href="#" data-type="@item.media_type" id="@item.id">
-                                    <img width="270" height="376" class="card-img-top img-fluid rounded" src="https://image.tmdb.org/t/p/w500/@(item.poster_path)" alt="Card image">
+                                    <img width="270" height="376" class="card-img-top img-fluid rounded" src="@(string.IsNullOrWhiteSpace(item.poster_path) ? Url.Content("~/img/sem-capa.svg") : "https://image.tmdb.org/t/p/w500" + item.poster_path)" alt="Card image">
                             </a>
                                     <div class="card-body">
                                         <h4 class="card-title" style="color:black"><strong>@item?.title </strong></h4>

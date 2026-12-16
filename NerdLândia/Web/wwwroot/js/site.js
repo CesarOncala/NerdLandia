@@ -29,3 +29,26 @@
 
 
 // });
+
+
+// Imagens externas (TMDb, IGDB, GIFs de terceiros) podem sair do ar com o tempo.
+// Quando uma imagem falha, troca por uma imagem local de acordo com o contexto.
+function aplicarImagemPadrao(img) {
+    if (!(img instanceof HTMLImageElement) || img.dataset.fallbackApplied) return;
+    img.dataset.fallbackApplied = 'true';
+
+    if (img.classList.contains('img-circle')) {
+        img.src = '/adminlte3/dist/img/avatar.png';
+    } else if (img.closest('.carousel-item') || img.closest('.thumbnail')) {
+        img.src = '/img/banner-padrao.svg';
+    } else {
+        img.src = '/img/sem-capa.svg';
+    }
+}
+
+window.addEventListener('error', function (event) { aplicarImagemPadrao(event.target); }, true);
+
+// Imagens que falharam antes deste script carregar
+document.querySelectorAll('img').forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0) aplicarImagemPadrao(img);
+});

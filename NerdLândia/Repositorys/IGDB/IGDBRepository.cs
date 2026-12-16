@@ -16,7 +16,8 @@ namespace Repositorys
 {
     internal class IGDBRepository : IIGDBService
     {
-        static HttpClient IGDBClient = new HttpClient { BaseAddress = new Uri("https://api.igdb.com/v4/") };
+        static HttpClient IGDBClient = ApiHttpClient.Create("https://api.igdb.com/v4/");
+        static readonly HttpClient TokenClient = ApiHttpClient.Create("https://id.twitch.tv/");
         static dynamic token;
 
         private readonly IListaUsuarioService _listadeUsuarioService;
@@ -158,13 +159,14 @@ namespace Repositorys
         {
             string client_id = Environment.GetEnvironmentVariable("IGDB_CLIENT_ID"), client_secret = Environment.GetEnvironmentVariable("IGDB_CLIENT_SECRET");
 
+            IGDBClient.DefaultRequestHeaders.Remove("Client-ID");
             IGDBClient.DefaultRequestHeaders.Add("Client-ID", client_id); // Define client id header
 
             string acessKey = $"client_id={client_id}&client_secret={client_secret}&grant_type=client_credentials";
 
             var tokenAddress = new Uri($"https://id.twitch.tv/oauth2/token?{acessKey}");
 
-            var result = await new HttpClient().PostAsync(tokenAddress, null);
+            var result = await TokenClient.PostAsync(tokenAddress, null);
 
             if (result.StatusCode == System.Net.HttpStatusCode.OK)
                 return JsonObjectAsAnonymous(await result.Content.ReadAsStringAsync());

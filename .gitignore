@@ -406,3 +406,7 @@ NerdLândia/Web/obj/Debug/net5.0/Web.GeneratedMSBuildEditorConfig.editorconfig
 NerdLândia/Web/obj/Debug/net5.0/Web.Views.dll
 NerdLândia/Web/obj/Debug/net5.0/Web.Views.pdb
 >>>>>>> origin/Leonardo
+
+# Fotos enviadas pelos usuarios em ambiente local
+NerdL*ndia/Web/wwwroot/Fotos de Perfil/*
+!NerdL*ndia/Web/wwwroot/Fotos de Perfil/.gitkeep
