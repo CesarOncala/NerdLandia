@@ -23,12 +23,17 @@ $(".slider").owlCarousel({
   document.getElementById("messageInput").value = null;
   
 
+  // Primeiro e ultimo nome do usuario logado (funciona com nome simples ou composto)
+  function nomeUsuarioLogado() {
+    var partes = document.querySelector(".info a small").textContent.trim().split(/\s+/).filter(Boolean);
+    return partes.length > 1 ? partes[0] + " " + partes[partes.length - 1] : (partes[0] || "");
+  }
+
   connection.on("ReceiveMessage", function (user, message) {
 
 
     var li = document.createElement("li");
-     var userP = document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[0] + " " 
-     + document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[2] || ""
+     var userP = nomeUsuarioLogado()
 
       li.classList.add("list-group-item")
     if (user == (userP)) {
@@ -71,7 +76,7 @@ $(".slider").owlCarousel({
 
   function EnviarMensagem(){
     var message = document.getElementById("messageInput").value;
-    var user =  document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[0] + " " + document.querySelector(".info a small").textContent.trim().replace("\n","").split(" ")[2] || ""
+    var user = nomeUsuarioLogado()
     
     connection.invoke("SendMessage", user, message)
       .catch(function (err) {
