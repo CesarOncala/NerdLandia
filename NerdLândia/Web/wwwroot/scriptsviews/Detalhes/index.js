@@ -55,21 +55,3 @@ document.querySelector("[add]").addEventListener("click",(e)=>{
 
 
 
-
-document.addEventListener('keydown', function(e) {
-	var key = e.key || e.keyCode;
-	switch (key) {
-		case 'ArrowLeft': case 37:
-            document.querySelector("span[data-slide='prev']").click()
-			break;
-		case 'ArrowUp': case 38:
-			alert('up');
-			break;
-		case 'ArrowRight': case 39:
-            document.querySelector("span[data-slide='next']").click()
-			break;
-		case 'ArrowDown': case 40:
-			alert('down');
-			break;
-	}
-});
