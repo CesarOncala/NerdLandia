@@ -11,7 +11,7 @@ namespace Repositorys
     internal class TMDBRepository : ITMDBService
     {
         static HttpClient _TMDb = new HttpClient { BaseAddress = new Uri(@"https://api.themoviedb.org/3/") };
-        static string key = "api_key=REMOVED_TMDB_API_KEY";
+        static string key = "api_key=" + Environment.GetEnvironmentVariable("TMDB_API_KEY");
 
         private readonly IListaUsuarioService _listaUsuarioService;
         private readonly IGenerosService _generosService;

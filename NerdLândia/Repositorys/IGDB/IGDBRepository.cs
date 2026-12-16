@@ -156,7 +156,7 @@ namespace Repositorys
 
         async static Task<dynamic> GetValidationToken()
         {
-            string client_id = "REMOVED_IGDB_CLIENT_ID", client_secret = "REMOVED_IGDB_CLIENT_SECRET";
+            string client_id = Environment.GetEnvironmentVariable("IGDB_CLIENT_ID"), client_secret = Environment.GetEnvironmentVariable("IGDB_CLIENT_SECRET");
 
             IGDBClient.DefaultRequestHeaders.Add("Client-ID", client_id); // Define client id header
 
