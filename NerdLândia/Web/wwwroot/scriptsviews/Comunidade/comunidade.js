@@ -59,7 +59,8 @@ $(".slider").owlCarousel({
   });
 
   document.getElementById("messageInput").addEventListener("keypress", function (event) {
-    if (event.keyCode == 13) {
+    if (event.keyCode == 13 && !event.shiftKey) {
+      event.preventDefault(); // evita a quebra de linha depois de limpar o campo
       EnviarMensagem();
     }
 
@@ -75,7 +76,8 @@ $(".slider").owlCarousel({
   })
 
   function EnviarMensagem(){
-    var message = document.getElementById("messageInput").value;
+    var message = document.getElementById("messageInput").value.trim();
+    if (!message) return;
     var user = nomeUsuarioLogado()
     
     connection.invoke("SendMessage", user, message)
